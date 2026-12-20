@@ -1,0 +1,106 @@
+edr-04-windows windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+OTRF: windows 5713 -> 5547 kept (groups with >=1 malicious window), pos 342, recordings 106, groups 94
+edr-03-sigma rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']
+edr-04s-windows windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04s-windows/windows.parquet']
+Splunk: windows 19638 -> 19592 kept (groups with >=1 malicious window), pos 1289, recordings 49, groups 46
+edr-03s-sigma rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/rules.csv']
+event features in common space: 59 | dropped: ['F_n_ps_module', 'F_n_ps_script', 'F_n_security', 'F_ps_script_len', 'F_ps_script_maxent']
+rules: OTRF 208, Splunk 257, shared 91, union without Security rules 356
+
+  dataset  windows   pos  recordings  groups  windows_any_rule
+0    OTRF     5547   342         106      94               380
+1  Splunk    19592  1289          49      46              4534
+rep42 frac0.1 draw0 A_rule=0.277 B_even=0.647 R_rule=0.420 D1_hyb=0.620 B_no_n=0.624 D1_no_=0.627
+rep42 frac0.1 draw1 A_rule=0.277 B_even=0.730 R_rule=0.437 D1_hyb=0.742 B_no_n=0.690 D1_no_=0.745
+rep42 frac0.1 draw2 A_rule=0.277 B_even=0.608 R_rule=0.478 D1_hyb=0.460 B_no_n=0.591 D1_no_=0.436
+rep42 frac0.2 draw0 A_rule=0.277 B_even=0.720 R_rule=0.540 D1_hyb=0.757 B_no_n=0.769 D1_no_=0.785
+rep42 frac0.2 draw1 A_rule=0.277 B_even=0.745 R_rule=0.492 D1_hyb=0.742 B_no_n=0.750 D1_no_=0.719
+rep42 frac0.2 draw2 A_rule=0.277 B_even=0.675 R_rule=0.474 D1_hyb=0.713 B_no_n=0.676 D1_no_=0.699
+rep42 frac0.4 draw0 A_rule=0.277 B_even=0.661 R_rule=0.501 D1_hyb=0.648 B_no_n=0.639 D1_no_=0.687
+rep42 frac0.4 draw1 A_rule=0.277 B_even=0.713 R_rule=0.539 D1_hyb=0.724 B_no_n=0.744 D1_no_=0.737
+rep42 frac0.4 draw2 A_rule=0.277 B_even=0.664 R_rule=0.527 D1_hyb=0.693 B_no_n=0.682 D1_no_=0.741
+rep42 frac0.6 draw0 A_rule=0.277 B_even=0.705 R_rule=0.567 D1_hyb=0.720 B_no_n=0.712 D1_no_=0.725
+rep42 frac0.6 draw1 A_rule=0.277 B_even=0.663 R_rule=0.537 D1_hyb=0.682 B_no_n=0.657 D1_no_=0.696
+rep42 frac0.6 draw2 A_rule=0.277 B_even=0.675 R_rule=0.557 D1_hyb=0.681 B_no_n=0.669 D1_no_=0.687
+rep42 frac1.0 draw0 A_rule=0.277 B_even=0.725 R_rule=0.567 D1_hyb=0.722 B_no_n=0.684 D1_no_=0.723
+rep43 frac0.1 draw0 A_rule=0.277 B_even=0.627 R_rule=0.428 D1_hyb=0.495 B_no_n=0.610 D1_no_=0.498
+rep43 frac0.1 draw1 A_rule=0.277 B_even=0.610 R_rule=0.510 D1_hyb=0.636 B_no_n=0.599 D1_no_=0.761
+rep43 frac0.1 draw2 A_rule=0.277 B_even=0.741 R_rule=0.477 D1_hyb=0.785 B_no_n=0.719 D1_no_=0.770
+rep43 frac0.2 draw0 A_rule=0.277 B_even=0.693 R_rule=0.523 D1_hyb=0.666 B_no_n=0.680 D1_no_=0.678
+rep43 frac0.2 draw1 A_rule=0.277 B_even=0.663 R_rule=0.449 D1_hyb=0.672 B_no_n=0.711 D1_no_=0.703
+rep43 frac0.2 draw2 A_rule=0.277 B_even=0.710 R_rule=0.486 D1_hyb=0.600 B_no_n=0.583 D1_no_=0.632
+rep43 frac0.4 draw0 A_rule=0.277 B_even=0.610 R_rule=0.565 D1_hyb=0.682 B_no_n=0.599 D1_no_=0.688
+rep43 frac0.4 draw1 A_rule=0.277 B_even=0.696 R_rule=0.521 D1_hyb=0.742 B_no_n=0.698 D1_no_=0.750
+rep43 frac0.4 draw2 A_rule=0.277 B_even=0.674 R_rule=0.504 D1_hyb=0.701 B_no_n=0.672 D1_no_=0.700
+rep43 frac0.6 draw0 A_rule=0.277 B_even=0.698 R_rule=0.546 D1_hyb=0.702 B_no_n=0.712 D1_no_=0.711
+rep43 frac0.6 draw1 A_rule=0.277 B_even=0.666 R_rule=0.543 D1_hyb=0.707 B_no_n=0.658 D1_no_=0.759
+rep43 frac0.6 draw2 A_rule=0.277 B_even=0.708 R_rule=0.499 D1_hyb=0.738 B_no_n=0.737 D1_no_=0.739
+rep43 frac1.0 draw0 A_rule=0.277 B_even=0.710 R_rule=0.567 D1_hyb=0.727 B_no_n=0.717 D1_no_=0.800
+rep44 frac0.1 draw0 A_rule=0.277 B_even=0.635 R_rule=0.511 D1_hyb=0.611 B_no_n=0.618 D1_no_=0.626
+rep44 frac0.1 draw1 A_rule=0.277 B_even=0.674 R_rule=0.461 D1_hyb=0.681 B_no_n=0.567 D1_no_=0.737
+rep44 frac0.1 draw2 A_rule=0.277 B_even=0.591 R_rule=0.272 D1_hyb=0.493 B_no_n=0.579 D1_no_=0.451
+rep44 frac0.2 draw0 A_rule=0.277 B_even=0.656 R_rule=0.497 D1_hyb=0.699 B_no_n=0.635 D1_no_=0.689
+rep44 frac0.2 draw1 A_rule=0.277 B_even=0.612 R_rule=0.464 D1_hyb=0.724 B_no_n=0.587 D1_no_=0.701
+rep44 frac0.2 draw2 A_rule=0.277 B_even=0.702 R_rule=0.553 D1_hyb=0.708 B_no_n=0.697 D1_no_=0.707
+rep44 frac0.4 draw0 A_rule=0.277 B_even=0.669 R_rule=0.507 D1_hyb=0.725 B_no_n=0.757 D1_no_=0.738
+rep44 frac0.4 draw1 A_rule=0.277 B_even=0.728 R_rule=0.564 D1_hyb=0.719 B_no_n=0.749 D1_no_=0.696
+rep44 frac0.4 draw2 A_rule=0.277 B_even=0.715 R_rule=0.547 D1_hyb=0.747 B_no_n=0.709 D1_no_=0.708
+rep44 frac0.6 draw0 A_rule=0.277 B_even=0.681 R_rule=0.557 D1_hyb=0.738 B_no_n=0.689 D1_no_=0.750
+rep44 frac0.6 draw1 A_rule=0.277 B_even=0.691 R_rule=0.536 D1_hyb=0.719 B_no_n=0.719 D1_no_=0.775
+rep44 frac0.6 draw2 A_rule=0.277 B_even=0.694 R_rule=0.541 D1_hyb=0.683 B_no_n=0.676 D1_no_=0.696
+rep44 frac1.0 draw0 A_rule=0.277 B_even=0.701 R_rule=0.553 D1_hyb=0.725 B_no_n=0.729 D1_no_=0.742
+
+                    system  frac     f1  pr_auc  precision  recall  mean_train_windows  f1_sd  pr_auc_sd  n_runs
+0   A_rules_fixed_severity   0.1  0.277   0.235      0.184   0.555            1559.156  0.000      0.000       9
+1   A_rules_fixed_severity   0.2  0.277   0.235      0.184   0.555            3026.044  0.000      0.000       9
+2   A_rules_fixed_severity   0.4  0.277   0.235      0.184   0.555            6454.089  0.000      0.000       9
+3   A_rules_fixed_severity   0.6  0.277   0.235      0.184   0.555            9557.467  0.000      0.000       9
+4   A_rules_fixed_severity   1.0  0.277   0.235      0.184   0.555           15673.600  0.000      0.000       3
+5       B_event_model_LGBM   0.1  0.652   0.689      0.615   0.708            1559.156  0.053      0.068       9
+6       B_event_model_LGBM   0.2  0.686   0.742      0.590   0.825            3026.044  0.040      0.043       9
+7       B_event_model_LGBM   0.4  0.681   0.787      0.612   0.769            6454.089  0.036      0.040       9
+8       B_event_model_LGBM   0.6  0.687   0.791      0.602   0.807            9557.467  0.016      0.038       9
+9       B_event_model_LGBM   1.0  0.712   0.804      0.621   0.834           15673.600  0.012      0.010       3
+10         B_no_names_LGBM   0.1  0.622   0.674      0.568   0.701            1559.156  0.051      0.059       9
+11         B_no_names_LGBM   0.2  0.676   0.715      0.601   0.784            3026.044  0.065      0.053       9
+12         B_no_names_LGBM   0.4  0.694   0.786      0.638   0.768            6454.089  0.053      0.039       9
+13         B_no_names_LGBM   0.6  0.692   0.804      0.596   0.828            9557.467  0.029      0.038       9
+14         B_no_names_LGBM   1.0  0.710   0.823      0.623   0.827           15673.600  0.023      0.011       3
+15          D1_hybrid_LGBM   0.1  0.614   0.696      0.576   0.680            1559.156  0.114      0.073       9
+16          D1_hybrid_LGBM   0.2  0.698   0.759      0.604   0.846            3026.044  0.047      0.041       9
+17          D1_hybrid_LGBM   0.4  0.709   0.813      0.643   0.796            6454.089  0.031      0.037       9
+18          D1_hybrid_LGBM   0.6  0.708   0.828      0.632   0.816            9557.467  0.023      0.019       9
+19          D1_hybrid_LGBM   1.0  0.725   0.833      0.663   0.801           15673.600  0.003      0.020       3
+20        D1_no_names_LGBM   0.1  0.628   0.696      0.585   0.695            1559.156  0.136      0.073       9
+21        D1_no_names_LGBM   0.2  0.701   0.745      0.618   0.829            3026.044  0.040      0.048       9
+22        D1_no_names_LGBM   0.4  0.716   0.827      0.636   0.829            6454.089  0.025      0.030       9
+23        D1_no_names_LGBM   0.6  0.727   0.842      0.658   0.817            9557.467  0.031      0.013       9
+24        D1_no_names_LGBM   1.0  0.755   0.868      0.690   0.838           15673.600  0.040      0.002       3
+25    R_rules_learned_LGBM   0.1  0.444   0.382      0.483   0.425            1559.156  0.072      0.037       9
+26    R_rules_learned_LGBM   0.2  0.497   0.404      0.532   0.473            3026.044  0.035      0.050       9
+27    R_rules_learned_LGBM   0.4  0.531   0.425      0.546   0.517            6454.089  0.025      0.042       9
+28    R_rules_learned_LGBM   0.6  0.542   0.423      0.552   0.534            9557.467  0.019      0.022       9
+29    R_rules_learned_LGBM   1.0  0.562   0.451      0.559   0.566           15673.600  0.008      0.008       3
+
+                         a                       b  frac  n_runs  mean_d_f1  wins_f1  mean_d_pr_auc  wins_pr_auc
+0           D1_hybrid_LGBM      B_event_model_LGBM   0.1       9     -0.038        4          0.006            6
+1           D1_hybrid_LGBM      B_event_model_LGBM   0.2       9      0.012        6          0.017            6
+2           D1_hybrid_LGBM      B_event_model_LGBM   0.4       9      0.028        7          0.026            9
+3           D1_hybrid_LGBM      B_event_model_LGBM   0.6       9      0.021        8          0.038            9
+4           D1_hybrid_LGBM      B_event_model_LGBM   1.0       3      0.013        2          0.028            3
+5         D1_no_names_LGBM         B_no_names_LGBM   0.1       9      0.006        6          0.022            6
+6         D1_no_names_LGBM         B_no_names_LGBM   0.2       9      0.025        6          0.030            8
+7         D1_no_names_LGBM         B_no_names_LGBM   0.4       9      0.022        5          0.041            9
+8         D1_no_names_LGBM         B_no_names_LGBM   0.6       9      0.035        8          0.038            9
+9         D1_no_names_LGBM         B_no_names_LGBM   1.0       3      0.045        3          0.045            3
+10    R_rules_learned_LGBM  A_rules_fixed_severity   0.1       9      0.167        8          0.147            9
+11    R_rules_learned_LGBM  A_rules_fixed_severity   0.2       9      0.221        9          0.169            9
+12    R_rules_learned_LGBM  A_rules_fixed_severity   0.4       9      0.254        9          0.190            9
+13    R_rules_learned_LGBM  A_rules_fixed_severity   0.6       9      0.266        9          0.188            9
+14    R_rules_learned_LGBM  A_rules_fixed_severity   1.0       3      0.286        3          0.216            3
+15  A_rules_fixed_severity      B_event_model_LGBM   0.1       9     -0.375        0         -0.454            0
+16  A_rules_fixed_severity      B_event_model_LGBM   0.2       9     -0.410        0         -0.507            0
+17  A_rules_fixed_severity      B_event_model_LGBM   0.4       9     -0.404        0         -0.552            0
+18  A_rules_fixed_severity      B_event_model_LGBM   0.6       9     -0.410        0         -0.555            0
+19  A_rules_fixed_severity      B_event_model_LGBM   1.0       3     -0.435        0         -0.569            0
+DONE

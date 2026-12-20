@@ -1,0 +1,18 @@
+{
+  "id": "altuntarverdiyev/edr-15-case-studies",
+  "title": "edr-15-case-studies",
+  "code_file": "s15_case_studies.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "altuntarverdiyev/edr-03-sigma",
+    "altuntarverdiyev/edr-04-windows",
+    "altuntarverdiyev/edr-05-models"
+  ]
+}

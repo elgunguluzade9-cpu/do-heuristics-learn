@@ -1,0 +1,66 @@
+# S4 manual seeds: attack processes identified by hand for recordings where S1-S3 found nothing.
+# Key = OTRF metadata id (applies to every recording file of that id). A seed matches every process
+# (ProcessGuid) on `host` whose image basename equals `image` (case-insensitive).
+# Each entry was checked against the recording's adversary_view and the list of non-Windows-background
+# processes in it (2026-12-19). Children / remote-thread targets are then added by the normal propagation.
+# `_global_images`: attacker implant binaries; every process with this image is a seed in EVERY recording
+# (they also run, so far unlabelled, inside recordings whose seeds came from S1-S3).
+# Not seeded (still unclear, stay excluded): SDWIN-200609225055 MSF Record Mic, SDWIN-201009183000 Covenant
+# DCOM Iertutil, SDWIN-210427020247 ADFS export, SDWIN-201219075059 Remote Scheduled Task Modification.
+
+SDWIN-200805020926:   # Covenant DCSync
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200806012009:   # Covenant SharpSC Query
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200806015757:   # Covenant Remote File Copy
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200806022635:   # Covenant SharpSC Create
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200806030120:   # Covenant SharpSC Start
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200806031938:   # Covenant SharpSC Stop Service
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200806035621:   # Covenant SharpWMI Exec
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+  - {host: workstation6, image: grunthttp2.exe, reason: second Grunt started on the remote host via WMI}
+SDWIN-200806115603:   # Covenant PowerShell Remoting Command
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+  - {host: workstation6, image: wsmprovhost.exe, reason: remote PowerShell session host running the attacker command}
+SDWIN-200806130039:   # Covenant GetDomainGroup Domain Admins
+  - {host: workstation5, image: grunthttp.exe, reason: Covenant Grunt implant (C2 agent)}
+SDWIN-200724174200:   # Covenant Remote WMI Eventing ActiveScriptEventConsumers
+  - {host: workstation5, image: movewmi.exe, reason: attacker tool that creates the remote WMI subscription}
+  - {host: workstation6, image: scrcons.exe, reason: WMI ActiveScriptEventConsumer host executing the attacker script}
+SDWIN-201018225619:   # Lsass Memory Dump via Syscalls
+  - {host: workstation5, image: outflank-dumpert.exe, reason: Dumpert LSASS dumping tool named in the adversary view}
+SDWIN-191027055035:   # RDP TaskManager LSASS Dump
+  - {host: workstation5, image: taskmgr.exe, reason: Task Manager used over RDP to dump LSASS (adversary view)}
+SDWIN-190519005224:   # Empire Remote Get Session (agent PID 5972 not resolvable: events lack ProcessId)
+  - {host: workstation5, image: powershell.exe, reason: only powershell on the host = Empire agent of the adversary view}
+SDWIN-200807103913:   # Empire Mimikatz Lsadump LSA Patch (no agent table in the view)
+  - {host: workstation5, image: powershell.exe, reason: only powershell on the host = Empire agent}
+SDWIN-191225045202:   # Empire Invoke InternalMonologue (no agent table in the view)
+  - {host: it001, image: powershell.exe, reason: only powershell in the recording = Empire agent}
+SDWIN-230720004300:   # Dumping NTDS.dit using NinjaCopy (agent checked in, no PID)
+  - {host: dc01, image: powershell.exe, reason: only powershell on the host = Empire agent}
+SDWIN-201020013208:   # UI Prompt For Credentials (PS console session)
+  - {host: workstation5, image: powershell.exe, reason: only powershell = console in which the attack commands ran}
+SDWIN-201028191914:   # Windows Vault Web Credentials (PS console session)
+  - {host: workstation5, image: powershell.exe, reason: only powershell = console in which the attack commands ran}
+SDWIN-201102041306:   # PowerShell HTTP Listener (PS console session)
+  - {host: workstation5, image: powershell.exe, reason: only powershell = console in which the attack commands ran}
+SDWIN-201022035214:   # Mshta HTA Execution (PS console spawns mshta -> cmd -> calc)
+  - {host: workstation5, image: powershell.exe, reason: only powershell = console that launched mshta}
+SDWIN-220703123711:   # Disabling Process Command Line Logging (Metasploit variant)
+  - {host: pedro-computer, image: payload.exe, reason: Metasploit payload (meterpreter) process}
+SDWIN-220708104215:   # Stopping Event Log Service via Start Up Type
+  - {host: pedro01, image: payload.exe, reason: Metasploit payload (meterpreter) process}
+SDWIN-220708104300:   # Stopping Event Log Service after Stopping Depending Services
+  - {host: pedro01, image: payload.exe, reason: Metasploit payload (meterpreter) process}
+SDWIN-220803205800:   # Stopping Event Logging via MiniNt Registry Key
+  - {host: pedro01, image: payload.exe, reason: Metasploit payload (meterpreter) process}
+
+_global_images:
+  - {image: grunthttp.exe, reason: Covenant Grunt implant}
+  - {image: grunthttp2.exe, reason: Covenant Grunt implant}
+  - {image: payload.exe, reason: Metasploit payload (meterpreter)}

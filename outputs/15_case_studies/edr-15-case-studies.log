@@ -1,0 +1,154 @@
+[{"stream_name":"stdout","time":11.297321989,"data":"windows.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']\n"}
+,{"stream_name":"stdout","time":11.581738469,"data":"rules.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']\n"}
+,{"stream_name":"stdout","time":11.712852916,"data":"oof_predictions.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-05-models/oof_predictions.parquet']\n"}
+,{"stream_name":"stdout","time":11.812346941,"data":"cases: [('C1 malicious: B misses, D1 catches', 3934), ('C1 malicious: B misses, D1 catches', 3850), ('C2 benign: fixed rules alert, D1 does not', 167), ('C2 benign: fixed rules alert, D1 does not', 1544), ('C3 D1 most confident false alarm', 4022), ('C4 D1 most confident miss', 567)]\n"}
+,{"stream_name":"stdout","time":15.058160291,"data":"# Worked examples: what drove the hybrid D1-LightGBM decision\n"}
+,{"stream_name":"stdout","time":15.058208785,"data":"\n"}
+,{"stream_name":"stdout","time":15.058214081,"data":"Contributions are tree-SHAP values (log-odds) of a D1-LightGBM retrained without the case's recording group; positive = pushes towards 'malicious'. Out-of-fold scores are from stage 05 (P1, split seed 42).\n"}
+,{"stream_name":"stdout","time":15.058219095,"data":"\n"}
+,{"stream_name":"stdout","time":15.058222581,"data":"\n"}
+,{"stream_name":"stdout","time":15.058226065,"data":"## C1 malicious: B misses, D1 catches\n"}
+,{"stream_name":"stdout","time":15.058229536,"data":"- recording `SDWIN-201021204544_0` (Service Modification Fax), techniques T1543.003; label = 1 (child_spawned)\n"}
+,{"stream_name":"stdout","time":15.058233141,"data":"- process `C:\\Windows\\System32\\services.exe` \u003c- parent ``\n"}
+,{"stream_name":"stdout","time":15.058237365,"data":"- command line: ``\n"}
+,{"stream_name":"stdout","time":15.058240802,"data":"- out-of-fold scores: B-LightGBM 0.022, D1-LightGBM 0.977; fixed-severity rules alert: yes (sum of levels 10.0)\n"}
+,{"stream_name":"stdout","time":15.058244367,"data":"- Sigma rules fired: PowerShell as a Service in Registry (high); Suspicious PowerShell Parent Process (high); Abused Debug Privilege by Arbitrary Parent Processes (high); Non Interactive PowerShell Process Spawned (low)\n"}
+,{"stream_name":"stdout","time":15.058248391,"data":"- retrained-model score for this window: 0.942; base value -8.37\n"}
+,{"stream_name":"stdout","time":15.058251914,"data":"\n"}
+,{"stream_name":"stdout","time":15.058255119,"data":"| feature | value | contribution |\n"}
+,{"stream_name":"stdout","time":15.058258522,"data":"|---|---|---|\n"}
+,{"stream_name":"stdout","time":15.058261875,"data":"| S_n_rules | 4 | +3.629 |\n"}
+,{"stream_name":"stdout","time":15.058265404,"data":"| S_sum_level | 10 | +2.006 |\n"}
+,{"stream_name":"stdout","time":15.058268717,"data":"| F_childcmd_max_ent | 4.78 | +1.475 |\n"}
+,{"stream_name":"stdout","time":15.058272069,"data":"| F_childcmd_max_len | 98 | +1.011 |\n"}
+,{"stream_name":"stdout","time":15.058275392,"data":"| N_img_svchost.exe | 0 | +0.750 |\n"}
+,{"stream_name":"stdout","time":15.05827904,"data":"| F_n_security | 6 | +0.655 |\n"}
+,{"stream_name":"stdout","time":15.05828239,"data":"| F_pa_full_access | 1 | +0.561 |\n"}
+,{"stream_name":"stdout","time":15.05828578,"data":"| S_max_level | 3 | +0.530 |\n"}
+,{"stream_name":"stdout","time":15.058289074,"data":"| N_img_services.exe | 1 | -0.519 |\n"}
+,{"stream_name":"stdout","time":15.058292514,"data":"| F_duration_s | 5.76e+04 | +0.411 |\n"}
+,{"stream_name":"stdout","time":15.058295805,"data":"\n"}
+,{"stream_name":"stdout","time":15.05829902,"data":"Sum of all rule-feature contributions: +6.426; event/name features: +4.727.\n"}
+,{"stream_name":"stdout","time":15.05831576,"data":"\n"}
+,{"stream_name":"stdout","time":15.058319208,"data":"## C1 malicious: B misses, D1 catches\n"}
+,{"stream_name":"stdout","time":15.058322575,"data":"- recording `SDWIN-201019033054_0` (Psexec Reg LSA Secrets Dump), techniques T1003.004; label = 1 (S3_cmdline)\n"}
+,{"stream_name":"stdout","time":15.058326101,"data":"- process `C:\\Windows\\System32\\reg.exe` \u003c- parent `C:\\Windows\\PSEXESVC.exe`\n"}
+,{"stream_name":"stdout","time":15.058329827,"data":"- command line: `\"reg\" save HKLM\\security\\policy\\secrets C:\\Users\\wardog\\AppData\\Local\\Temp\\secrets`\n"}
+,{"stream_name":"stdout","time":15.058333967,"data":"- out-of-fold scores: B-LightGBM 0.002, D1-LightGBM 0.905; fixed-severity rules alert: yes (sum of levels 6.0)\n"}
+,{"stream_name":"stdout","time":15.058337547,"data":"- Sigma rules fired: PsExec Service Child Process Execution as LOCAL SYSTEM (high); Dumping of Sensitive Hives Via Reg.EXE (high)\n"}
+,{"stream_name":"stdout","time":15.058341105,"data":"- retrained-model score for this window: 0.939; base value -8.55\n"}
+,{"stream_name":"stdout","time":15.058344471,"data":"\n"}
+,{"stream_name":"stdout","time":15.058347683,"data":"| feature | value | contribution |\n"}
+,{"stream_name":"stdout","time":15.058351111,"data":"|---|---|---|\n"}
+,{"stream_name":"stdout","time":15.058356022,"data":"| S_n_rules | 2 | +4.386 |\n"}
+,{"stream_name":"stdout","time":15.058359303,"data":"| S_sum_level | 6 | +2.337 |\n"}
+,{"stream_name":"stdout","time":15.058362554,"data":"| F_n_security | 3 | +0.862 |\n"}
+,{"stream_name":"stdout","time":15.058365991,"data":"| F_duration_s | 0.09 | +0.853 |\n"}
+,{"stream_name":"stdout","time":15.058369355,"data":"| F_n_image_load | 9 | +0.850 |\n"}
+,{"stream_name":"stdout","time":15.058372773,"data":"| N_img_svchost.exe | 0 | +0.758 |\n"}
+,{"stream_name":"stdout","time":15.058376186,"data":"| F_user_system | 1 | -0.644 |\n"}
+,{"stream_name":"stdout","time":15.058379397,"data":"| F_cmd_upper | 0.122 | +0.479 |\n"}
+,{"stream_name":"stdout","time":15.058382825,"data":"| F_n_events | 16 | +0.472 |\n"}
+,{"stream_name":"stdout","time":15.058386172,"data":"| F_childcmd_max_len | 55 | +0.428 |\n"}
+,{"stream_name":"stdout","time":15.058389505,"data":"\n"}
+,{"stream_name":"stdout","time":15.058392712,"data":"Sum of all rule-feature contributions: +6.954; event/name features: +4.327.\n"}
+,{"stream_name":"stdout","time":15.058396309,"data":"\n"}
+,{"stream_name":"stdout","time":15.058399785,"data":"## C2 benign: fixed rules alert, D1 does not\n"}
+,{"stream_name":"stdout","time":15.058403131,"data":"- recording `SDWIN-190319023812_0` (Empire Userland Registry Run Keys), techniques T1547.001; label = 0 (benign)\n"}
+,{"stream_name":"stdout","time":15.058406591,"data":"- process `C:\\windows\\system32\\wbem\\wmiprvse.exe` \u003c- parent `C:\\Windows\\System32\\svchost.exe`\n"}
+,{"stream_name":"stdout","time":15.058410471,"data":"- command line: `C:\\windows\\system32\\wbem\\wmiprvse.exe -Embedding`\n"}
+,{"stream_name":"stdout","time":15.05841419,"data":"- out-of-fold scores: B-LightGBM 0.118, D1-LightGBM 0.272; fixed-severity rules alert: yes (sum of levels 11.5)\n"}
+,{"stream_name":"stdout","time":15.058418671,"data":"- Sigma rules fired: PowerShell Core DLL Loaded By Non PowerShell Process (medium); PSScriptPolicyTest Creation By Uncommon Process (medium); Alternate PowerShell Hosts - PowerShell Module (medium); New PowerShell Instance Created (informational); Suspicious WSMAN Provider Image Loads (medium); Uncommon Connection to Active Directory Web Services (medium); Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy (low)\n"}
+,{"stream_name":"stdout","time":15.058426997,"data":"- retrained-model score for this window: 0.066; base value -8.28\n"}
+,{"stream_name":"stdout","time":15.058430697,"data":"\n"}
+,{"stream_name":"stdout","time":15.058434117,"data":"| feature | value | contribution |\n"}
+,{"stream_name":"stdout","time":15.058437494,"data":"|---|---|---|\n"}
+,{"stream_name":"stdout","time":15.058440886,"data":"| S_n_rules | 7 | +3.664 |\n"}
+,{"stream_name":"stdout","time":15.058444297,"data":"| S_sum_level | 11.5 | +2.445 |\n"}
+,{"stream_name":"stdout","time":15.058447576,"data":"| N_par_svchost.exe | 1 | -1.278 |\n"}
+,{"stream_name":"stdout","time":15.058450833,"data":"| F_n_security | 1.88e+03 | +0.796 |\n"}
+,{"stream_name":"stdout","time":15.058454148,"data":"| F_reg_hku | 893 | -0.601 |\n"}
+,{"stream_name":"stdout","time":15.058457453,"data":"| F_n_file_event | 10 | -0.570 |\n"}
+,{"stream_name":"stdout","time":15.05846092,"data":"| F_n_ps_module | 169 | +0.531 |\n"}
+,{"stream_name":"stdout","time":15.058464228,"data":"| F_duration_s | 116 | -0.420 |\n"}
+,{"stream_name":"stdout","time":15.058467413,"data":"| F_cmd_upper | 0.0417 | +0.417 |\n"}
+,{"stream_name":"stdout","time":15.058470795,"data":"| F_reg_distinct_keys | 117 | -0.371 |\n"}
+,{"stream_name":"stdout","time":15.058474207,"data":"\n"}
+,{"stream_name":"stdout","time":15.058477499,"data":"Sum of all rule-feature contributions: +6.507; event/name features: -0.881.\n"}
+,{"stream_name":"stdout","time":15.058480889,"data":"\n"}
+,{"stream_name":"stdout","time":15.058484073,"data":"## C2 benign: fixed rules alert, D1 does not\n"}
+,{"stream_name":"stdout","time":15.058487482,"data":"- recording `SDWIN-190518221344_0` (Empire Invoke DLLInjection), techniques T1055.001; label = 0 (benign)\n"}
+,{"stream_name":"stdout","time":15.058490949,"data":"- process `C:\\windows\\system32\\wbem\\wmiprvse.exe` \u003c- parent `C:\\Windows\\System32\\svchost.exe`\n"}
+,{"stream_name":"stdout","time":15.058495037,"data":"- command line: `C:\\windows\\system32\\wbem\\wmiprvse.exe -Embedding`\n"}
+,{"stream_name":"stdout","time":15.058498852,"data":"- out-of-fold scores: B-LightGBM 0.122, D1-LightGBM 0.292; fixed-severity rules alert: yes (sum of levels 11.5)\n"}
+,{"stream_name":"stdout","time":15.058502465,"data":"- Sigma rules fired: PowerShell Core DLL Loaded By Non PowerShell Process (medium); PSScriptPolicyTest Creation By Uncommon Process (medium); Alternate PowerShell Hosts - PowerShell Module (medium); New PowerShell Instance Created (informational); Suspicious WSMAN Provider Image Loads (medium); Uncommon Connection to Active Directory Web Services (medium); Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy (low)\n"}
+,{"stream_name":"stdout","time":15.058506862,"data":"- retrained-model score for this window: 0.048; base value -8.38\n"}
+,{"stream_name":"stdout","time":15.05851017,"data":"\n"}
+,{"stream_name":"stdout","time":15.058513369,"data":"| feature | value | contribution |\n"}
+,{"stream_name":"stdout","time":15.058516733,"data":"|---|---|---|\n"}
+,{"stream_name":"stdout","time":15.058520383,"data":"| S_n_rules | 7 | +4.165 |\n"}
+,{"stream_name":"stdout","time":15.058523705,"data":"| S_sum_level | 11.5 | +2.049 |\n"}
+,{"stream_name":"stdout","time":15.058527069,"data":"| N_par_svchost.exe | 1 | -1.246 |\n"}
+,{"stream_name":"stdout","time":15.058530405,"data":"| F_n_ps_module | 415 | +0.984 |\n"}
+,{"stream_name":"stdout","time":15.058533691,"data":"| F_n_security | 2.95e+03 | +0.670 |\n"}
+,{"stream_name":"stdout","time":15.058536993,"data":"| F_reg_distinct_keys | 117 | -0.503 |\n"}
+,{"stream_name":"stdout","time":15.058540418,"data":"| N_img_svchost.exe | 0 | +0.465 |\n"}
+,{"stream_name":"stdout","time":15.05854662,"data":"| F_n_file_event | 10 | -0.457 |\n"}
+,{"stream_name":"stdout","time":15.058550237,"data":"| T_T1059.001 | 4 | +0.443 |\n"}
+,{"stream_name":"stdout","time":15.05855349,"data":"| F_duration_s | 98.2 | -0.409 |\n"}
+,{"stream_name":"stdout","time":15.058556953,"data":"\n"}
+,{"stream_name":"stdout","time":15.058560093,"data":"Sum of all rule-feature contributions: +6.620; event/name features: -1.224.\n"}
+,{"stream_name":"stdout","time":15.058563577,"data":"\n"}
+,{"stream_name":"stdout","time":15.058566768,"data":"## C3 D1 most confident false alarm\n"}
+,{"stream_name":"stdout","time":15.058570228,"data":"- recording `SDWIN-201022015432_0` (CMSTP Proxy Execution), techniques T1218.003; label = 0 (benign)\n"}
+,{"stream_name":"stdout","time":15.058573709,"data":"- process `C:\\Windows\\System32\\cmd.exe` \u003c- parent `C:\\Windows\\System32\\dllhost.exe`\n"}
+,{"stream_name":"stdout","time":15.058577468,"data":"- command line: `c:\\windows\\system32\\cmd.exe`\n"}
+,{"stream_name":"stdout","time":15.058580904,"data":"- out-of-fold scores: B-LightGBM 1.000, D1-LightGBM 1.000; fixed-severity rules alert: yes (sum of levels 9.5)\n"}
+,{"stream_name":"stdout","time":15.058584466,"data":"- Sigma rules fired: Suspicious High IntegrityLevel Conhost Legacy Option (informational); UAC Bypass via ICMLuaUtil (high); CMSTP UAC Bypass via COM Object Access (high); Unusual Parent Process For Cmd.EXE (medium); Local Accounts Discovery (low)\n"}
+,{"stream_name":"stdout","time":15.058588625,"data":"- retrained-model score for this window: 1.000; base value -8.45\n"}
+,{"stream_name":"stdout","time":15.058592102,"data":"\n"}
+,{"stream_name":"stdout","time":15.058595322,"data":"| feature | value | contribution |\n"}
+,{"stream_name":"stdout","time":15.058598509,"data":"|---|---|---|\n"}
+,{"stream_name":"stdout","time":15.058601894,"data":"| S_n_rules | 5 | +2.473 |\n"}
+,{"stream_name":"stdout","time":15.058605175,"data":"| F_integrity_high | 1 | +2.213 |\n"}
+,{"stream_name":"stdout","time":15.058608631,"data":"| S_sum_level | 9.5 | +1.831 |\n"}
+,{"stream_name":"stdout","time":15.058611943,"data":"| N_img_cmd.exe | 1 | +1.239 |\n"}
+,{"stream_name":"stdout","time":15.058615237,"data":"| F_duration_s | 1.44e+04 | +1.220 |\n"}
+,{"stream_name":"stdout","time":15.058618569,"data":"| N_img_svchost.exe | 0 | +1.091 |\n"}
+,{"stream_name":"stdout","time":15.058622278,"data":"| F_n_image_load | 16 | +0.925 |\n"}
+,{"stream_name":"stdout","time":15.058625726,"data":"| F_childcmd_max_ent | 4.44 | +0.743 |\n"}
+,{"stream_name":"stdout","time":15.058629089,"data":"| F_n_security | 6 | +0.684 |\n"}
+,{"stream_name":"stdout","time":15.058632407,"data":"| F_childcmd_max_len | 55 | +0.661 |\n"}
+,{"stream_name":"stdout","time":15.058636134,"data":"\n"}
+,{"stream_name":"stdout","time":15.058639769,"data":"Sum of all rule-feature contributions: +5.280; event/name features: +11.875.\n"}
+,{"stream_name":"stdout","time":15.058643761,"data":"\n"}
+,{"stream_name":"stdout","time":15.058647503,"data":"## C4 D1 most confident miss\n"}
+,{"stream_name":"stdout","time":15.058651188,"data":"- recording `SDWIN-190403133337_0` (IKEEXT Remote Service DLL Hijack), techniques T1574.001; label = 1 (child_spawned)\n"}
+,{"stream_name":"stdout","time":15.058655528,"data":"- process `C:\\Windows\\System32\\services.exe` \u003c- parent ``\n"}
+,{"stream_name":"stdout","time":15.058659767,"data":"- command line: ``\n"}
+,{"stream_name":"stdout","time":15.058663318,"data":"- out-of-fold scores: B-LightGBM 0.001, D1-LightGBM 0.000; fixed-severity rules alert: no (sum of levels 0.0)\n"}
+,{"stream_name":"stdout","time":15.058669886,"data":"- Sigma rules fired: none\n"}
+,{"stream_name":"stdout","time":15.058677911,"data":"- retrained-model score for this window: 0.000; base value -8.50\n"}
+,{"stream_name":"stdout","time":15.058681435,"data":"\n"}
+,{"stream_name":"stdout","time":15.058685013,"data":"| feature | value | contribution |\n"}
+,{"stream_name":"stdout","time":15.058688789,"data":"|---|---|---|\n"}
+,{"stream_name":"stdout","time":15.058692308,"data":"| F_childcmd_max_ent | 4.51 | +1.361 |\n"}
+,{"stream_name":"stdout","time":15.058695508,"data":"| F_childcmd_max_len | 55 | +1.060 |\n"}
+,{"stream_name":"stdout","time":15.05869894,"data":"| F_n_events | 30 | -0.755 |\n"}
+,{"stream_name":"stdout","time":15.058702242,"data":"| N_img_svchost.exe | 0 | +0.746 |\n"}
+,{"stream_name":"stdout","time":15.058705951,"data":"| N_img_services.exe | 1 | -0.622 |\n"}
+,{"stream_name":"stdout","time":15.058709292,"data":"| F_img_distinct | 0 | -0.429 |\n"}
+,{"stream_name":"stdout","time":15.058712782,"data":"| F_pa_full_access | 1 | +0.407 |\n"}
+,{"stream_name":"stdout","time":15.058716213,"data":"| F_duration_s | 112 | -0.390 |\n"}
+,{"stream_name":"stdout","time":15.058719605,"data":"| S_n_rules | 0 | -0.374 |\n"}
+,{"stream_name":"stdout","time":15.058722915,"data":"| F_n_image_load | 0 | -0.365 |\n"}
+,{"stream_name":"stdout","time":15.058726358,"data":"\n"}
+,{"stream_name":"stdout","time":15.058729791,"data":"Sum of all rule-feature contributions: -0.526; event/name features: +0.633.\n"}
+,{"stream_name":"stdout","time":15.058733227,"data":"DONE\n"}
+,{"stream_name":"stderr","time":18.277543806,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.277582769,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18.578314342,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18.578361357,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19.515143137,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20.800092938,"data":"[NbConvertApp] Writing 313105 bytes to __results__.html\n"}
+]

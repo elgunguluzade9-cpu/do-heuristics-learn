@@ -1,0 +1,61 @@
+case,idx,rec,feature,feature_name,value,contribution
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,S_n_rules,S_n_rules,4.0,3.6289255416797697
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,S_sum_level,S_sum_level,10.0,2.005772322901947
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,F_childcmd_max_ent,F_childcmd_max_ent,4.777939952784744,1.474832757383801
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,F_childcmd_max_len,F_childcmd_max_len,98.0,1.011363267018632
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,N_img_svchost.exe,N_img_svchost.exe,0.0,0.7502036262545968
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,F_n_security,F_n_security,6.0,0.6545731463918663
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,F_pa_full_access,F_pa_full_access,1.0,0.5611330453450123
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,S_max_level,S_max_level,3.0,0.5296788218746784
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,N_img_services.exe,N_img_services.exe,1.0,-0.5191577184554594
+"C1 malicious: B misses, D1 catches",3934,SDWIN-201021204544_0,F_duration_s,F_duration_s,57606.061,0.4109335427888344
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,S_n_rules,S_n_rules,2.0,4.386404980916443
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,S_sum_level,S_sum_level,6.0,2.3366902469319593
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_n_security,F_n_security,3.0,0.8620183865520794
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_duration_s,F_duration_s,0.09,0.8533081901547858
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_n_image_load,F_n_image_load,9.0,0.8497382358914252
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,N_img_svchost.exe,N_img_svchost.exe,0.0,0.7579957546640204
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_user_system,F_user_system,1.0,-0.644075164727092
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_cmd_upper,F_cmd_upper,0.12195121951219512,0.47916497798526414
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_n_events,F_n_events,16.0,0.4715891008799962
+"C1 malicious: B misses, D1 catches",3850,SDWIN-201019033054_0,F_childcmd_max_len,F_childcmd_max_len,55.0,0.4281743423198952
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,S_n_rules,S_n_rules,7.0,3.664061127727164
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,S_sum_level,S_sum_level,11.5,2.4452631861135776
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,N_par_svchost.exe,N_par_svchost.exe,1.0,-1.2776603097333672
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_n_security,F_n_security,1878.0,0.7955017259478236
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_reg_hku,F_reg_hku,893.0,-0.6005204578814548
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_n_file_event,F_n_file_event,10.0,-0.5702106111720265
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_n_ps_module,F_n_ps_module,169.0,0.530587573091392
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_duration_s,F_duration_s,115.578,-0.4204704775625021
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_cmd_upper,F_cmd_upper,0.041666666666666664,0.41720507181547045
+"C2 benign: fixed rules alert, D1 does not",167,SDWIN-190319023812_0,F_reg_distinct_keys,F_reg_distinct_keys,117.0,-0.37125010268811287
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,S_n_rules,S_n_rules,7.0,4.165393240226084
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,S_sum_level,S_sum_level,11.5,2.049366221280649
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,N_par_svchost.exe,N_par_svchost.exe,1.0,-1.2457320391012492
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,F_n_ps_module,F_n_ps_module,415.0,0.984301773549986
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,F_n_security,F_n_security,2950.0,0.6695719860566015
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,F_reg_distinct_keys,F_reg_distinct_keys,117.0,-0.5030448113302519
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,N_img_svchost.exe,N_img_svchost.exe,0.0,0.4651389585651162
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,F_n_file_event,F_n_file_event,10.0,-0.4571965372545034
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,T_T1059.001,T_T1059.001,4.0,0.44263537990786594
+"C2 benign: fixed rules alert, D1 does not",1544,SDWIN-190518221344_0,F_duration_s,F_duration_s,98.163,-0.40928259432696495
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,S_n_rules,S_n_rules,5.0,2.4733603009681984
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,F_integrity_high,F_integrity_high,1.0,2.2130309012614426
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,S_sum_level,S_sum_level,9.5,1.8308772639122255
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,N_img_cmd.exe,N_img_cmd.exe,1.0,1.2393710279011758
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,F_duration_s,F_duration_s,14404.439,1.219835358542676
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,N_img_svchost.exe,N_img_svchost.exe,0.0,1.0910799525866008
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,F_n_image_load,F_n_image_load,16.0,0.9254469762227842
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,F_childcmd_max_ent,F_childcmd_max_ent,4.443002613989445,0.7430904160463845
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,F_n_security,F_n_security,6.0,0.6841838213177137
+C3 D1 most confident false alarm,4022,SDWIN-201022015432_0,F_childcmd_max_len,F_childcmd_max_len,55.0,0.6609610190750348
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_childcmd_max_ent,F_childcmd_max_ent,4.510917841144165,1.3611433637356665
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_childcmd_max_len,F_childcmd_max_len,55.0,1.0604604755935676
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_n_events,F_n_events,30.0,-0.7551429027469084
+C4 D1 most confident miss,567,SDWIN-190403133337_0,N_img_svchost.exe,N_img_svchost.exe,0.0,0.7461188793713915
+C4 D1 most confident miss,567,SDWIN-190403133337_0,N_img_services.exe,N_img_services.exe,1.0,-0.6223328933841207
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_img_distinct,F_img_distinct,0.0,-0.4287499789185296
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_pa_full_access,F_pa_full_access,1.0,0.40690512070053125
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_duration_s,F_duration_s,112.032,-0.3903639233595087
+C4 D1 most confident miss,567,SDWIN-190403133337_0,S_n_rules,S_n_rules,0.0,-0.3735117182812013
+C4 D1 most confident miss,567,SDWIN-190403133337_0,F_n_image_load,F_n_image_load,0.0,-0.3650815425590213

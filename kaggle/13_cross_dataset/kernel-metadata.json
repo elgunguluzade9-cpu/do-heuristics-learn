@@ -1,0 +1,19 @@
+{
+  "id": "altuntarverdiyev/edr-13-cross-dataset",
+  "title": "edr-13-cross-dataset",
+  "code_file": "s13_cross_dataset.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "altuntarverdiyev/edr-03-sigma",
+    "altuntarverdiyev/edr-04-windows",
+    "altuntarverdiyev/edr-03s-sigma",
+    "altuntarverdiyev/edr-04s-windows"
+  ]
+}

@@ -1,0 +1,160 @@
+[{"stream_name":"stdout","time":4.526011495,"data":"events.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-12-splunk-parse/events.parquet']\n"}
+,{"stream_name":"stdout","time":7.604345783,"data":"hits.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/hits.parquet']\n"}
+,{"stream_name":"stdout","time":7.74674161,"data":"rules.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/rules.csv']\n"}
+,{"stream_name":"stdout","time":7.989947273,"data":"recordings.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-12-splunk-parse/recordings.csv']\n"}
+,{"stream_name":"stdout","time":8.032092013,"data":"events 381603 hits 22754 rules 2426\n"}
+,{"stream_name":"stdout","time":10.64678698,"data":"adversary_view taken from recordings.csv (non-OTRF source)\n"}
+,{"stream_name":"stdout","time":16.26580933,"data":"pid-guid pairs: 23436\n"}
+,{"stream_name":"stdout","time":26.305089796,"data":"WARNING manual seed matched nothing: SDWIN-200805020926 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.314009544,"data":"WARNING manual seed matched nothing: SDWIN-200806012009 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.322933333,"data":"WARNING manual seed matched nothing: SDWIN-200806015757 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.332220932,"data":"WARNING manual seed matched nothing: SDWIN-200806022635 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.341796902,"data":"WARNING manual seed matched nothing: SDWIN-200806030120 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.350677816,"data":"WARNING manual seed matched nothing: SDWIN-200806031938 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.359686467,"data":"WARNING manual seed matched nothing: SDWIN-200806035621 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.368585905,"data":"WARNING manual seed matched nothing: SDWIN-200806035621 {'host': 'workstation6', 'image': 'grunthttp2.exe', 'reason': 'second Grunt started on the remote host via WMI'}\n"}
+,{"stream_name":"stdout","time":26.377435344,"data":"WARNING manual seed matched nothing: SDWIN-200806115603 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.386295014,"data":"WARNING manual seed matched nothing: SDWIN-200806115603 {'host': 'workstation6', 'image': 'wsmprovhost.exe', 'reason': 'remote PowerShell session host running the attacker command'}\n"}
+,{"stream_name":"stdout","time":26.395194596,"data":"WARNING manual seed matched nothing: SDWIN-200806130039 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":26.404187199,"data":"WARNING manual seed matched nothing: SDWIN-200724174200 {'host': 'workstation5', 'image': 'movewmi.exe', 'reason': 'attacker tool that creates the remote WMI subscription'}\n"}
+,{"stream_name":"stdout","time":26.413036373,"data":"WARNING manual seed matched nothing: SDWIN-200724174200 {'host': 'workstation6', 'image': 'scrcons.exe', 'reason': 'WMI ActiveScriptEventConsumer host executing the attacker script'}\n"}
+,{"stream_name":"stdout","time":26.421928953,"data":"WARNING manual seed matched nothing: SDWIN-201018225619 {'host': 'workstation5', 'image': 'outflank-dumpert.exe', 'reason': 'Dumpert LSASS dumping tool named in the adversary view'}\n"}
+,{"stream_name":"stdout","time":26.431377228,"data":"WARNING manual seed matched nothing: SDWIN-191027055035 {'host': 'workstation5', 'image': 'taskmgr.exe', 'reason': 'Task Manager used over RDP to dump LSASS (adversary view)'}\n"}
+,{"stream_name":"stdout","time":26.440681816,"data":"WARNING manual seed matched nothing: SDWIN-190519005224 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent of the adversary view'}\n"}
+,{"stream_name":"stdout","time":26.451594741,"data":"WARNING manual seed matched nothing: SDWIN-200807103913 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent'}\n"}
+,{"stream_name":"stdout","time":26.461892937000002,"data":"WARNING manual seed matched nothing: SDWIN-191225045202 {'host': 'it001', 'image': 'powershell.exe', 'reason': 'only powershell in the recording = Empire agent'}\n"}
+,{"stream_name":"stdout","time":26.471774537,"data":"WARNING manual seed matched nothing: SDWIN-230720004300 {'host': 'dc01', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent'}\n"}
+,{"stream_name":"stdout","time":26.481245479,"data":"WARNING manual seed matched nothing: SDWIN-201020013208 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}\n"}
+,{"stream_name":"stdout","time":26.490184502,"data":"WARNING manual seed matched nothing: SDWIN-201028191914 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}\n"}
+,{"stream_name":"stdout","time":26.499406028,"data":"WARNING manual seed matched nothing: SDWIN-201102041306 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}\n"}
+,{"stream_name":"stdout","time":26.508403604,"data":"WARNING manual seed matched nothing: SDWIN-201022035214 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console that launched mshta'}\n"}
+,{"stream_name":"stdout","time":26.518310612,"data":"WARNING manual seed matched nothing: SDWIN-220703123711 {'host': 'pedro-computer', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":26.527751342,"data":"WARNING manual seed matched nothing: SDWIN-220708104215 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":26.537465449,"data":"WARNING manual seed matched nothing: SDWIN-220708104300 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":26.546915949,"data":"WARNING manual seed matched nothing: SDWIN-220803205800 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":27.056728659,"data":"S5 Atomic Red Team artifact seeds: {'S5_caldera_agent': 48, 'S5_art_path': 196, 'S5_ath_marker': 125}\n"}
+,{"stream_name":"stdout","time":27.059167692,"data":"seed processes: 875 {'S3_cmdline': 506, 'S5_art_path': 196, 'S5_ath_marker': 125, 'S5_caldera_agent': 48}\n"}
+,{"stream_name":"stdout","time":27.1521407,"data":"malicious processes: 1084 {'child_of_malicious': 390, 'S3_cmdline': 325, 'S5_art_path': 196, 'S5_ath_marker': 125, 'S5_caldera_agent': 48}\n"}
+,{"stream_name":"stdout","time":27.271032617,"data":"Sigma hits by attachment:  attached            False  True \n"}
+,{"stream_name":"stdout","time":27.271063662,"data":"category                        \n"}
+,{"stream_name":"stdout","time":27.271068928,"data":"create_stream_hash      0     37\n"}
+,{"stream_name":"stdout","time":27.2710854,"data":"file_event              0   4568\n"}
+,{"stream_name":"stdout","time":27.271090085,"data":"image_load              0      3\n"}
+,{"stream_name":"stdout","time":27.27109393,"data":"network_connection      0     53\n"}
+,{"stream_name":"stdout","time":27.27109773,"data":"pipe_created            0    285\n"}
+,{"stream_name":"stdout","time":27.271101451,"data":"process_access          0  10961\n"}
+,{"stream_name":"stdout","time":27.271105348,"data":"process_creation        0   6709\n"}
+,{"stream_name":"stdout","time":27.271109439,"data":"registry_add            0     17\n"}
+,{"stream_name":"stdout","time":27.271112044,"data":"registry_set            0    112\n"}
+,{"stream_name":"stdout","time":27.271114632,"data":"wmi_event               9      0\n"}
+,{"stream_name":"stdout","time":27.899272101,"data":"window-event rows: 396616 | windows: 19638\n"}
+,{"stream_name":"stdout","time":282.778871122,"data":"windows: 19638 malicious: 1289 | rule cols: 257 | technique cols: 102\n"}
+,{"stream_name":"stdout","time":282.778949643,"data":"recordings with \u003e=1 malicious window: 48 of 50\n"}
+,{"stream_name":"stdout","time":282.782495678,"data":"                                     rec        meta_id                                         title  n_windows  n_mal  n_mal_self                             seed_sources\n"}
+,{"stream_name":"stdout","time":282.782526167,"data":"40          SPL-T1550.002-windows_sysmon  SPL-T1550.002  Manual generation of attack data includin...         46      0           0                                         \n"}
+,{"stream_name":"stdout","time":282.782531809,"data":"43   SPL-T1558.003-windows_sysmon_setspn  SPL-T1558.003  Manual kerberoasting attack with mimikatz...         36      0           0                                         \n"}
+,{"stream_name":"stdout","time":282.782537546,"data":"29              SPL-T1485-windows_sysmon      SPL-T1485  Manual generation of attack data by creat...        416      3           2                         S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782542697,"data":"41          SPL-T1553.004-windows_sysmon  SPL-T1553.004  Atomic Test Results: Return value unclear...        399      3           2                         S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782548161,"data":"32          SPL-T1546.003-windows_sysmon  SPL-T1546.003  Atomic Test Results: Return value unclear...        515      5           3                         S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782553555,"data":"11          SPL-T1070.001-windows_sysmon  SPL-T1070.001  Atomic Test Results: Return value unclear...        391      6           4              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782559224,"data":"18              SPL-T1140-windows_sysmon      SPL-T1140  Atomic Red Team test results of T1140, ce...         78      6           4                               S3_cmdline\n"}
+,{"stream_name":"stdout","time":282.78256465,"data":"42          SPL-T1558.003-windows_sysmon  SPL-T1558.003  Manual kerberoasting attack with mimikatz...        640      6           4                         S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782570039,"data":"33          SPL-T1546.008-windows_sysmon  SPL-T1546.008  Generation of Atomic Red Team technique T...        144      6           4                               S3_cmdline\n"}
+,{"stream_name":"stdout","time":282.782575198,"data":"37                  SPL-T1547.010-sysmon  SPL-T1547.010  Generation of Atomic Red Team technique T...        153      6           4                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782581879,"data":"20          SPL-T1218.002-windows_sysmon  SPL-T1218.002  Invoked T1218.002 From Atomic Red Team si...        208      9           8                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782611717,"data":"4               SPL-T1027-windows_sysmon      SPL-T1027  Atomic Test Results: Successful Execution...        393      9           6              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782615924,"data":"45  SPL-T1562.001-windows_sysmon_raccine  SPL-T1562.001  Atomic Test Results: Return value unclear...        294     11           9                               S3_cmdline\n"}
+,{"stream_name":"stdout","time":282.782619857,"data":"28              SPL-T1482-windows_sysmon      SPL-T1482  Simulated execution of T1482 from Atomic ...         56     11          10                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782623542,"data":"10              SPL-T1070-windows_sysmon      SPL-T1070  Atomic Test Results: Return value unclear...        389     11           7              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.78262734,"data":"13              SPL-T1082-windows_sysmon      SPL-T1082            Atomic Red Team Execution of T1082        406     11           9              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782631257,"data":"27          SPL-T1222.001-windows_sysmon  SPL-T1222.001  Atomic Test Results: Successful Execution...        440     12           7              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782635076,"data":"38          SPL-T1547.010-windows_sysmon  SPL-T1547.010  Generation of Atomic Red Team technique T...        397     12           7  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782638901,"data":"23          SPL-T1218.009-windows_sysmon  SPL-T1218.009   Invoked T1218.009 via AtomicRedTeam and ...        199     13          10                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.78264308400003,"data":"12          SPL-T1070.005-windows_sysmon  SPL-T1070.005  Atomic Test Results: Return value unclear...        405     13          10              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782647604,"data":"34          SPL-T1546.011-windows_sysmon  SPL-T1546.011  Atomic Test Results: Successful Execution...        392     13           8  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782652368,"data":"48          SPL-T1574.009-windows_sysmon  SPL-T1574.009  Atomic Test Results: Successful Execution...        399     13           9  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782657986,"data":"35          SPL-T1546.012-windows_sysmon  SPL-T1546.012  Atomic Test Results: Successful Execution...        410     14          12                               S3_cmdline\n"}
+,{"stream_name":"stdout","time":282.782662913,"data":"26              SPL-T1220-windows_sysmon      SPL-T1220  Atomic Red Team tests simulating XSL exec...        134     14          13                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782667671,"data":"16              SPL-T1127-windows_sysmon      SPL-T1127  Microsoft.workflow.compiler.exe usage inc...        846     14          11             S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782672119,"data":"1           SPL-T1003.002-windows_sysmon  SPL-T1003.002  Atomic Test Results: Successful Execution...        400     15          10              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782676231,"data":"30                      SPL-T1531-sysmon      SPL-T1531  Atomic Red Team tests simulating delete n...        287     15          13                               S3_cmdline\n"}
+,{"stream_name":"stdout","time":282.78268057,"data":"47          SPL-T1569.002-windows_sysmon  SPL-T1569.002  Adversaries may abuse the Windows SC.exe ...        423     16          11              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782690375,"data":"36          SPL-T1547.001-windows_sysmon  SPL-T1547.001  Atomic Test Results: Successful Execution...        393     16          12  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782694794,"data":"2           SPL-T1003.003-windows_sysmon  SPL-T1003.003  Atomic Test Results: Successful Execution...        401     17          14              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782698538,"data":"17          SPL-T1136.001-windows_sysmon  SPL-T1136.001  Atomic Test Results: Return value unclear...        401     19          16              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782702457,"data":"5               SPL-T1033-windows_sysmon      SPL-T1033  Atomic Test Results: Return value unclear...        420     21          18              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782707068,"data":"15              SPL-T1112-windows_sysmon      SPL-T1112  Atomic Test Results: Successful Execution...        406     21          18              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782711437,"data":"8           SPL-T1053.005-windows_sysmon  SPL-T1053.005  Atomic Test Results: Return value unclear...        399     21          17              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782716818,"data":"14              SPL-T1105-windows_sysmon      SPL-T1105  Successful execution of Atomic Red Team T...        105     23          21                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.78272154,"data":"7               SPL-T1047-windows_sysmon      SPL-T1047  Atomic Test Results: Return value unclear...        406     23          19              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782724549,"data":"31          SPL-T1543.003-windows_sysmon  SPL-T1543.003  Atomic Test Results: Return value unclear...        397     24          18  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782727212,"data":"25          SPL-T1218.011-windows_sysmon  SPL-T1218.011  Atomic Test Results: Successful Execution...        792     25          21  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782729933,"data":"49          SPL-T1588.002-windows_sysmon  SPL-T1588.002  This behavior is related to the advancedr...        125     25          23                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782732579,"data":"39          SPL-T1548.002-windows_sysmon  SPL-T1548.002  Generation of Atomic Red Team technique T...        428     28          25              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782736168,"data":"24          SPL-T1218.010-windows_sysmon  SPL-T1218.010  Successful execution of Atomic Tests T121...        150     29          27                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782740585,"data":"46          SPL-T1562.004-windows_sysmon  SPL-T1562.004  atomic red team execution of technique T1...       1033     30          25  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782744884,"data":"6           SPL-T1036.003-windows_sysmon  SPL-T1036.003  Atomic Test Results: Successful Execution...        444     30          25  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782749286,"data":"22          SPL-T1218.007-windows_sysmon  SPL-T1218.007  Simulation of all procedures from Atomic ...         68     32          30                              S5_art_path\n"}
+,{"stream_name":"stdout","time":282.782753711,"data":"0           SPL-T1003.001-windows_sysmon  SPL-T1003.001  Atomic Test Results: Successful Execution...        490     42          34  S3_cmdline;S5_art_path;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782762468,"data":"44          SPL-T1562.001-windows_sysmon  SPL-T1562.001  Atomic Test Results: Return value unclear...        359     47          41              S3_cmdline;S5_caldera_agent\n"}
+,{"stream_name":"stdout","time":282.782767557,"data":"19          SPL-T1218.001-windows_sysmon  SPL-T1218.001   Invoked AtomicTestHarnesses and executed...        149     48          33     S3_cmdline;S5_art_path;S5_ath_marker\n"}
+,{"stream_name":"stdout","time":282.782771805,"data":"21          SPL-T1218.005-windows_sysmon  SPL-T1218.005   Invoked AtomicTestHarnesses executing T1...        341     93          52     S3_cmdline;S5_art_path;S5_ath_marker\n"}
+,{"stream_name":"stdout","time":282.782776423,"data":"9           SPL-T1059.001-windows_sysmon  SPL-T1059.001  Invoke-atomictest T1059.001 of all Atomic...        538    132         126     S3_cmdline;S5_art_path;S5_ath_marker\n"}
+,{"stream_name":"stdout","time":282.782781085,"data":"3               SPL-T1018-windows_sysmon      SPL-T1018  Atomic Test Results: Return value unclear...       2097    276         272                   S3_cmdline;S5_art_path\n"}
+,{"stream_name":"stdout","time":282.785948119,"data":"\n"}
+,{"stream_name":"stdout","time":282.785980047,"data":"malicious processes by image:\n"}
+,{"stream_name":"stdout","time":282.785985464,"data":" image\n"}
+,{"stream_name":"stdout","time":282.785990238,"data":"powershell.exe                     257\n"}
+,{"stream_name":"stdout","time":282.785994318,"data":"ping.exe                           254\n"}
+,{"stream_name":"stdout","time":282.785998219,"data":"cmd.exe                            194\n"}
+,{"stream_name":"stdout","time":282.786002014,"data":"reg.exe                             59\n"}
+,{"stream_name":"stdout","time":282.786014141,"data":"splunkd.exe                         34\n"}
+,{"stream_name":"stdout","time":282.786017891,"data":"schtasks.exe                        21\n"}
+,{"stream_name":"stdout","time":282.786021695,"data":"sandcat.exe                         17\n"}
+,{"stream_name":"stdout","time":282.786030552,"data":"net.exe                             16\n"}
+,{"stream_name":"stdout","time":282.78603425,"data":"sc.exe                              16\n"}
+,{"stream_name":"stdout","time":282.786038313,"data":"net1.exe                            13\n"}
+,{"stream_name":"stdout","time":282.786042342,"data":"csc.exe                             13\n"}
+,{"stream_name":"stdout","time":282.786046295,"data":"cvtres.exe                          13\n"}
+,{"stream_name":"stdout","time":282.78605012,"data":"calc.exe                            12\n"}
+,{"stream_name":"stdout","time":282.786054095,"data":"wmic.exe                            12\n"}
+,{"stream_name":"stdout","time":282.786058124,"data":"certutil.exe                        12\n"}
+,{"stream_name":"stdout","time":282.786061995,"data":"netsh.exe                           11\n"}
+,{"stream_name":"stdout","time":282.78606576,"data":"conhost.exe                         10\n"}
+,{"stream_name":"stdout","time":282.786069444,"data":"win32calc.exe                       10\n"}
+,{"stream_name":"stdout","time":282.786072743,"data":"msiexec.exe                         10\n"}
+,{"stream_name":"stdout","time":282.786076526,"data":"rundll32.exe                         9\n"}
+,{"stream_name":"stdout","time":282.786080263,"data":"regsvr32.exe                         8\n"}
+,{"stream_name":"stdout","time":282.78609015,"data":"mshta.exe                            5\n"}
+,{"stream_name":"stdout","time":282.786093099,"data":"adfind.exe                           4\n"}
+,{"stream_name":"stdout","time":282.786111775,"data":"advancedrun.exe                      3\n"}
+,{"stream_name":"stdout","time":282.786115825,"data":"wscript.exe                          3\n"}
+,{"stream_name":"stdout","time":282.786119898,"data":"qwinsta.exe                          3\n"}
+,{"stream_name":"stdout","time":282.786123886,"data":"btool.exe                            3\n"}
+,{"stream_name":"stdout","time":282.786127735,"data":"notepad.exe                          3\n"}
+,{"stream_name":"stdout","time":282.786131675,"data":"icacls.exe                           3\n"}
+,{"stream_name":"stdout","time":282.786136309,"data":"atomicservice.exe                    2\n"}
+,{"stream_name":"stdout","time":282.786140124,"data":"vssadmin.exe                         2\n"}
+,{"stream_name":"stdout","time":282.786143968,"data":"procdump.exe                         2\n"}
+,{"stream_name":"stdout","time":282.786147815,"data":"regasm.exe                           2\n"}
+,{"stream_name":"stdout","time":282.786151639,"data":"sdbinst.exe                          2\n"}
+,{"stream_name":"stdout","time":282.786155429,"data":"nltest.exe                           2\n"}
+,{"stream_name":"stdout","time":282.786159195,"data":"hh.exe                               2\n"}
+,{"stream_name":"stdout","time":282.78616315,"data":"microsoft.workflow.compiler.exe      2\n"}
+,{"stream_name":"stdout","time":282.786168023,"data":"procdump64.exe                       2\n"}
+,{"stream_name":"stdout","time":282.786172056,"data":"fsutil.exe                           2\n"}
+,{"stream_name":"stdout","time":282.786175846,"data":"quser.exe                            2\n"}
+,{"stream_name":"stdout","time":282.794656116,"data":"\n"}
+,{"stream_name":"stdout","time":282.794687546,"data":"label vs any-rule-hit crosstab:\n"}
+,{"stream_name":"stdout","time":282.794692282,"data":" S_n_rules  False  True \n"}
+,{"stream_name":"stdout","time":282.794696131,"data":"label                  \n"}
+,{"stream_name":"stdout","time":282.794700944,"data":"0          14673   3676\n"}
+,{"stream_name":"stdout","time":282.794704784,"data":"1            427    862\n"}
+,{"stream_name":"stdout","time":282.79470886,"data":"DONE\n"}
+,{"stream_name":"stderr","time":286.616368029,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":286.6164087,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":287.053699212,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":287.053745227,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":288.469755979,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":290.087862701,"data":"[NbConvertApp] Writing 394374 bytes to __results__.html\n"}
+]

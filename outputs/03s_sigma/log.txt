@@ -1,0 +1,119 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+events.parquet candidates: ['/kaggle/input/notebooks/altuntarverdiyev/edr-12-splunk-parse/events.parquet']
+events: 381603
+category
+process_access          307861
+process_creation         15374
+file_delete              15269
+file_event               12681
+image_load                9565
+registry_add              7141
+network_connection        4487
+registry_set              4162
+dns_query                 2980
+pipe_created              1319
+process_termination        262
+driver_load                256
+create_stream_hash          74
+sysmon_4                    64
+create_remote_thread        37
+sysmon_16                   32
+file_change                 25
+wmi_event                    9
+clipboard                    4
+raw_access_thread            1
+table t_clipboard: 4 rows, 12 cols
+table t_create_remote_thread: 37 rows, 13 cols
+table t_create_stream_hash: 74 rows, 13 cols
+table t_dns_query: 2980 rows, 12 cols
+table t_driver_load: 256 rows, 10 cols
+table t_file_change: 25 rows, 13 cols
+table t_file_delete: 15269 rows, 13 cols
+table t_file_event: 12681 rows, 12 cols
+table t_image_load: 9565 rows, 19 cols
+table t_network_connection: 4487 rows, 22 cols
+table t_pipe_created: 1319 rows, 11 cols
+table t_process_access: 307861 rows, 16 cols
+table t_process_creation: 15374 rows, 26 cols
+table t_process_termination: 262 rows, 9 cols
+table t_raw_access_thread: 1 rows, 9 cols
+table t_registry_add: 7141 rows, 12 cols
+table t_registry_set: 4162 rows, 13 cols
+table t_sysmon_16: 32 rows, 7 cols
+table t_sysmon_4: 64 rows, 8 cols
+table t_wmi_event: 9 rows, 15 cols
+rule files under rules/windows: 2426
+rules processed in 121s; skipped files: {}
+conv
+ok               2216
+skip_category     210
+event-rule hits: 22754 | distinct rules hit: 258 | events with >=1 hit: 18677
+                                                                                                 title          level            category  n_hits
+952                                                                  HackTool - Generic Process Access           high      process_access  9638.0
+480                                                  Potential Binary Or Script Dropper Via PowerShell         medium          file_event  1881.0
+1554                                                        Non Interactive PowerShell Process Spawned            low    process_creation  1626.0
+481                                                       PowerShell Script Dropped Via PowerShell.EXE            low          file_event  1286.0
+1533                                                    Suspicious Execution of Powershell with Base64         medium    process_creation  1223.0
+1568                                                   Change PowerShell Policies to an Insecure Level         medium    process_creation  1030.0
+965                                                    Uncommon Process Access Rights For Target Image            low      process_access   850.0
+420                                                                    Dynamic CSharp Compile Artefact            low          file_event   577.0
+2113                                               Potential Lateral Movement via Windows Remote Shell         medium    process_creation   570.0
+1090                                                              Dynamic .NET Compilation Via Csc.EXE         medium    process_creation   500.0
+438                                                                HackTool - Powerup Write Hijack DLL           high          file_event   379.0
+732                                                                    New PowerShell Instance Created  informational        pipe_created   260.0
+958                                                    Potential Credential Dumping Activity Via LSASS         medium      process_access   221.0
+962                                                Potentially Suspicious GrantedAccess Flags On LSASS         medium      process_access   203.0
+1930                                                                          Local Accounts Discovery            low    process_creation   176.0
+483                                                                     PowerShell Module File Created            low          file_event   155.0
+1286                                                                  Suspicious Execution of Hostname            low    process_creation   129.0
+1499                                                          PowerShell Base64 Encoded Invoke Keyword           high    process_creation   128.0
+2145                                                                        WmiPrvSE Spawned A Process         medium    process_creation   118.0
+498                                Windows Shell/Scripting Application File Write to Suspicious Folder           high          file_event    63.0
+522                                                   Suspicious Binaries and Scripts in Public Folder           high          file_event    63.0
+2146                                        Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell         medium    process_creation    57.0
+1574                                                         Suspicious PowerShell Parameter Substring           high    process_creation    54.0
+1906                                       Elevated System Shell Spawned From Uncommon Parent Location         medium    process_creation    45.0
+710   Network Connection Initiated From Process Located In Potentially Suspicious Or Uncommon Location           high  network_connection    42.0
+1575                                                              Suspicious PowerShell Parent Process           high    process_creation    38.0
+1968                                    Windows Shell/Scripting Processes Spawning Suspicious Programs           high    process_creation    38.0
+955                                                                    HackTool - SysmonEnte Execution           high      process_access    36.0
+487                                                    PSScriptPolicyTest Creation By Uncommon Process         medium          file_event    36.0
+465                                                                         Office Macro File Creation            low          file_event    35.0
+2147                                                                 Suspicious WmiPrvSE Child Process           high    process_creation    35.0
+482                                                        Malicious PowerShell Scripts - FileCreation           high          file_event    33.0
+1394                                                                    Suspicious MSHTA Child Process           high    process_creation    33.0
+1493                                                        Suspicious Encoded PowerShell Command Line           high    process_creation    32.0
+1852                                                                  Suspicious Execution of Shutdown         medium    process_creation    32.0
+1916                             Potentially Suspicious Execution From Parent Process In Public Folder           high    process_creation    30.0
+1599                                                                       PUA - AdvancedRun Execution         medium    process_creation    30.0
+2204                                                         Sticky Key Like Backdoor Usage - Registry       critical      registry_event    28.0
+340                                       Creation Of a Suspicious ADS File Outside a Browser Download         medium  create_stream_hash    25.0
+723                                                                            CobaltStrike Named Pipe       critical        pipe_created    24.0
+2222                                                       CurrentVersion NT Autorun Keys Modification         medium        registry_set    24.0
+1741                                  Potential Defense Evasion Via Rename Of Highly Relevant Binaries           high    process_creation    19.0
+1527                                                         PowerShell Download and Execution Cradles           high    process_creation    19.0
+1573                                                Suspicious PowerShell Download and Execute Pattern           high    process_creation    18.0
+1547                                    Suspicious PowerShell Invocations - Specific - ProcessCreation         medium    process_creation    18.0
+1953                                                                          Suspicious Program Names           high    process_creation    18.0
+1932                                                                 LSASS Dump Keyword In CommandLine           high    process_creation    17.0
+1849                                                          Potential SPN Enumeration Via Setspn.EXE         medium    process_creation    16.0
+1187                                                                                  HH.EXE Execution            low    process_creation    16.0
+1686                                                                  Imports Registry Key From a File         medium    process_creation    15.0
+1246                                                                     HackTool - Mimikatz Execution           high    process_creation    13.0
+1528                                                                       PowerShell Download Pattern         medium    process_creation    13.0
+1552                                                Malicious PowerShell Commandlets - ProcessCreation           high    process_creation    13.0
+1391                                                                  Wscript Shell Run In CommandLine         medium    process_creation    13.0
+339                                                    Hidden Executable In NTFS Alternate Data Stream         medium  create_stream_hash    12.0
+1675                                                                          Reg Add Suspicious Paths           high    process_creation    12.0
+2365                                                       PUA - Sysinternal Tool Execution - Registry            low        registry_set    11.0
+1081                                              Suspicious High IntegrityLevel Conhost Legacy Option  informational    process_creation    11.0
+2367                                                     PUA - Sysinternals Tools Execution - Registry         medium        registry_set    11.0
+1189                                                         HTML Help HH.EXE Suspicious Child Process           high    process_creation    11.0
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 312678 bytes to __results__.html

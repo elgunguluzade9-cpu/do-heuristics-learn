@@ -1,0 +1,131 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+events.parquet candidates: ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/events.parquet']
+events: 721044
+category
+process_access          247003
+registry_add            146703
+security                133237
+image_load               73037
+registry_set             63449
+ps_module                35734
+file_event                6299
+network_connection        3419
+raw_access_thread         2753
+file_delete               2189
+pipe_created              1767
+process_creation          1449
+process_termination       1269
+ps_script                  798
+dns_query                  679
+file_change                639
+create_remote_thread       350
+file_block                 140
+create_stream_hash          76
+clipboard                   33
+wmi_event                    9
+sysmon_255                   6
+sysmon_4                     3
+registry_rename              1
+driver_load                  1
+process_tampering            1
+table t_clipboard: 33 rows, 20 cols
+table t_create_remote_thread: 350 rows, 24 cols
+table t_create_stream_hash: 76 rows, 18 cols
+table t_dns_query: 679 rows, 20 cols
+table t_driver_load: 1 rows, 16 cols
+table t_file_block: 140 rows, 14 cols
+table t_file_change: 639 rows, 20 cols
+table t_file_delete: 2189 rows, 21 cols
+table t_file_event: 6299 rows, 20 cols
+table t_image_load: 73037 rows, 28 cols
+table t_network_connection: 3419 rows, 30 cols
+table t_pipe_created: 1767 rows, 19 cols
+table t_process_access: 247003 rows, 26 cols
+table t_process_creation: 1449 rows, 35 cols
+table t_process_tampering: 1 rows, 12 cols
+table t_process_termination: 1269 rows, 18 cols
+table t_ps_module: 35734 rows, 17 cols
+table t_ps_script: 798 rows, 18 cols
+table t_raw_access_thread: 2753 rows, 18 cols
+table t_registry_add: 146703 rows, 19 cols
+table t_registry_rename: 1 rows, 14 cols
+table t_registry_set: 63449 rows, 20 cols
+table t_security: 133237 rows, 247 cols
+table t_sysmon_255: 6 rows, 12 cols
+table t_sysmon_4: 3 rows, 13 cols
+table t_wmi_event: 9 rows, 20 cols
+rule files under rules/windows: 2426
+rules processed in 106s; skipped files: {}
+conv
+ok               2216
+skip_category     210
+event-rule hits: 5621 | distinct rules hit: 233 | events with >=1 hit: 5419
+                                                                         title          level              category  n_hits
+753                             Alternate PowerShell Hosts - PowerShell Module         medium             ps_module  2575.0
+229                                                          User Logoff Event  informational                  None   833.0
+778            Suspicious PowerShell Invocations - Generic - PowerShell Module           high             ps_module   267.0
+173                                                 Password Policy Enumerated         medium                  None   262.0
+2338                                      Modification of IE Registry Settings            low          registry_set   168.0
+969                                          Suspicious Svchost Process Access           high        process_access   153.0
+772                              Malicious PowerShell Commandlets - PoshModule           high             ps_module    99.0
+337                            Remote Thread Creation In Uncommon Target Image         medium  create_remote_thread    92.0
+205                     Potentially Suspicious AccessMask Requested From LSASS         medium                  None    52.0
+955                                            HackTool - SysmonEnte Execution           high        process_access    46.0
+132                                            Windows Event Auditing Disabled            low                  None    45.0
+732                                            New PowerShell Instance Created  informational          pipe_created    40.0
+2184                                  Esentutl Volume Shadow Copy Service Keys           high        registry_event    37.0
+1081                      Suspicious High IntegrityLevel Conhost Legacy Option  informational      process_creation    37.0
+487                            PSScriptPolicyTest Creation By Uncommon Process         medium            file_event    33.0
+965                            Uncommon Process Access Rights For Target Image            low        process_access    28.0
+2209                    Registry Tampering by Potentially Suspicious Processes         medium        registry_event    27.0
+2167           Potential Defense Evasion Via Raw Disk Access By Uncommon Tools            low     raw_access_thread    25.0
+1930                                                  Local Accounts Discovery            low      process_creation    23.0
+670                                      Suspicious WSMAN Provider Image Loads         medium            image_load    22.0
+672                       Uncommon Connection to Active Directory Web Services         medium    network_connection    20.0
+1554                                Non Interactive PowerShell Process Spawned            low      process_creation    19.0
+696                               Network Connection Initiated Via Notepad.EXE           high    network_connection    19.0
+133                                  Important Windows Event Auditing Disabled           high                  None    18.0
+581                       PowerShell Core DLL Loaded By Non PowerShell Process         medium            image_load    16.0
+220                                                SysKey Registry Keys Access           high                  None    16.0
+1213                            HackTool - Empire PowerShell Launch Parameters           high      process_creation    16.0
+853                             Malicious PowerShell Commandlets - ScriptBlock           high             ps_script    15.0
+792                                       AMSI Bypass Pattern Assembly GetType           high             ps_script    15.0
+716                              Potential Remote PowerShell Session Initiated           high    network_connection    15.0
+183                     Remote PowerShell Sessions Network Connections (WinRM)           high                  None    15.0
+2310                                              New Application in AppCompat  informational          registry_set    15.0
+902                               Suspicious PowerShell Invocations - Specific           high             ps_script    15.0
+163                                       LSASS Access From Non System Account         medium                  None    15.0
+2252                              Windows Defender Exclusions Added - Registry         medium          registry_set    13.0
+958                            Potential Credential Dumping Activity Via LSASS         medium        process_access    13.0
+960              Remote LSASS Process Access Through Windows Remote Management           high        process_access    12.0
+1533                            Suspicious Execution of Powershell with Base64         medium      process_creation    12.0
+731                                            Alternate PowerShell Hosts Pipe         medium          pipe_created    11.0
+1971                                   Suspicious SYSTEM User Process Creation           high      process_creation    11.0
+1906               Elevated System Shell Spawned From Uncommon Parent Location         medium      process_creation    11.0
+699                                                Python Initiated Connection         medium    network_connection    10.0
+1580                                            Net WebClient Casing Anomalies           high      process_creation    10.0
+894           Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy            low             ps_script    10.0
+2423                                                    WMI Event Subscription         medium             wmi_event     9.0
+2110                            Remote PowerShell Session Host Process (WinRM)         medium      process_creation     9.0
+660                                     Unsigned DLL Loaded by Windows Utility         medium            image_load     7.0
+2224                                          Office Autorun Keys Modification         medium          registry_set     7.0
+101                                                Failed Logon From Public IP         medium                  None     7.0
+109                       Powerview Add-DomainObjectAcl DCSync AD Extend Right           high                  None     6.0
+113   Active Directory Replication from Non Machine Account - DcSync Indicator         medium                  None     6.0
+230                                VSSAudit Security Event Source Registration  informational                  None     6.0
+994                                        Audit Policy Tampering Via Auditpol           high      process_creation     6.0
+2175                          Removal of Potential COM Hijacking Registry Keys         medium       registry_delete     6.0
+2182                     Disable Security Events Logging Adding Reg Key MiniNt           high        registry_event     6.0
+125                              Processes Accessing the Microphone and Webcam         medium                  None     6.0
+169                                                   NetNTLM Downgrade Attack           high                  None     6.0
+99                                    External Remote RDP Logon from Public IP         medium                  None     6.0
+192                                         SMB Create Remote File Admin Share           high                  None     6.0
+499                               Windows Binaries Write Suspicious Extensions           high            file_event     5.0
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 312678 bytes to __results__.html

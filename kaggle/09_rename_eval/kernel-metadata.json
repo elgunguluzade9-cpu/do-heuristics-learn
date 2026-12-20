@@ -1,0 +1,14 @@
+{
+  "id": "altuntarverdiyev/edr-09-rename-eval",
+  "title": "edr-09-rename-eval",
+  "code_file": "s09_rename_eval.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["altuntarverdiyev/edr-03-sigma", "altuntarverdiyev/edr-04-windows", "altuntarverdiyev/edr-08-rename", "altuntarverdiyev/edr-03r-sigma", "altuntarverdiyev/edr-04r-windows", "altuntarverdiyev/edr-08p-rename-pe", "altuntarverdiyev/edr-03p-sigma", "altuntarverdiyev/edr-04p-windows"]
+}

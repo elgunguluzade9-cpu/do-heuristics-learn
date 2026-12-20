@@ -1,0 +1,4601 @@
+{
+ "otrf_commit": "d9d40ef123d2c87d5d3df28c96bcab4f0faccc87",
+ "otrf_metadata": [
+  {
+   "id": "SDWIN-190301125905",
+   "title": "Empire Powerview Add-DomainObjectAcl",
+   "techniques": [
+    "T1222.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_powerview_ldap_ntsecuritydescriptor.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190301174830",
+   "title": "Empire DCSync",
+   "techniques": [
+    "T1003.006"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_dcsync_dcerpc_drsuapi_DsGetNCChanges.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319020147",
+   "title": "Empire Net Local Administrators Group",
+   "techniques": [
+    "T1069.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_shell_net_localgroup_administrators.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319020729",
+   "title": "Empire Net Local Users",
+   "techniques": [
+    "T1087.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_shell_net_local_users.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319021158",
+   "title": "Empire Net Domain Users",
+   "techniques": [
+    "T1087.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_shell_samr_EnumDomainUsers.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319023812",
+   "title": "Empire Userland Registry Run Keys",
+   "techniques": [
+    "T1547.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/empire_persistence_registry_modification_run_keys_standard_user.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319024742",
+   "title": "Empire Userland Scheduled Tasks",
+   "techniques": [
+    "T1053.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/empire_schtasks_creation_standard_user.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319131123",
+   "title": "Empire Over-Pass-The-Hash",
+   "techniques": [
+    "T1550.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_over_pth_patch_lsass.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190319145126",
+   "title": "Rubeus Userland ASKTGT PTT",
+   "techniques": [
+    "T1003.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_shell_rubeus_asktgt_ptt.zip"
+   ],
+   "tools": [
+    "Empire",
+    "Rubeus"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190403133337",
+   "title": "IKEEXT Remote Service DLL Hijack",
+   "techniques": [
+    "T1574.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_shell_dcerpc_smb_service_dll_hijack.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518182022",
+   "title": "Empire VBS Execution",
+   "techniques": [
+    "T1059.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/empire_launcher_vbs.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518184306",
+   "title": "Empire Elevated WMI Eventing",
+   "techniques": [
+    "T1546.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/empire_wmi_local_event_subscriptions_elevated_user.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518200432",
+   "title": "Empire PSInject",
+   "techniques": [
+    "T1055.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_psinject_PEinjection.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518201207",
+   "title": "Empire Shell Net Domain Admins",
+   "techniques": [
+    "T1069.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_shell_rpc_samr_smb_group_domain_admins_standard_user.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518201922",
+   "title": "Empire WDigest Downgrade",
+   "techniques": [
+    "T1112"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_wdigest_downgrade.tar.gz"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": false
+  },
+  {
+   "id": "SDWIN-190518202151",
+   "title": "Empire Mimikatz LogonPasswords",
+   "techniques": [
+    "T1003.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_logonpasswords.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518203650",
+   "title": "Empire Enable RDP",
+   "techniques": [
+    "T1112"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_enable_rdp.tar.gz"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518210125",
+   "title": "Empire Invoke SMBExec",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_smbexec_dcerpc_smb_svcctl.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518210652",
+   "title": "Empire Invoke PsExec",
+   "techniques": [
+    "T1021"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_psexec_dcerpc_tcp_svcctl.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518211052",
+   "title": "Empire Invoke DCOM ShellWindows",
+   "techniques": [
+    "T1021.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_dcom_shellwindows_stager.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518211456",
+   "title": "Empire Invoke PSRemoting",
+   "techniques": [
+    "T1021.006"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_psremoting_stager.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518213907",
+   "title": "Empire Invoke Execute MSBuild",
+   "techniques": [
+    "T1047"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_msbuild_dcerpc_wmi_smb.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518221344",
+   "title": "Empire Invoke DLLInjection",
+   "techniques": [
+    "T1055.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_dllinjection_LoadLibrary_CreateRemoteThread.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518224039",
+   "title": "Empire Find Local Admin Access",
+   "techniques": [
+    "T1069.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_find_localadmin_smb_svcctl_OpenSCManager.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518230752",
+   "title": "Empire Mimikatz Extract Kerberos Keys",
+   "techniques": [
+    "T1003.004"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_extract_keys.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190518235535",
+   "title": "Empire Mimikatz Backup Keys",
+   "techniques": [
+    "T1003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_backupkeys_dcerpc_smb_lsarpc.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190519005224",
+   "title": "Empire Remote Get Session",
+   "techniques": [
+    "T1049"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_getsession_dcerpc_smb_srvsvc_NetSessEnum.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190625103712",
+   "title": "Empire Mimikatz SAM Extract Hashes",
+   "techniques": [
+    "T1003.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_sam_access.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-190625133822",
+   "title": "Empire Reg Dump SAM Hive",
+   "techniques": [
+    "T1003.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_shell_reg_dump_sam.zip"
+   ],
+   "tools": [
+    "Remote Desktop Protocol"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-191027055035",
+   "title": "RDP TaskManager LSASS Dump",
+   "techniques": [
+    "T1003.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/rdp_interactive_taskmanager_lsass_dump.zip"
+   ],
+   "tools": [
+    "RDP"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-191027223020",
+   "title": "Covenant ShellCmd InstallUtil",
+   "techniques": [
+    "T1218.004"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/covenant_installutil.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-191225045202",
+   "title": "Empire Invoke InternalMonologue",
+   "techniques": [
+    "T1112"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_monologue_netntlm_downgrade.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200609225055",
+   "title": "MSF Record Mic",
+   "techniques": [
+    "T1123"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/collection/host/msf_record_mic.zip"
+   ],
+   "tools": [
+    "Metasploit"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200721232741",
+   "title": "Empire Regsvr32 Execution",
+   "techniques": [
+    "T1218.010"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/empire_launcher_sct_regsvr32.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200722001847",
+   "title": "Empire Elevated Registry Run Keys",
+   "techniques": [
+    "T1547.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/empire_persistence_registry_modification_run_keys_elevated_user.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200724174200",
+   "title": "Covenant Remote WMI Eventing ActiveScriptEventConsumers",
+   "techniques": [
+    "T1047"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_wmi_remote_event_subscription_ActiveScriptEventConsumers.zip"
+   ],
+   "tools": [
+    "shell"
+   ],
+   "has_adv_view": false
+  },
+  {
+   "id": "SDWIN-200805020926",
+   "title": "Covenant DCSync",
+   "techniques": [
+    "T1003.006"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/covenant_dcsync_dcerpc_drsuapi_DsGetNCChanges.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200805034820",
+   "title": "Covenant SC.exe Utility Query",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_sc_query_dcerpc_smb_svcctl.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806012009",
+   "title": "Covenant SharpSC Query",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_sharpsc_query_dcerpc_smb_svcctl.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806015757",
+   "title": "Covenant Remote File Copy",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_copy_smb_CreateRequest.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_copy_smb_CreateRequest.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806022635",
+   "title": "Covenant SharpSC Create",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_sharpsc_create_dcerpc_smb_svcctl.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806030120",
+   "title": "Covenant SharpSC Start",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_sharpsc_start_dcerpc_smb_svcctl.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806031938",
+   "title": "Covenant SharpSC Stop Service",
+   "techniques": [
+    "T1021.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_sharpsc_stop_dcerpc_smb_svcctl.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806035621",
+   "title": "Covenant SharpWMI Exec",
+   "techniques": [
+    "T1047"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_sharpwmi_create_dcerpc_wmi.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806115603",
+   "title": "Covenant PowerShell Remoting Command",
+   "techniques": [
+    "T1021.006"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_psremoting_command.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200806130039",
+   "title": "Covenant GetDomainGroup Domain Admins",
+   "techniques": [
+    "T1069.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/covenant_getdomaingroup_ldap_searchrequest_domain_admins.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200807103913",
+   "title": "Empire Mimikatz Lsadump LSA Patch",
+   "techniques": [
+    "T1003.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_lsadump_patch.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200904032946",
+   "title": "Invoke BypassUAC FodHelper",
+   "techniques": [
+    "T1548.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/privilege_escalation/host/empire_uac_shellapi_fodhelper.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200914080546",
+   "title": "Empire Remote WMIC Add User",
+   "techniques": [
+    "T1047"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_wmic_add_user_backdoor.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200916232559",
+   "title": "Mimikatz Netlogon Unauthenticated NetrServerAuthenticate2",
+   "techniques": [
+    "T1210"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/mimikatz_CVE-2020-1472_Unauthenticated_NetrServerAuthenticate2.zip"
+   ],
+   "tools": [
+    "Covenant",
+    "mimikatz",
+    "SharpZeroLogon"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200917174542",
+   "title": "DCOM ExecuteExcel4macro",
+   "techniques": [
+    "T1021.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_dcom_executeexcel4macro_allowed.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200918145959",
+   "title": "DCOM RegisterXLL",
+   "techniques": [
+    "T1021.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_dcom_registerxll.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200921001437",
+   "title": "Empire Invoke WMI",
+   "techniques": [
+    "T1047"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_wmi_dcerpc_wmi_IWbemServices_ExecMethod.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200921175806",
+   "title": "Empire Elevated Scheduled Tasks",
+   "techniques": [
+    "T1053.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/empire_schtasks_creation_execution_elevated_user.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200921230246",
+   "title": "Rubeus Elevated ASKTGT CreateNetOnly",
+   "techniques": [
+    "T1003.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_shell_rubeus_asktgt_createnetonly.zip"
+   ],
+   "tools": [
+    "Empire",
+    "Rubeus"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-200922042230",
+   "title": "Empire Powerdump Extract Hashes",
+   "techniques": [
+    "T1003.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_powerdump_sam_access.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201009173318",
+   "title": "Covenant Remote WMI Wbemcomn DLL Hijacking",
+   "techniques": [
+    "T1047"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_wmi_wbemcomn_dll_hijack.zip"
+   ],
+   "tools": [
+    "Covenant",
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201009183000",
+   "title": "Covenant Remote DCOM Iertutil DLL Hijacking",
+   "techniques": [
+    "T1021.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_dcom_iertutil_dll_hijack.zip"
+   ],
+   "tools": [
+    "Covenant",
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201012183248",
+   "title": "Covenant Wuauclt CreateRemoteThread Execution",
+   "techniques": [
+    "T1218"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/covenant_lolbin_wuauclt_createremotethread.zip"
+   ],
+   "tools": [
+    "Covenant"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201017061100",
+   "title": "WMIC Remote XSL Jscript Execution",
+   "techniques": [
+    "T1220"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/wmic_remote_xsl_jscript.zip"
+   ],
+   "tools": [
+    "ART"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201018195009",
+   "title": "Lsass Memory Dump via Comsvcs.dll",
+   "techniques": [
+    "T1003.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/psh_lsass_memory_dump_comsvcs.zip"
+   ],
+   "tools": [
+    "Powershell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201018225619",
+   "title": "Lsass Memory Dump via Syscalls",
+   "techniques": [
+    "T1003.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/cmd_lsass_memory_dumpert_syscalls.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201019002900",
+   "title": "SAM Copy via Esentutl VSS",
+   "techniques": [
+    "T1003.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/cmd_sam_copy_esentutl.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201019033054",
+   "title": "Psexec Reg LSA Secrets Dump",
+   "techniques": [
+    "T1003.004"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/cmd_psexec_lsa_secrets_dump.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201019224718",
+   "title": "Logon Scripts via UserInitMprLogonScript",
+   "techniques": [
+    "T1037.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/cmd_userinitmprlogonscript_batch.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201019232515",
+   "title": "Mavinject Process DLL Injection",
+   "techniques": [
+    "T1055"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_mavinject_dll_notepad.zip"
+   ],
+   "tools": [
+    "powershell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201020013208",
+   "title": "UI Prompt For Credentials Function",
+   "techniques": [
+    "T1056.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/psh_input_capture_promptforcreds.zip"
+   ],
+   "tools": [
+    "powershell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201021001911",
+   "title": "Netsh Open FW Proxy Ports",
+   "techniques": [
+    "T1562.004"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_netsh_fw_mod_open_ports.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201021204544",
+   "title": "Service Modification Fax",
+   "techniques": [
+    "T1543.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/privilege_escalation/host/cmd_service_mod_fax.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201021232814",
+   "title": "Internet Explorer Version Discovery",
+   "techniques": [
+    "T1518"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/cmd_discover_iexplorer_version_registry.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022002145",
+   "title": "HH Execution of Local Compiled HTML Payload",
+   "techniques": [
+    "T1218.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_hh_local_html_payload.zip"
+   ],
+   "tools": [
+    "powershell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022013121",
+   "title": "Control Panel Execution",
+   "techniques": [
+    "T1218.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_control_panel_execution.zip"
+   ],
+   "tools": [
+    "powershell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022015432",
+   "title": "CMSTP Proxy Execution",
+   "techniques": [
+    "T1218.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_cmstp_execution_bypassuac.zip"
+   ],
+   "tools": [
+    "powershell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022022144",
+   "title": "Mshta Javascript GetObject Sct",
+   "techniques": [
+    "T1218.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_mshta_javascript_getobject_sct.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022025808",
+   "title": "Mshta VBScript Execute PowerShell",
+   "techniques": [
+    "T1218.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_mshta_vbscript_execute_psh.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022035214",
+   "title": "Mshta HTML Application (HTA) Execution",
+   "techniques": [
+    "T1218.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_mshta_html_application_execution.zip"
+   ],
+   "tools": [
+    "PowerShell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201022042947",
+   "title": "PurpleSharp Active Directory Playbook I",
+   "techniques": [
+    "T1110.003",
+    "T1558.003",
+    "T1135",
+    "T1021.006"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/purplesharp_ad_playbook_I.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201023020513",
+   "title": "Register-CimProvider Execute Dll",
+   "techniques": [
+    "T1218"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_register_cimprovider_execute_dll.zip"
+   ],
+   "tools": [
+    "PowerShell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201023023651",
+   "title": "Bitsadmin Download Malicious File",
+   "techniques": [
+    "T1197"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_bitsadmin_download_psh_script.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201023031210",
+   "title": "PurpleSharp PE Injection CreateRemoteThread",
+   "techniques": [
+    "T1055.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/purplesharp_pe_injection_createremotethread.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201026235835",
+   "title": "Process Herpaderping Mimikatz",
+   "techniques": [
+    "T1055"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_process_herpaderping_snippingtool.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201028191914",
+   "title": "Windows Vault Web Credentials",
+   "techniques": [
+    "T1055"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/psh_windows_vault_web_credentials.zip"
+   ],
+   "tools": [
+    "PowerShell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201029001615",
+   "title": "Python HTTP Server",
+   "techniques": [
+    "T1059"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/psh_python_webserver.zip"
+   ],
+   "tools": [
+    "PowerShell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201029202324",
+   "title": "SharpView PCRE.NET",
+   "techniques": [
+    "T1059"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/cmd_sharpview_pcre_net.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201102041306",
+   "title": "PowerShell HTTP Listener",
+   "techniques": [
+    "T1059.001"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/psh_powershell_httplistener.zip"
+   ],
+   "tools": [
+    "PowerShell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201102163918",
+   "title": "Seatbelt Group User Discovery",
+   "techniques": [
+    "T1012"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/cmd_seatbelt_group_user.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201219070027",
+   "title": "Remote Scheduled Task Creation",
+   "techniques": [
+    "T1053.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/schtask_create.zip"
+   ],
+   "tools": [
+    "Cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-201219075059",
+   "title": "Remote Scheduled Task Modification",
+   "techniques": [
+    "T1053.005"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/schtask_modification.zip"
+   ],
+   "tools": [
+    "PowerShell"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-210314014019",
+   "title": "Exchange ProxyLogon SSRF RCE Vuln POC",
+   "techniques": [
+    "T1505.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/proxylogon_ssrf_rce_poc.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-210427020247",
+   "title": "Export ADFS Database Configuration Remotely",
+   "techniques": [
+    "T0000"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/aadinternals_export_adfsdatabaseconfig_remotely.zip"
+   ],
+   "tools": [
+    "AADInternals"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-210611210814",
+   "title": "APT Simulator Cobalt Strike",
+   "techniques": [
+    "T1134.002",
+    "T1134.001"
+   ],
+   "host_links": [],
+   "tools": [
+    "APT Simulator"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-220630130349",
+   "title": "Disabling Windows Event Logging via Audit Policy Modification",
+   "techniques": [
+    "T1562.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/auditpol_system_user_auditpolicy_modification.zip"
+   ],
+   "tools": [
+    "auditpol.exe"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-220703123711",
+   "title": "Disabling Process Command Line Logging via Registry Modification",
+   "techniques": [
+    "T1562.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/reg_cmd_process_commandline_logging_disabled.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/reg_meterpreter_process_commandline_logging_disabled.zip"
+   ],
+   "tools": [
+    "reg.exe",
+    "Metasploit"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-220705170038",
+   "title": "Modifying Security Event Log File Path via Modification of Log Configuration",
+   "techniques": [
+    "T1562.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_wevtutil_modify_security_eventlog_path.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-220708104215",
+   "title": "Stopping Event Log Service via Modification of Start Up Type",
+   "techniques": [
+    "T1562.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_disable_eventlog_service_startuptype_modification.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/reg_disable_eventlog_service_startuptype_modification_via_registry.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_disable_eventlog_service_startuptype_modification_via_registry.zip"
+   ],
+   "tools": [
+    "cmd",
+    "Metasploit",
+    "Metasploit"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-220708104300",
+   "title": "Stopping Event Log Service after Stopping Depending Services",
+   "techniques": [
+    "T1562.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_psh_stop_netprofm_eventlog_before_reboot.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_psh_stop_netprofm_eventlog_after_reboot.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_metasploit_stop_netprofm_eventlog_before_reboot.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_metasploit_stop_netprofm_eventlog_after_reboot.zip"
+   ],
+   "tools": [
+    "PowerShell",
+    "Metasploit"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-220803205800",
+   "title": "Stopping Event Logging via Creation of MiniNt Registry Key",
+   "techniques": [
+    "T1562.002"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/reg_stop_event_logging_controlset_minint_key.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/reg_stop_event_logging_controlset001_minint_key.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_stop_event_logging_controlset_minint_key.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/psh_stop_event_logging_controlset001_minint_key.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_stop_event_logging_controlset_minint_key.zip",
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_stop_event_logging_controlset001_minint_key.zip"
+   ],
+   "tools": [
+    "cmd",
+    "Metasploit",
+    "Metasploit"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-230718150800",
+   "title": "Dumping NTDS.dit from Volume Shadow Copy",
+   "techniques": [
+    "T1003.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/cmd_copy_ntds_from_volume_shadow_copy.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-230718151900",
+   "title": "Dumping NTDS.dit using NTDSutil",
+   "techniques": [
+    "T1003.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/cmd_dumping_ntds_dit_file_ntdsutil.zip"
+   ],
+   "tools": [
+    "cmd"
+   ],
+   "has_adv_view": true
+  },
+  {
+   "id": "SDWIN-230720004300",
+   "title": "Dumping NTDS.dit using NinjaCopy",
+   "techniques": [
+    "T1003.003"
+   ],
+   "host_links": [
+    "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_ninjacopy_dumping_ntds_dit_file.zip"
+   ],
+   "tools": [
+    "Empire"
+   ],
+   "has_adv_view": true
+  }
+ ],
+ "otrf_inspect": {
+  "SDWIN-190301125905": {
+   "n_events": 9002,
+   "keys": [
+    [
+     "Keywords",
+     9002
+    ],
+    [
+     "SeverityValue",
+     9002
+    ],
+    [
+     "EventID",
+     9002
+    ],
+    [
+     "ExecutionProcessID",
+     9002
+    ],
+    [
+     "Channel",
+     9002
+    ],
+    [
+     "host",
+     9002
+    ],
+    [
+     "EventReceivedTime",
+     9002
+    ],
+    [
+     "ThreadID",
+     9002
+    ],
+    [
+     "Opcode",
+     9002
+    ],
+    [
+     "EventTime",
+     9002
+    ],
+    [
+     "@timestamp",
+     9002
+    ],
+    [
+     "SourceModuleType",
+     9002
+    ],
+    [
+     "port",
+     9002
+    ],
+    [
+     "RecordNumber",
+     9002
+    ],
+    [
+     "Task",
+     9002
+    ],
+    [
+     "@version",
+     9002
+    ],
+    [
+     "SourceModuleName",
+     9002
+    ],
+    [
+     "Severity",
+     9002
+    ],
+    [
+     "SourceName",
+     9002
+    ],
+    [
+     "tags",
+     9002
+    ],
+    [
+     "Hostname",
+     9002
+    ],
+    [
+     "Category",
+     9000
+    ],
+    [
+     "EventType",
+     8469
+    ],
+    [
+     "ProviderGuid",
+     6213
+    ],
+    [
+     "OpcodeValue",
+     6213
+    ],
+    [
+     "Version",
+     6213
+    ],
+    [
+     "AccountType",
+     5074
+    ],
+    [
+     "UserID",
+     5074
+    ],
+    [
+     "AccountName",
+     5074
+    ],
+    [
+     "Domain",
+     5074
+    ],
+    [
+     "Message",
+     3931
+    ],
+    [
+     "ActivityID",
+     2805
+    ],
+    [
+     "ERROR_EVT_UNRESOLVED",
+     2788
+    ],
+    [
+     "Payload",
+     2785
+    ],
+    [
+     "ContextInfo",
+     2785
+    ],
+    [
+     "UtcTime",
+     2283
+    ],
+    [
+     "RuleName",
+     2283
+    ],
+    [
+     "SourceProcessId",
+     1375
+    ],
+    [
+     "TargetProcessId",
+     1375
+    ],
+    [
+     "SourceImage",
+     1256
+    ],
+    [
+     "SourceProcessGUID",
+     1256
+    ],
+    [
+     "TargetImage",
+     1256
+    ],
+    [
+     "GrantedAccess",
+     1256
+    ],
+    [
+     "SourceThreadId",
+     1256
+    ],
+    [
+     "TargetProcessGUID",
+     1256
+    ],
+    [
+     "CallTrace",
+     1256
+    ],
+    [
+     "ProcessGuid",
+     1027
+    ],
+    [
+     "Image",
+     1027
+    ],
+    [
+     "ProcessId",
+     1020
+    ],
+    [
+     "SubjectDomainName",
+     797
+    ],
+    [
+     "SubjectUserSid",
+     797
+    ],
+    [
+     "SubjectLogonId",
+     797
+    ],
+    [
+     "SubjectUserName",
+     797
+    ],
+    [
+     "ProcessName",
+     578
+    ],
+    [
+     "EventTypeOrignal",
+     533
+    ],
+    [
+     "ObjectServer",
+     533
+    ],
+    [
+     "TargetObject",
+     528
+    ],
+    [
+     "HandleId",
+     486
+    ],
+    [
+     "Hashes",
+     405
+    ],
+    [
+     "Company",
+     403
+    ],
+    [
+     "FileVersion",
+     403
+    ],
+    [
+     "Product",
+     403
+    ],
+    [
+     "OriginalFileName",
+     403
+    ],
+    [
+     "Description",
+     401
+    ],
+    [
+     "ImageLoaded",
+     394
+    ],
+    [
+     "Signed",
+     394
+    ],
+    [
+     "SignatureStatus",
+     394
+    ],
+    [
+     "Signature",
+     394
+    ],
+    [
+     "SourcePort",
+     342
+    ],
+    [
+     "Protocol",
+     342
+    ],
+    [
+     "Application",
+     314
+    ],
+    [
+     "FilterRTID",
+     314
+    ],
+    [
+     "LayerRTID",
+     314
+    ],
+    [
+     "LayerName",
+     314
+    ],
+    [
+     "SourceAddress",
+     314
+    ],
+    [
+     "ObjectType",
+     277
+    ],
+    [
+     "AccessMask",
+     274
+    ],
+    [
+     "AccessList",
+     274
+    ],
+    [
+     "ObjectName",
+     246
+    ],
+    [
+     "ResourceAttributes",
+     238
+    ],
+    [
+     "PrivilegeList",
+     190
+    ],
+    [
+     "RemoteUserID",
+     160
+    ],
+    [
+     "Direction",
+     160
+    ],
+    [
+     "DestPort",
+     160
+    ],
+    [
+     "DestAddress",
+     160
+    ],
+    [
+     "RemoteMachineID",
+     160
+    ],
+    [
+     "AccessReason",
+     149
+    ],
+    [
+     "Details",
+     132
+    ],
+    [
+     "TransactionId",
+     121
+    ],
+    [
+     "RestrictedSidCount",
+     121
+    ],
+    [
+     "SourceHandleId",
+     119
+    ],
+    [
+     "TargetHandleId",
+     119
+    ],
+    [
+     "TargetUserName",
+     101
+    ],
+    [
+     "TargetDomainName",
+     101
+    ],
+    [
+     "TargetLogonId",
+     97
+    ],
+    [
+     "TargetUserSid",
+     97
+    ],
+    [
+     "LogonType",
+     78
+    ],
+    [
+     "IpAddress",
+     62
+    ],
+    [
+     "IpPort",
+     62
+    ],
+    [
+     "Service",
+     47
+    ],
+    [
+     "LogonGuid",
+     40
+    ],
+    [
+     "User",
+     39
+    ],
+    [
+     "TransmittedServices",
+     31
+    ],
+    [
+     "TargetFilename",
+     31
+    ],
+    [
+     "ShareName",
+     31
+    ],
+    [
+     "ShareLocalPath",
+     31
+    ],
+    [
+     "CreationUtcTime",
+     29
+    ],
+    [
+     "RelativeTargetName",
+     28
+    ],
+    [
+     "SourcePortName",
+     28
+    ],
+    [
+     "DestinationPort",
+     28
+    ],
+    [
+     "SourceHostname",
+     28
+    ],
+    [
+     "DestinationIp",
+     28
+    ],
+    [
+     "SourceIp",
+     28
+    ],
+    [
+     "DestinationIsIpv6",
+     28
+    ],
+    [
+     "Initiated",
+     28
+    ],
+    [
+     "SourceIsIpv6",
+     28
+    ],
+    [
+     "DestinationPortName",
+     28
+    ],
+    [
+     "DestinationHostname",
+     28
+    ],
+    [
+     "VirtualAccount",
+     27
+    ],
+    [
+     "AuthenticationPackageName",
+     27
+    ],
+    [
+     "LmPackageName",
+     27
+    ],
+    [
+     "ImpersonationLevel",
+     27
+    ],
+    [
+     "ElevatedToken",
+     27
+    ],
+    [
+     "WorkstationName",
+     27
+    ],
+    [
+     "TargetOutboundUserName",
+     27
+    ],
+    [
+     "TargetOutboundDomainName",
+     27
+    ],
+    [
+     "LogonProcessName",
+     27
+    ],
+    [
+     "KeyLength",
+     27
+    ],
+    [
+     "TargetLinkedLogonId",
+     27
+    ],
+    [
+     "RestrictedAdminMode",
+     27
+    ],
+    [
+     "EventIdx",
+     27
+    ],
+    [
+     "GroupMembership",
+     27
+    ],
+    [
+     "EventCountTotal",
+     27
+    ],
+    [
+     "CommandLine",
+     18
+    ],
+    [
+     "Status",
+     15
+    ],
+    [
+     "Device",
+     13
+    ],
+    [
+     "EnabledPrivilegeList",
+     10
+    ],
+    [
+     "DisabledPrivilegeList",
+     10
+    ],
+    [
+     "ParentImage",
+     9
+    ],
+    [
+     "CurrentDirectory",
+     9
+    ],
+    [
+     "IntegrityLevel",
+     9
+    ],
+    [
+     "TerminalSessionId",
+     9
+    ],
+    [
+     "ParentProcessGuid",
+     9
+    ],
+    [
+     "ParentCommandLine",
+     9
+    ],
+    [
+     "ParentProcessId",
+     9
+    ],
+    [
+     "LogonId",
+     9
+    ],
+    [
+     "MandatoryLabel",
+     9
+    ],
+    [
+     "ParentProcessName",
+     9
+    ],
+    [
+     "NewProcessName",
+     9
+    ],
+    [
+     "TokenElevationType",
+     9
+    ]
+   ],
+   "channels": [
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4103)",
+     2785
+    ],
+    [
+     "('Windows PowerShell', 800)",
+     2771
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 10)",
+     1256
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 12)",
+     396
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 7)",
+     394
+    ],
+    [
+     "('Security', 4658)",
+     146
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 13)",
+     132
+    ],
+    [
+     "('Security', 5156)",
+     128
+    ],
+    [
+     "('Security', 5158)",
+     101
+    ],
+    [
+     "('security', 4658)",
+     94
+    ],
+    [
+     "('Security', 4690)",
+     72
+    ],
+    [
+     "('Security', 4656)",
+     72
+    ],
+    [
+     "('Security', 4663)",
+     72
+    ],
+    [
+     "('security', 5158)",
+     53
+    ],
+    [
+     "('security', 4690)",
+     47
+    ],
+    [
+     "('security', 4656)",
+     47
+    ],
+    [
+     "('security', 4663)",
+     47
+    ],
+    [
+     "('security', 4673)",
+     43
+    ],
+    [
+     "('security', 5156)",
+     32
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 11)",
+     29
+    ],
+    [
+     "('Security', 5145)",
+     28
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 3)",
+     28
+    ],
+    [
+     "('Security', 4624)",
+     26
+    ],
+    [
+     "('Security', 4627)",
+     26
+    ],
+    [
+     "('Security', 4634)",
+     23
+    ],
+    [
+     "('Security', 4672)",
+     18
+    ],
+    [
+     "('Windows PowerShell', 600)",
+     16
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 9)",
+     13
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 5)",
+     11
+    ],
+    [
+     "('Security', 4689)",
+     9
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 1)",
+     9
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 22)",
+     8
+    ],
+    [
+     "('Security', 4688)",
+     7
+    ],
+    [
+     "('Security', 4703)",
+     6
+    ],
+    [
+     "('Security', 5136)",
+     6
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 18)",
+     5
+    ],
+    [
+     "('Microsoft-Windows-TaskScheduler/Operational', 129)",
+     4
+    ],
+    [
+     "('Security', 4673)",
+     4
+    ],
+    [
+     "('Security', 4769)",
+     4
+    ],
+    [
+     "('security', 4703)",
+     4
+    ],
+    [
+     "('Security', 5140)",
+     3
+    ],
+    [
+     "('Security', 4662)",
+     3
+    ],
+    [
+     "('Security', 4739)",
+     3
+    ],
+    [
+     "('Security', 4670)",
+     2
+    ],
+    [
+     "('System', 1500)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 23)",
+     2
+    ],
+    [
+     "('Windows PowerShell', 400)",
+     2
+    ],
+    [
+     "('Security', 4661)",
+     2
+    ],
+    [
+     "('security', 4688)",
+     2
+    ],
+    [
+     "('security', 4689)",
+     2
+    ],
+    [
+     "('Security', 4702)",
+     1
+    ],
+    [
+     "('security', 4670)",
+     1
+    ],
+    [
+     "('security', 4672)",
+     1
+    ],
+    [
+     "('security', 4624)",
+     1
+    ],
+    [
+     "('security', 4627)",
+     1
+    ],
+    [
+     "('security', 4634)",
+     1
+    ],
+    [
+     "('security', 4702)",
+     1
+    ]
+   ]
+  },
+  "SDWIN-200721232741": {
+   "n_events": 2390,
+   "keys": [
+    [
+     "Task",
+     2390
+    ],
+    [
+     "EventReceivedTime",
+     2390
+    ],
+    [
+     "port",
+     2390
+    ],
+    [
+     "SeverityValue",
+     2390
+    ],
+    [
+     "Keywords",
+     2390
+    ],
+    [
+     "@version",
+     2390
+    ],
+    [
+     "SourceModuleType",
+     2390
+    ],
+    [
+     "tags",
+     2390
+    ],
+    [
+     "SourceName",
+     2390
+    ],
+    [
+     "Channel",
+     2390
+    ],
+    [
+     "SourceModuleName",
+     2390
+    ],
+    [
+     "Message",
+     2390
+    ],
+    [
+     "@timestamp",
+     2390
+    ],
+    [
+     "Hostname",
+     2390
+    ],
+    [
+     "host",
+     2390
+    ],
+    [
+     "ExecutionProcessID",
+     2390
+    ],
+    [
+     "EventType",
+     2390
+    ],
+    [
+     "EventTime",
+     2390
+    ],
+    [
+     "Severity",
+     2390
+    ],
+    [
+     "EventID",
+     2390
+    ],
+    [
+     "ThreadID",
+     2390
+    ],
+    [
+     "RecordNumber",
+     2390
+    ],
+    [
+     "ProviderGuid",
+     2335
+    ],
+    [
+     "Version",
+     2335
+    ],
+    [
+     "OpcodeValue",
+     2335
+    ],
+    [
+     "ProcessId",
+     2268
+    ],
+    [
+     "Domain",
+     1823
+    ],
+    [
+     "UserID",
+     1823
+    ],
+    [
+     "AccountType",
+     1823
+    ],
+    [
+     "AccountName",
+     1823
+    ],
+    [
+     "RuleName",
+     1762
+    ],
+    [
+     "UtcTime",
+     1762
+    ],
+    [
+     "ProcessGuid",
+     1497
+    ],
+    [
+     "Image",
+     1497
+    ],
+    [
+     "EventTypeOrignal",
+     902
+    ],
+    [
+     "TargetObject",
+     896
+    ],
+    [
+     "Opcode",
+     628
+    ],
+    [
+     "Category",
+     627
+    ],
+    [
+     "Hashes",
+     545
+    ],
+    [
+     "Product",
+     542
+    ],
+    [
+     "Description",
+     542
+    ],
+    [
+     "OriginalFileName",
+     542
+    ],
+    [
+     "FileVersion",
+     542
+    ],
+    [
+     "Company",
+     542
+    ],
+    [
+     "SignatureStatus",
+     535
+    ],
+    [
+     "Signed",
+     535
+    ],
+    [
+     "Signature",
+     535
+    ],
+    [
+     "ImageLoaded",
+     535
+    ],
+    [
+     "SourceProcessId",
+     316
+    ],
+    [
+     "TargetProcessId",
+     316
+    ],
+    [
+     "SubjectUserSid",
+     271
+    ],
+    [
+     "SubjectUserName",
+     271
+    ],
+    [
+     "SubjectDomainName",
+     271
+    ],
+    [
+     "SubjectLogonId",
+     271
+    ],
+    [
+     "SourceProcessGUID",
+     265
+    ],
+    [
+     "SourceThreadId",
+     265
+    ],
+    [
+     "GrantedAccess",
+     265
+    ],
+    [
+     "TargetImage",
+     265
+    ],
+    [
+     "TargetProcessGUID",
+     265
+    ],
+    [
+     "CallTrace",
+     265
+    ],
+    [
+     "SourceImage",
+     265
+    ],
+    [
+     "SourcePort",
+     264
+    ],
+    [
+     "Protocol",
+     264
+    ],
+    [
+     "FilterRTID",
+     239
+    ],
+    [
+     "LayerName",
+     239
+    ],
+    [
+     "SourceAddress",
+     239
+    ],
+    [
+     "Application",
+     239
+    ],
+    [
+     "LayerRTID",
+     239
+    ],
+    [
+     "Direction",
+     216
+    ],
+    [
+     "RemoteUserID",
+     216
+    ],
+    [
+     "RemoteMachineID",
+     216
+    ],
+    [
+     "DestAddress",
+     216
+    ],
+    [
+     "DestPort",
+     216
+    ],
+    [
+     "Details",
+     214
+    ],
+    [
+     "ProcessName",
+     209
+    ],
+    [
+     "ObjectServer",
+     194
+    ],
+    [
+     "HandleId",
+     187
+    ],
+    [
+     "ObjectType",
+     86
+    ],
+    [
+     "ObjectName",
+     86
+    ],
+    [
+     "ResourceAttributes",
+     84
+    ],
+    [
+     "AccessList",
+     84
+    ],
+    [
+     "AccessMask",
+     84
+    ],
+    [
+     "ActivityID",
+     63
+    ],
+    [
+     "PrivilegeList",
+     60
+    ],
+    [
+     "Payload",
+     54
+    ],
+    [
+     "ContextInfo",
+     54
+    ],
+    [
+     "TargetHandleId",
+     51
+    ],
+    [
+     "SourceHandleId",
+     51
+    ],
+    [
+     "RestrictedSidCount",
+     51
+    ],
+    [
+     "TransactionId",
+     51
+    ],
+    [
+     "AccessReason",
+     51
+    ],
+    [
+     "User",
+     35
+    ],
+    [
+     "DestinationPort",
+     25
+    ],
+    [
+     "SourceIp",
+     25
+    ],
+    [
+     "SourceHostname",
+     25
+    ],
+    [
+     "SourceIsIpv6",
+     25
+    ],
+    [
+     "DestinationPortName",
+     25
+    ],
+    [
+     "Initiated",
+     25
+    ],
+    [
+     "DestinationIp",
+     25
+    ],
+    [
+     "DestinationHostname",
+     25
+    ],
+    [
+     "SourcePortName",
+     25
+    ],
+    [
+     "DestinationIsIpv6",
+     25
+    ],
+    [
+     "TargetUserSid",
+     24
+    ],
+    [
+     "TargetUserName",
+     24
+    ],
+    [
+     "TargetLogonId",
+     24
+    ],
+    [
+     "TargetDomainName",
+     24
+    ],
+    [
+     "TargetFilename",
+     20
+    ],
+    [
+     "CreationUtcTime",
+     17
+    ],
+    [
+     "CommandLine",
+     14
+    ],
+    [
+     "DisabledPrivilegeList",
+     11
+    ],
+    [
+     "EnabledPrivilegeList",
+     11
+    ],
+    [
+     "LogonGuid",
+     9
+    ],
+    [
+     "ParentImage",
+     7
+    ],
+    [
+     "TerminalSessionId",
+     7
+    ],
+    [
+     "ParentCommandLine",
+     7
+    ],
+    [
+     "IntegrityLevel",
+     7
+    ],
+    [
+     "ParentProcessId",
+     7
+    ],
+    [
+     "LogonId",
+     7
+    ],
+    [
+     "ParentProcessGuid",
+     7
+    ],
+    [
+     "CurrentDirectory",
+     7
+    ],
+    [
+     "NewProcessId",
+     7
+    ],
+    [
+     "TokenElevationType",
+     7
+    ],
+    [
+     "ParentProcessName",
+     7
+    ],
+    [
+     "NewProcessName",
+     7
+    ],
+    [
+     "MandatoryLabel",
+     7
+    ],
+    [
+     "Service",
+     7
+    ],
+    [
+     "PipeName",
+     6
+    ],
+    [
+     "LogonType",
+     6
+    ],
+    [
+     "Device",
+     4
+    ],
+    [
+     "MessageNumber",
+     3
+    ],
+    [
+     "ScriptBlockId",
+     3
+    ],
+    [
+     "MessageTotal",
+     3
+    ],
+    [
+     "ScriptBlockText",
+     3
+    ],
+    [
+     "IsExecutable",
+     3
+    ],
+    [
+     "Archived",
+     3
+    ],
+    [
+     "Status",
+     2
+    ],
+    [
+     "PreviousCreationUtcTime",
+     2
+    ],
+    [
+     "TransmittedServices",
+     2
+    ],
+    [
+     "ElevatedToken",
+     2
+    ],
+    [
+     "TargetOutboundUserName",
+     2
+    ],
+    [
+     "RestrictedAdminMode",
+     2
+    ],
+    [
+     "LmPackageName",
+     2
+    ],
+    [
+     "IpPort",
+     2
+    ],
+    [
+     "TargetOutboundDomainName",
+     2
+    ],
+    [
+     "TargetLinkedLogonId",
+     2
+    ],
+    [
+     "AuthenticationPackageName",
+     2
+    ],
+    [
+     "VirtualAccount",
+     2
+    ],
+    [
+     "LogonProcessName",
+     2
+    ],
+    [
+     "ImpersonationLevel",
+     2
+    ],
+    [
+     "IpAddress",
+     2
+    ]
+   ],
+   "channels": [
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 12)",
+     682
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 7)",
+     535
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 10)",
+     265
+    ],
+    [
+     "('Security', 5156)",
+     216
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 13)",
+     214
+    ],
+    [
+     "('Security', 4658)",
+     101
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4103)",
+     54
+    ],
+    [
+     "('Security', 4690)",
+     51
+    ],
+    [
+     "('Security', 4656)",
+     51
+    ],
+    [
+     "('Windows PowerShell', 800)",
+     48
+    ],
+    [
+     "('Security', 4663)",
+     33
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 3)",
+     25
+    ],
+    [
+     "('Security', 5158)",
+     23
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 11)",
+     15
+    ],
+    [
+     "('Security', 4703)",
+     11
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 1)",
+     7
+    ],
+    [
+     "('Security', 4688)",
+     7
+    ],
+    [
+     "('Security', 4673)",
+     7
+    ],
+    [
+     "('Windows PowerShell', 600)",
+     6
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 18)",
+     5
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 9)",
+     4
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4104)",
+     3
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 23)",
+     3
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 5)",
+     2
+    ],
+    [
+     "('Security', 4689)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 2)",
+     2
+    ],
+    [
+     "('Security', 4624)",
+     2
+    ],
+    [
+     "('Security', 4627)",
+     2
+    ],
+    [
+     "('Security', 4672)",
+     2
+    ],
+    [
+     "('Security', 4670)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 22)",
+     2
+    ],
+    [
+     "('Security', 4634)",
+     2
+    ],
+    [
+     "('Windows PowerShell', 400)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 40961)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 53504)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 40962)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-WMI-Activity/Operational', 5857)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 17)",
+     1
+    ]
+   ]
+  },
+  "SDWIN-201020013208": {
+   "n_events": 163,
+   "keys": [
+    [
+     "SourceName",
+     163
+    ],
+    [
+     "TimeCreated",
+     163
+    ],
+    [
+     "Hostname",
+     163
+    ],
+    [
+     "Task",
+     163
+    ],
+    [
+     "Channel",
+     163
+    ],
+    [
+     "Message",
+     163
+    ],
+    [
+     "EventID",
+     163
+    ],
+    [
+     "UtcTime",
+     156
+    ],
+    [
+     "RuleName",
+     156
+    ],
+    [
+     "SourceImage",
+     98
+    ],
+    [
+     "GrantedAccess",
+     98
+    ],
+    [
+     "SourceThreadId",
+     98
+    ],
+    [
+     "CallTrace",
+     98
+    ],
+    [
+     "TargetProcessGUID",
+     98
+    ],
+    [
+     "SourceProcessId",
+     98
+    ],
+    [
+     "TargetProcessId",
+     98
+    ],
+    [
+     "TargetImage",
+     98
+    ],
+    [
+     "SourceProcessGUID",
+     98
+    ],
+    [
+     "ProcessId",
+     60
+    ],
+    [
+     "ProcessGuid",
+     58
+    ],
+    [
+     "Image",
+     58
+    ],
+    [
+     "EventType",
+     33
+    ],
+    [
+     "TargetObject",
+     33
+    ],
+    [
+     "Details",
+     18
+    ],
+    [
+     "Hashes",
+     17
+    ],
+    [
+     "SignatureStatus",
+     16
+    ],
+    [
+     "Signature",
+     16
+    ],
+    [
+     "Product",
+     16
+    ],
+    [
+     "ImageLoaded",
+     16
+    ],
+    [
+     "FileVersion",
+     16
+    ],
+    [
+     "Description",
+     16
+    ],
+    [
+     "Company",
+     16
+    ],
+    [
+     "Signed",
+     16
+    ],
+    [
+     "OriginalFileName",
+     16
+    ],
+    [
+     "TargetFilename",
+     8
+    ],
+    [
+     "CreationUtcTime",
+     7
+    ],
+    [
+     "FilterRTID",
+     4
+    ],
+    [
+     "SourcePort",
+     4
+    ],
+    [
+     "SourceAddress",
+     4
+    ],
+    [
+     "Protocol",
+     4
+    ],
+    [
+     "LayerRTID",
+     4
+    ],
+    [
+     "LayerName",
+     4
+    ],
+    [
+     "Application",
+     4
+    ],
+    [
+     "RemoteMachineID",
+     2
+    ],
+    [
+     "Direction",
+     2
+    ],
+    [
+     "DestAddress",
+     2
+    ],
+    [
+     "RemoteUserID",
+     2
+    ],
+    [
+     "ProcessID",
+     2
+    ],
+    [
+     "DestPort",
+     2
+    ],
+    [
+     "SubjectUserName",
+     1
+    ],
+    [
+     "Type",
+     1
+    ],
+    [
+     "SubjectLogonId",
+     1
+    ],
+    [
+     "TargetName",
+     1
+    ],
+    [
+     "ReadOperation",
+     1
+    ],
+    [
+     "SubjectUserSid",
+     1
+    ],
+    [
+     "ClientProcessId",
+     1
+    ],
+    [
+     "ProcessCreationTime",
+     1
+    ],
+    [
+     "ReturnCode",
+     1
+    ],
+    [
+     "CountOfCredentialsReturned",
+     1
+    ],
+    [
+     "SubjectDomainName",
+     1
+    ],
+    [
+     "IsExecutable",
+     1
+    ],
+    [
+     "User",
+     1
+    ],
+    [
+     "Archived",
+     1
+    ],
+    [
+     "Device",
+     1
+    ]
+   ],
+   "channels": [
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 10)",
+     98
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 13)",
+     18
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 7)",
+     16
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 12)",
+     15
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 11)",
+     7
+    ],
+    [
+     "('Security', 5158)",
+     2
+    ],
+    [
+     "('Security', 5156)",
+     2
+    ],
+    [
+     "('Security', 1102)",
+     1
+    ],
+    [
+     "('Security', 5379)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 23)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 9)",
+     1
+    ],
+    [
+     "('System', 104)",
+     1
+    ]
+   ]
+  },
+  "SDWIN-230720004300": {
+   "n_events": 13969,
+   "keys": [
+    [
+     "SourceName",
+     13969
+    ],
+    [
+     "Level",
+     13969
+    ],
+    [
+     "Keywords",
+     13969
+    ],
+    [
+     "Channel",
+     13969
+    ],
+    [
+     "Hostname",
+     13969
+    ],
+    [
+     "TimeCreated",
+     13969
+    ],
+    [
+     "@timestamp",
+     13969
+    ],
+    [
+     "EventID",
+     13969
+    ],
+    [
+     "Message",
+     13969
+    ],
+    [
+     "Task",
+     13969
+    ],
+    [
+     "ProviderGuid",
+     12385
+    ],
+    [
+     "RuleName",
+     10446
+    ],
+    [
+     "UtcTime",
+     10446
+    ],
+    [
+     "SourceProcessId",
+     6841
+    ],
+    [
+     "TargetProcessId",
+     6841
+    ],
+    [
+     "SourceProcessGUID",
+     6836
+    ],
+    [
+     "SourceThreadId",
+     6836
+    ],
+    [
+     "SourceImage",
+     6836
+    ],
+    [
+     "TargetProcessGUID",
+     6836
+    ],
+    [
+     "TargetImage",
+     6836
+    ],
+    [
+     "GrantedAccess",
+     6836
+    ],
+    [
+     "CallTrace",
+     6836
+    ],
+    [
+     "SourceUser",
+     6836
+    ],
+    [
+     "TargetUser",
+     6836
+    ],
+    [
+     "ProcessId",
+     3887
+    ],
+    [
+     "ProcessGuid",
+     3610
+    ],
+    [
+     "Image",
+     3610
+    ],
+    [
+     "User",
+     3610
+    ],
+    [
+     "EventType",
+     1986
+    ],
+    [
+     "TargetObject",
+     1949
+    ],
+    [
+     "Hashes",
+     1180
+    ],
+    [
+     "FileVersion",
+     1119
+    ],
+    [
+     "Description",
+     1119
+    ],
+    [
+     "Product",
+     1119
+    ],
+    [
+     "Company",
+     1119
+    ],
+    [
+     "OriginalFileName",
+     1119
+    ],
+    [
+     "ImageLoaded",
+     1103
+    ],
+    [
+     "Signed",
+     1103
+    ],
+    [
+     "Signature",
+     1103
+    ],
+    [
+     "SignatureStatus",
+     1103
+    ],
+    [
+     "ScriptBlockId",
+     799
+    ],
+    [
+     "SourcePort",
+     784
+    ],
+    [
+     "Protocol",
+     784
+    ],
+    [
+     "Details",
+     698
+    ],
+    [
+     "RunspaceId",
+     653
+    ],
+    [
+     "Application",
+     473
+    ],
+    [
+     "SourceAddress",
+     473
+    ],
+    [
+     "FilterRTID",
+     473
+    ],
+    [
+     "LayerName",
+     473
+    ],
+    [
+     "LayerRTID",
+     473
+    ],
+    [
+     "Direction",
+     401
+    ],
+    [
+     "DestAddress",
+     401
+    ],
+    [
+     "DestPort",
+     401
+    ],
+    [
+     "FilterOrigin",
+     401
+    ],
+    [
+     "ContextInfo",
+     365
+    ],
+    [
+     "UserData",
+     365
+    ],
+    [
+     "Payload",
+     365
+    ],
+    [
+     "ProcessID",
+     352
+    ],
+    [
+     "InterfaceIndex",
+     352
+    ],
+    [
+     "RemoteUserID",
+     352
+    ],
+    [
+     "RemoteMachineID",
+     352
+    ],
+    [
+     "Initiated",
+     311
+    ],
+    [
+     "SourceIsIpv6",
+     311
+    ],
+    [
+     "SourceIp",
+     311
+    ],
+    [
+     "SourceHostname",
+     311
+    ],
+    [
+     "SourcePortName",
+     311
+    ],
+    [
+     "DestinationIsIpv6",
+     311
+    ],
+    [
+     "DestinationIp",
+     311
+    ],
+    [
+     "DestinationHostname",
+     311
+    ],
+    [
+     "DestinationPort",
+     311
+    ],
+    [
+     "DestinationPortName",
+     311
+    ],
+    [
+     "SubjectUserSid",
+     197
+    ],
+    [
+     "SubjectUserName",
+     197
+    ],
+    [
+     "SubjectDomainName",
+     197
+    ],
+    [
+     "SubjectLogonId",
+     197
+    ],
+    [
+     "TargetFilename",
+     159
+    ],
+    [
+     "MessageNumber",
+     146
+    ],
+    [
+     "MessageTotal",
+     146
+    ],
+    [
+     "ScriptBlockText",
+     146
+    ],
+    [
+     "Path",
+     146
+    ],
+    [
+     "ProcessName",
+     139
+    ],
+    [
+     "TargetUserSid",
+     101
+    ],
+    [
+     "TargetUserName",
+     101
+    ],
+    [
+     "TargetDomainName",
+     101
+    ],
+    [
+     "TargetLogonId",
+     101
+    ],
+    [
+     "CreationUtcTime",
+     98
+    ],
+    [
+     "VolumeGuid",
+     74
+    ],
+    [
+     "VolumeNameLength",
+     74
+    ],
+    [
+     "VolumeName",
+     74
+    ],
+    [
+     "ObjectServer",
+     73
+    ],
+    [
+     "IsExecutable",
+     61
+    ],
+    [
+     "HandleId",
+     60
+    ],
+    [
+     "PrivilegeList",
+     53
+    ],
+    [
+     "EnabledPrivilegeList",
+     48
+    ],
+    [
+     "DisabledPrivilegeList",
+     48
+    ],
+    [
+     "ObjectType",
+     38
+    ],
+    [
+     "PipeName",
+     37
+    ],
+    [
+     "LogonType",
+     36
+    ],
+    [
+     "Archived",
+     35
+    ],
+    [
+     "ObjectName",
+     34
+    ],
+    [
+     "CommandLine",
+     33
+    ],
+    [
+     "AccessMask",
+     31
+    ],
+    [
+     "LogonGuid",
+     29
+    ],
+    [
+     "AccessList",
+     25
+    ],
+    [
+     "AccessReason",
+     24
+    ],
+    [
+     "TransactionId",
+     21
+    ],
+    [
+     "RestrictedSidCount",
+     21
+    ],
+    [
+     "QueryName",
+     19
+    ],
+    [
+     "NewProcessId",
+     17
+    ],
+    [
+     "NewProcessName",
+     17
+    ],
+    [
+     "TokenElevationType",
+     17
+    ],
+    [
+     "ParentProcessName",
+     17
+    ],
+    [
+     "MandatoryLabel",
+     17
+    ],
+    [
+     "IpAddress",
+     17
+    ],
+    [
+     "IpPort",
+     17
+    ],
+    [
+     "Properties",
+     16
+    ],
+    [
+     "CurrentDirectory",
+     16
+    ],
+    [
+     "LogonId",
+     16
+    ],
+    [
+     "TerminalSessionId",
+     16
+    ],
+    [
+     "IntegrityLevel",
+     16
+    ],
+    [
+     "ParentProcessGuid",
+     16
+    ],
+    [
+     "ParentProcessId",
+     16
+    ],
+    [
+     "ParentImage",
+     16
+    ],
+    [
+     "ParentCommandLine",
+     16
+    ],
+    [
+     "ParentUser",
+     16
+    ],
+    [
+     "Device",
+     16
+    ],
+    [
+     "QueryStatus",
+     14
+    ],
+    [
+     "QueryResults",
+     14
+    ],
+    [
+     "LogonProcessName",
+     13
+    ],
+    [
+     "AuthenticationPackageName",
+     13
+    ],
+    [
+     "WorkstationName",
+     13
+    ],
+    [
+     "TransmittedServices",
+     13
+    ],
+    [
+     "LmPackageName",
+     13
+    ],
+    [
+     "KeyLength",
+     13
+    ],
+    [
+     "ImpersonationLevel",
+     13
+    ],
+    [
+     "RestrictedAdminMode",
+     13
+    ],
+    [
+     "TargetOutboundUserName",
+     13
+    ],
+    [
+     "TargetOutboundDomainName",
+     13
+    ],
+    [
+     "VirtualAccount",
+     13
+    ],
+    [
+     "TargetLinkedLogonId",
+     13
+    ],
+    [
+     "ElevatedToken",
+     13
+    ],
+    [
+     "EventIdx",
+     13
+    ],
+    [
+     "EventCountTotal",
+     13
+    ],
+    [
+     "GroupMembership",
+     13
+    ],
+    [
+     "Service",
+     13
+    ],
+    [
+     "Error",
+     11
+    ],
+    [
+     "param1",
+     10
+    ],
+    [
+     "param2",
+     10
+    ],
+    [
+     "OldSd",
+     7
+    ],
+    [
+     "NewSd",
+     7
+    ]
+   ],
+   "channels": [
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 10)",
+     6836
+    ],
+    [
+     "('Windows PowerShell', 800)",
+     1547
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 12)",
+     1251
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 7)",
+     1103
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 13)",
+     698
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4103)",
+     365
+    ],
+    [
+     "('Security', 5156)",
+     352
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4105)",
+     328
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4106)",
+     325
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 3)",
+     311
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 4104)",
+     146
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 11)",
+     96
+    ],
+    [
+     "('Security', 5158)",
+     72
+    ],
+    [
+     "('Security', 5152)",
+     49
+    ],
+    [
+     "('Security', 4703)",
+     48
+    ],
+    [
+     "('Microsoft-Windows-Kernel-IO/Operational', 1)",
+     37
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 18)",
+     36
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 23)",
+     35
+    ],
+    [
+     "('Security', 4658)",
+     26
+    ],
+    [
+     "('Microsoft-Windows-Kernel-IO/Operational', 2)",
+     26
+    ],
+    [
+     "('Application', 412)",
+     24
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 28)",
+     24
+    ],
+    [
+     "('Security', 4688)",
+     17
+    ],
+    [
+     "('Security', 4661)",
+     16
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 1)",
+     16
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 9)",
+     16
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 22)",
+     14
+    ],
+    [
+     "('Security', 4624)",
+     13
+    ],
+    [
+     "('Security', 4627)",
+     13
+    ],
+    [
+     "('Security', 4672)",
+     13
+    ],
+    [
+     "('Security', 4673)",
+     13
+    ],
+    [
+     "('Microsoft-Windows-Kernel-IO/Operational', 3)",
+     11
+    ],
+    [
+     "('Security', 4634)",
+     10
+    ],
+    [
+     "('System', 7036)",
+     8
+    ],
+    [
+     "('Security', 4670)",
+     7
+    ],
+    [
+     "('Security', 5379)",
+     6
+    ],
+    [
+     "('Security', 4674)",
+     6
+    ],
+    [
+     "('Windows PowerShell', 600)",
+     6
+    ],
+    [
+     "('Application', 1001)",
+     5
+    ],
+    [
+     "('Security', 4690)",
+     5
+    ],
+    [
+     "('Security', 4656)",
+     5
+    ],
+    [
+     "('Security', 4689)",
+     5
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 5)",
+     5
+    ],
+    [
+     "('System', 1014)",
+     5
+    ],
+    [
+     "('Security', 5145)",
+     3
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 2)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 26)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 40961)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 53504)",
+     2
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 40962)",
+     2
+    ],
+    [
+     "('Application', 1000)",
+     1
+    ],
+    [
+     "('Security', 5140)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-Sysmon/Operational', 17)",
+     1
+    ],
+    [
+     "('System', 104)",
+     1
+    ],
+    [
+     "('Windows PowerShell', 400)",
+     1
+    ],
+    [
+     "('Microsoft-Windows-PowerShell/Operational', 24577)",
+     1
+    ]
+   ]
+  }
+ },
+ "splunk_commit": "5950536c6392deaf5332da997ce41c48f4ac4e05",
+ "splunk_sysmon_files": [
+  "datasets/attack_techniques/T1003.001/atomic_red_team/createdump_windows-sysmon.log",
+  "datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon_creddump.log",
+  "datasets/attack_techniques/T1003.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1003.003/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1003.004/NoLMHash/lsa-reg-settings-sysmon.log",
+  "datasets/attack_techniques/T1003.008/copy_file_stdoutpipe/sysmon_linux.log",
+  "datasets/attack_techniques/T1003/credential_extraction/mimikatzwindows-sysmon.log",
+  "datasets/attack_techniques/T1003/wdigest_enable/sysmon.log",
+  "datasets/attack_techniques/T1014/medusa_rootkit/sysmon_linux.log",
+  "datasets/attack_techniques/T1014/windows-sysmon.log",
+  "datasets/attack_techniques/T1016/atomic_red_team/linux_net_discovery/sysmon_linux.log",
+  "datasets/attack_techniques/T1016/discovery_commands/windows-sysmon.log",
+  "datasets/attack_techniques/T1018/AD_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1018/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1020/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.001/mstsc_rdp_cmd/mstsc_sysmon.log",
+  "datasets/attack_techniques/T1021.002/atomic_red_team/smbexec_windows-sysmon.log",
+  "datasets/attack_techniques/T1021.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.002/atomic_red_team/wmiexec_windows-sysmon.log",
+  "datasets/attack_techniques/T1021.003/excel_activemicrosoftapp/sysmon_winprojexe.log",
+  "datasets/attack_techniques/T1021.003/impacket/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.003/lateral_movement/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.003/lateral_movement_lolbas/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.003/lateral_movement_speechruntime/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.004/atomic_red_team/linux-sysmon.log",
+  "datasets/attack_techniques/T1021.006/lateral_movement/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.006/lateral_movement_lolbas/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.006/lateral_movement_psh/windows-sysmon.log",
+  "datasets/attack_techniques/T1021.006/winrm_spawned_processes/winrm_spawned_processes_sysmon.log",
+  "datasets/attack_techniques/T1027/atomic_red_team/linux-sysmon.log",
+  "datasets/attack_techniques/T1027/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1027/trickbot_drop/windows-sysmon.log",
+  "datasets/attack_techniques/T1027/url_encoded_curl/linux-sysmon.log",
+  "datasets/attack_techniques/T1027/url_encoded_curl/windows-sysmon.log",
+  "datasets/attack_techniques/T1033/AD_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1033/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1033/qakbot_discovery_cmdline/sysmon.log",
+  "datasets/attack_techniques/T1033/whoami_priv/whoami-priv-sysmon.log",
+  "datasets/attack_techniques/T1036.003/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1036.003/copy_sysmon/cisco_evm.log",
+  "datasets/attack_techniques/T1036.003/copy_sysmon/sysmon.log",
+  "datasets/attack_techniques/T1036.003/samsam_extension/windows-sysmon.log",
+  "datasets/attack_techniques/T1036/msdtc_process_param/msdtc_a_sysmon.log",
+  "datasets/attack_techniques/T1036/suspicious_process_path/susp_path_sysmon1.log",
+  "datasets/attack_techniques/T1036/write_to_recycle_bin/windows-sysmon.log",
+  "datasets/attack_techniques/T1037.001/logonscript_reg/sysmon.log",
+  "datasets/attack_techniques/T1047/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1047/execution_scrcons/windows-sysmon.log",
+  "datasets/attack_techniques/T1047/lateral_movement/windows-sysmon.log",
+  "datasets/attack_techniques/T1047/lateral_movement_lolbas/windows-sysmon.log",
+  "datasets/attack_techniques/T1047/wmi_impersonate/sysmon.log",
+  "datasets/attack_techniques/T1048.003/cve-2023-23397/webdav_windows-sysmon.log",
+  "datasets/attack_techniques/T1048.003/long_dns_queries/windows-sysmon.log",
+  "datasets/attack_techniques/T1048.003/mass_file_creation/windows-sysmon.log",
+  "datasets/attack_techniques/T1048.003/nslookup_exfil/sysmon.log",
+  "datasets/attack_techniques/T1048.003/nslookup_exfil/windows-sysmon.log",
+  "datasets/attack_techniques/T1049/AD_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.002/at_execution/sysmon_linux.log",
+  "datasets/attack_techniques/T1053.002/lateral_movement/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.003/cronjobs_entry/sysmon_linux.log",
+  "datasets/attack_techniques/T1053.003/cronjobs_entry/sysmon_linux_cron_append.log",
+  "datasets/attack_techniques/T1053.003/crontab_edit_parameter/sysmon_linux.log",
+  "datasets/attack_techniques/T1053.003/crontab_list_parameter/sysmon_linux.log",
+  "datasets/attack_techniques/T1053.005/asyncrat_highest_priv_schtasks/sysmon.log",
+  "datasets/attack_techniques/T1053.005/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/lateral_movement/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/lateral_movement_lolbas/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/schtask_shutdown/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/schtask_system/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/schtasks/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/taskschedule/sd_delete_windows-sysmon.log",
+  "datasets/attack_techniques/T1053.005/taskschedule/windows-sysmon.log",
+  "datasets/attack_techniques/T1053.006/service_systemd/sysmon_linux.log",
+  "datasets/attack_techniques/T1055.001/rasautou/windows-sysmon.log",
+  "datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon.log",
+  "datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon_dllhost.log",
+  "datasets/attack_techniques/T1055/cobalt_strike/windows-sysmon_searchprotocolhost.log",
+  "datasets/attack_techniques/T1055/msra/msra-windows-sysmon.log",
+  "datasets/attack_techniques/T1055/msra/raw-msra-windows-sysmon.log",
+  "datasets/attack_techniques/T1055/named_pipes/windows-sysmon.log",
+  "datasets/attack_techniques/T1055/sliver/T1055_windows-sysmon.log",
+  "datasets/attack_techniques/T1055/sliver/notepad_windows-sysmon.log",
+  "datasets/attack_techniques/T1055/trickbot_inf/windows-sysmon.log",
+  "datasets/attack_techniques/T1057/process_commandline_discovery/wmic-cmdline-sysmon.log",
+  "datasets/attack_techniques/T1059.001/atomic_red_team/captcha_windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/atomic_red_team/enableat_windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/encoded_powershell/explorer_spawns_windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/encoded_powershell/padded_windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/encoded_powershell/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/hidden_powershell/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/malicious_cmd_line_samples/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/msix_powershell/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/obfuscated_powershell/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/powershell_execution_policy/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/powershell_remotesigned/remotesigned_sysmon.log",
+  "datasets/attack_techniques/T1059.001/powershell_script_block_logging/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/powershell_testing/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/powershell_xml_requests/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/sharphound/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/soaphound/sysmon_soaphound.log",
+  "datasets/attack_techniques/T1059.001/trickbot_cmd_powershell/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.001/unmanaged_powershell_execution/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.003/atomic_red_team/sqlcmd_windows_sysmon.log",
+  "datasets/attack_techniques/T1059.003/cmd_spawns_cscript/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.003/powershell_spawn_cmd/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.003/ryuk/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.004/linux_discovery_tools/sysmon_linux.log",
+  "datasets/attack_techniques/T1059.005/discord_dnsquery/sysmon.log",
+  "datasets/attack_techniques/T1059.005/lotus_blossom_chrysalis/windows-sysmon.log",
+  "datasets/attack_techniques/T1059.005/vbs_wscript/sysmon.log",
+  "datasets/attack_techniques/T1059/autoit/sysmon.log",
+  "datasets/attack_techniques/T1059/metasploit/apachebench_windows-sysmon.log",
+  "datasets/attack_techniques/T1059/path_traversal/sysmon.log",
+  "datasets/attack_techniques/T1059/suspiciously_named_executables/windows-sysmon.log",
+  "datasets/attack_techniques/T1068/bluehammer/windows-sysmon.log",
+  "datasets/attack_techniques/T1068/drivers/sysmon_sys_filemod.log",
+  "datasets/attack_techniques/T1068/linux_dirtyfrag/linux_sysmon.log",
+  "datasets/attack_techniques/T1068/linux_pedit/sysmon_linux.log",
+  "datasets/attack_techniques/T1068/pkexec/linux-sysmon.log",
+  "datasets/attack_techniques/T1068/redsun/windows-sysmon.log",
+  "datasets/attack_techniques/T1068/vghost/sysmon.log",
+  "datasets/attack_techniques/T1068/windows_escalation_behavior/windows_escalation_behavior_sysmon.log",
+  "datasets/attack_techniques/T1068/zoom_child_process/windows-sysmon.log",
+  "datasets/attack_techniques/T1069.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1069.002/AD_discovery/ldifde_windows-sysmon.log",
+  "datasets/attack_techniques/T1069.002/AD_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1070.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1070.005/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1070/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1070/fsutil_file_zero/windows-sysmon.log",
+  "datasets/attack_techniques/T1071.001/cisco_secure_firewall_braodo/braodo_sysmon_dns_events.log",
+  "datasets/attack_techniques/T1071.004/kerberos_coercion/sysmon.log",
+  "datasets/attack_techniques/T1071.004/long_dns_query/dns-sysmon.log",
+  "datasets/attack_techniques/T1078.002/account_lockout/windows-sysmon.log",
+  "datasets/attack_techniques/T1078/defaultaccount/windows-sysmon.log",
+  "datasets/attack_techniques/T1082/atomic_red_team/linux-sysmon.log",
+  "datasets/attack_techniques/T1082/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1087.001/AD_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1087.002/AD_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1087.002/blackmatter_schcache/windows-sysmon.log",
+  "datasets/attack_techniques/T1090.001/netsh_portproxy/volt_sysmon.log",
+  "datasets/attack_techniques/T1090.003/windows_tor_client_execution/windows-sysmon.log",
+  "datasets/attack_techniques/T1098.004/ssh_authorized_keys/authkey_linux-sysmon.log",
+  "datasets/attack_techniques/T1098.004/ssh_authorized_keys/sysmon_linux.log",
+  "datasets/attack_techniques/T1098/dsrm_account/windows-sysmon.log",
+  "datasets/attack_techniques/T1105/atomic_red_team/curl-linux-sysmon.log",
+  "datasets/attack_techniques/T1105/atomic_red_team/linux-sysmon_curlwget.log",
+  "datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl.log",
+  "datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl_upload.log",
+  "datasets/attack_techniques/T1110.001/rdp_brute_sysmon/sysmon.log",
+  "datasets/attack_techniques/T1112/atomic_red_team/safemode_windows-sysmon.log",
+  "datasets/attack_techniques/T1112/atomic_red_team/wdigest_windows-sysmon.log",
+  "datasets/attack_techniques/T1112/atomic_red_team/windows-sysmon-webview.log",
+  "datasets/attack_techniques/T1112/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1112/blackbyte/enablelinkedconnections/blackbyte_sysmon.log",
+  "datasets/attack_techniques/T1112/blackbyte/longpathsenabled/longpath_sysmon.log",
+  "datasets/attack_techniques/T1112/disable_notif_center/sysmon.log",
+  "datasets/attack_techniques/T1112/minint_reg/sysmon.log",
+  "datasets/attack_techniques/T1112/ransomware_disable_reg/sysmon.log",
+  "datasets/attack_techniques/T1112/shimcache_flush/sysmon.log",
+  "datasets/attack_techniques/T1114.001/windows_email_files_outside_email_dir/sysmon.log",
+  "datasets/attack_techniques/T1115/atomic_red_team/linux-sysmon.log",
+  "datasets/attack_techniques/T1127.001/regsvr32_silent/sysmon.log",
+  "datasets/attack_techniques/T1127.001/windows-sysmon.log",
+  "datasets/attack_techniques/T1127/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1127/etw_disable/dotnet_etw_registry_views_sysmon.log",
+  "datasets/attack_techniques/T1127/etw_disable/sysmon.log",
+  "datasets/attack_techniques/T1129/spooler_driver_dll_lab/windows-sysmon_spooler_driver_dll_positive.log",
+  "datasets/attack_techniques/T1129/spooler_driver_dll_lab/windows-sysmon_spooler_unexpected_path_positive.log",
+  "datasets/attack_techniques/T1134.004/atomic_test_harnesses_spoolsv/windows-sysmon_spoolsv_negative.log",
+  "datasets/attack_techniques/T1134.004/atomic_test_harnesses_spoolsv/windows-sysmon_spoolsv_positive.log",
+  "datasets/attack_techniques/T1135/net_share/windows-sysmon.log",
+  "datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon-esxadmins.log",
+  "datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1140/atomic_red_team/expand_windows-sysmon.log",
+  "datasets/attack_techniques/T1140/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1189/dyn_dns_site/windows-sysmon.log",
+  "datasets/attack_techniques/T1190/crushftp/windows-sysmon.log",
+  "datasets/attack_techniques/T1190/outbound_java/linux-sysmon.log",
+  "datasets/attack_techniques/T1190/outbound_java/windows-sysmon.log",
+  "datasets/attack_techniques/T1190/papercut/papercutng-app-spawn_windows-sysmon.log",
+  "datasets/attack_techniques/T1190/proxyshell/msexchangehmworker_windows-sysmon.log",
+  "datasets/attack_techniques/T1190/sap/windows-sysmon.log",
+  "datasets/attack_techniques/T1190/screenconnect/sysmon_app_extensions.log",
+  "datasets/attack_techniques/T1190/spring4shell/java_write_jsp-linux-sysmon.log",
+  "datasets/attack_techniques/T1195.001/npm/shai_hulud_workflow_sysmon.log",
+  "datasets/attack_techniques/T1195.001/npm/windows_workflow_sysmon.log",
+  "datasets/attack_techniques/T1195.001/npm/workflow_yml_sysmon.log",
+  "datasets/attack_techniques/T1195.002/3CX/3cx_network-windows-sysmon.log",
+  "datasets/attack_techniques/T1195.002/3CX/3cx_windows-sysmon.log",
+  "datasets/attack_techniques/T1197/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1200/sysmon_usb_use_execution/sysmon_usb_use_execution.log",
+  "datasets/attack_techniques/T1201/pwd_policy_discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1202/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1202/atomic_red_team/windows-sysmon_runmru.log",
+  "datasets/attack_techniques/T1204.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1204.002/batch_file_in_system32/windows-sysmon.log",
+  "datasets/attack_techniques/T1204.002/single_letter_exe/windows-sysmon.log",
+  "datasets/attack_techniques/T1204/rare_executables/windows-sysmon.log",
+  "datasets/attack_techniques/T1216/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.001/atomic_red_team/hh_decom_windows-sysmon.log",
+  "datasets/attack_techniques/T1218.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon_installutil_path.log",
+  "datasets/attack_techniques/T1218.005/atomic_red_team/mshta_tasks_windows-sysmon.log",
+  "datasets/attack_techniques/T1218.005/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.005/mshta_in_registry/sysmon.log",
+  "datasets/attack_techniques/T1218.005/mshta_in_registry/sysmon3.log",
+  "datasets/attack_techniques/T1218.007/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-regsvr.log",
+  "datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-rsp.log",
+  "datasets/attack_techniques/T1218.009/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.010/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.011/atomic_red_team/ordinal_windows-sysmon.log",
+  "datasets/attack_techniques/T1218.011/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218.012/verclsid_exec/sysmon.log",
+  "datasets/attack_techniques/T1218.013/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1218/bitlockertogo/bitlockertogo_windows-sysmon.log",
+  "datasets/attack_techniques/T1218/diskshadow/windows-sysmon.log",
+  "datasets/attack_techniques/T1218/eviltwin/windows-sysmon.log",
+  "datasets/attack_techniques/T1218/msix_ai_stubs/windows_sysmon.log",
+  "datasets/attack_techniques/T1219/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1219/screenconnect/screenconnect_sysmon.log",
+  "datasets/attack_techniques/T1220/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1222.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1222.001/subinacl/subinacl_sysmon.log",
+  "datasets/attack_techniques/T1482/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1482/discovery/windows-sysmon.log",
+  "datasets/attack_techniques/T1485/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1485/excessive_file_del_in_windefender_dir/sysmon.log",
+  "datasets/attack_techniques/T1485/excessive_file_deletions/windows-sysmon.log",
+  "datasets/attack_techniques/T1485/linux_dd_file_overwrite/sysmon_linux.log",
+  "datasets/attack_techniques/T1485/ransomware_extensions/windows-sysmon.log",
+  "datasets/attack_techniques/T1485/ransomware_notes/ransom-sysmon.log",
+  "datasets/attack_techniques/T1485/ransomware_notes/windows-sysmon.log",
+  "datasets/attack_techniques/T1485/rm_boot_dir/sysmon_linux.log",
+  "datasets/attack_techniques/T1485/rm_shred_critical_dir/sysmon_linux.log",
+  "datasets/attack_techniques/T1485/sdelete/sysmon.log",
+  "datasets/attack_techniques/T1486/dcrypt/windows-sysmon.log",
+  "datasets/attack_techniques/T1486/sam_sam_note/windows-sysmon.log",
+  "datasets/attack_techniques/T1489/linux_auditd_sysmon_service_stop/linux_auditd_sysmon_service_stop.log",
+  "datasets/attack_techniques/T1489/linux_service_stop_disable/sysmon_linux.log",
+  "datasets/attack_techniques/T1490/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1490/ransomware_notes/windows-sysmon.log",
+  "datasets/attack_techniques/T1490/shadowcopy_del/wmicshadowcopydelete_sysmon.log",
+  "datasets/attack_techniques/T1497.003/ping_sleep/sysmon.log",
+  "datasets/attack_techniques/T1505.001/simulation/sqlservr-windows_sysmon.log",
+  "datasets/attack_techniques/T1505.003/moveit_windows-sysmon.log",
+  "datasets/attack_techniques/T1505.003/sharepoint_webshell/sysmon_spinstall0.log",
+  "datasets/attack_techniques/T1505.003/windows-sysmon.log",
+  "datasets/attack_techniques/T1505.003/windows-sysmon_proxylogon.log",
+  "datasets/attack_techniques/T1505.003/windows-sysmon_umservices.log",
+  "datasets/attack_techniques/T1505.003/wsus-sa-windows-sysmon.log",
+  "datasets/attack_techniques/T1505.003/wsus-windows-sysmon.log",
+  "datasets/attack_techniques/T1505.004/appcmd_install-windows-sysmon.log",
+  "datasets/attack_techniques/T1505.004/disable_http_logging_windows-sysmon.log",
+  "datasets/attack_techniques/T1505.004/gacutil_windows-sysmon.log",
+  "datasets/attack_techniques/T1531/atomic_red_team/sysmon.log",
+  "datasets/attack_techniques/T1542.003/bootkits/network-winlogon-windows-sysmon.log",
+  "datasets/attack_techniques/T1543.003/atomic_red_team/remote_service_create_windows-sysmon.log",
+  "datasets/attack_techniques/T1543.003/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1543.003/lateral_movement/windows-sysmon.log",
+  "datasets/attack_techniques/T1543.003/lateral_movement_lolbas/windows-sysmon.log",
+  "datasets/attack_techniques/T1543.003/lateral_movement_powershell/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.001/txtfile_reg/sysmon.log",
+  "datasets/attack_techniques/T1546.002/scrnsave_reg/sysmon.log",
+  "datasets/attack_techniques/T1546.003/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.003/atomic_red_team_wmi_subscription/sysmon.log",
+  "datasets/attack_techniques/T1546.003/wmi_event_subscription/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.004/linux_init_profile/sysmon_linux.log",
+  "datasets/attack_techniques/T1546.008/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.011/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.012/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.015/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1546.015/uac_colorui/windows-sysmon.log",
+  "datasets/attack_techniques/T1547.001/atomic_red_team/bootexecute-windows-sysmon.log",
+  "datasets/attack_techniques/T1547.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1547.003/timeprovider_reg/sysmon.log",
+  "datasets/attack_techniques/T1547.005/malicious_ssp/windows-sysmon.log",
+  "datasets/attack_techniques/T1547.006/loading_linux_kernel_module/sysmon_linux.log",
+  "datasets/attack_techniques/T1547.008/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1547.010/atomic_red_team/sysmon.log",
+  "datasets/attack_techniques/T1547.010/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1547.012/print_reg/sysmon.log",
+  "datasets/attack_techniques/T1547.012/print_reg/sysmon_print.log",
+  "datasets/attack_techniques/T1547.012/printnightmare/mimikatz-windows-sysmon.log",
+  "datasets/attack_techniques/T1547.012/printnightmare/windows-sysmon.log",
+  "datasets/attack_techniques/T1548.001/chmod_uid/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.001/linux_setcap/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.002/LocalAccountTokenFilterPolicy/sysmon.log",
+  "datasets/attack_techniques/T1548.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1548.002/slui/windows-sysmon.log",
+  "datasets/attack_techniques/T1548.002/ssa_eventvwr/windows-sysmon-registry.log",
+  "datasets/attack_techniques/T1548.002/uac_behavior/uac_behavior_sysmon.log",
+  "datasets/attack_techniques/T1548.003/doas/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.003/doas_exec/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.003/linux_adduser/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.003/nopasswd_sudoers/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.003/sudo_su/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.003/sudoers_temp/sysmon_linux.log",
+  "datasets/attack_techniques/T1548.003/visudo/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/apt/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/apt_get/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/awk/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/busybox/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/c89/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/c99/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/composer/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/cpulimit/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/csvtool/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/darkside_cmstp_com/windows-sysmon.log",
+  "datasets/attack_techniques/T1548/docker/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/emacs/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/find/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/gawk/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/gdb/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/gem/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/make/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/mysql/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/node/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/octave/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/openvpn/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/php/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/puppet/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/rpm/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/ruby/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/sqlite3/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/telnet/sysmon_linux.log",
+  "datasets/attack_techniques/T1548/uac_bypass/windows-sysmon.log",
+  "datasets/attack_techniques/T1548/uac_bypass/windows-sysmon2.log",
+  "datasets/attack_techniques/T1550.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1550.003/mimikatz/windows-sysmon.log",
+  "datasets/attack_techniques/T1550.003/rubeus/windows-sysmon.log",
+  "datasets/attack_techniques/T1550/rubeus/windows-sysmon.log",
+  "datasets/attack_techniques/T1552.002/autoadminlogon/windows-sysmon.log",
+  "datasets/attack_techniques/T1553.003/sip/sip_windows-sysmon.log",
+  "datasets/attack_techniques/T1553.004/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1555/web_browser_pass_view/sysmon.log",
+  "datasets/attack_techniques/T1556.001/atomic_red_team/iso_windows-sysmon.log",
+  "datasets/attack_techniques/T1556/disable_credential_guard/windows-sysmon.log",
+  "datasets/attack_techniques/T1556/disable_lsa_protection/windows-sysmon.log",
+  "datasets/attack_techniques/T1558.003/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1558.003/atomic_red_team/windows-sysmon_setspn.log",
+  "datasets/attack_techniques/T1558.003/rubeus/windows-sysmon.log",
+  "datasets/attack_techniques/T1558/diamond_ticket/sysmon.log",
+  "datasets/attack_techniques/T1560.001/archive_utility/windows-sysmon.log",
+  "datasets/attack_techniques/T1561.002/mbr_raw_access/sysmon.log",
+  "datasets/attack_techniques/T1562.001/atomic_red_team/hvci_windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon_dism.log",
+  "datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon_raccine.log",
+  "datasets/attack_techniques/T1562.001/defender_exclusion_sysmon/cisco_evm.log",
+  "datasets/attack_techniques/T1562.001/defender_exclusion_sysmon/sysmon.log",
+  "datasets/attack_techniques/T1562.001/delete_win_defender_context_menu/sysmon.log",
+  "datasets/attack_techniques/T1562.001/disable-windows-security-defender-features/windefender-bypas-2-sysmon.log",
+  "datasets/attack_techniques/T1562.001/disable_defender_logging/sysmon.log",
+  "datasets/attack_techniques/T1562.001/hotkey_disabled_hidden_user/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/pwh_defender_disabling/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/sc_service_start_disabled/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/unload_sysmon/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/win_app_defender_disabling/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.001/win_defend_service_stop/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.002/auditpol_tampering/auditpol_tampering_sysmon.log",
+  "datasets/attack_techniques/T1562.002/eventlog_sddl_tampering/eventlog_sddl_tampering_sysmon.log",
+  "datasets/attack_techniques/T1562.004/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1562.004/njrat_add_firewall_rule/njrat_firewall_sysmon.log",
+  "datasets/attack_techniques/T1563.002/rdphijack/tscon_windows-sysmon.log",
+  "datasets/attack_techniques/T1564.004/ads_abuse/ads_abuse_sysmon.log",
+  "datasets/attack_techniques/T1564/sc_sdset_tampering/sc_sdset_tampering_sysmon.log",
+  "datasets/attack_techniques/T1566.001/datasets/windows-sysmon.log",
+  "datasets/attack_techniques/T1566.001/datasets2/windows-sysmon.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon_cabinf.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon_control.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon_icedid.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon_macros.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon_mshtml.log",
+  "datasets/attack_techniques/T1566.001/macro/windows-sysmon_wsh.log",
+  "datasets/attack_techniques/T1566.001/office_doc_abuses_rels/sysmon.log",
+  "datasets/attack_techniques/T1566.001/onenote_spear_phishing/sysmon.log",
+  "datasets/attack_techniques/T1566.001/phishing_pdf_uri/sysmon.log",
+  "datasets/attack_techniques/T1566.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1566.002/lnk_file_temp_folder/windows-sysmon.log",
+  "datasets/attack_techniques/T1566/cve-2024-21378/inprocserver32_windows-sysmon.log",
+  "datasets/attack_techniques/T1569.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1569.002/remcom/remcom_windows-sysmon.log",
+  "datasets/attack_techniques/T1569.002/scmanager_sddl_tamper/scmanager_sddl_tamper_sysmon.log",
+  "datasets/attack_techniques/T1570/remcom/remcom_windows-sysmon.log",
+  "datasets/attack_techniques/T1572/ngrok/ngrok_linux-sysmon.log",
+  "datasets/attack_techniques/T1572/ngrok/windows-sysmon.log",
+  "datasets/attack_techniques/T1572/plink/plink-windows-sysmon.log",
+  "datasets/attack_techniques/T1572/plink/windows-sysmon.log",
+  "datasets/attack_techniques/T1572/ssh_proxy_command/sshproxycommand_windows-sysmon.log",
+  "datasets/attack_techniques/T1574.001/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1574.001/iscsicpl/iscsicpl-windows-sysmon.log",
+  "datasets/attack_techniques/T1574.002/hijacklibs/hijacklibs_sysmon.log",
+  "datasets/attack_techniques/T1574.002/lotus_blossom_chrysalis/windows-sysmon.log",
+  "datasets/attack_techniques/T1574.002/msi_module_load/windows-sysmon.log",
+  "datasets/attack_techniques/T1574.002/msi_module_load/windows-sysmon2.log",
+  "datasets/attack_techniques/T1574.002/sccm_adsource_dll/sysmon.log",
+  "datasets/attack_techniques/T1574.002/wineloader/sqlwriter_sqldumper_sideload_windows-sysmon.log",
+  "datasets/attack_techniques/T1574.006/lib_hijack/sysmon_linux.log",
+  "datasets/attack_techniques/T1574.009/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1574.011/change_registry_path_service/windows-sysmon.log",
+  "datasets/attack_techniques/T1587.002/atomic_red_team/certblob_windows-sysmon.log",
+  "datasets/attack_techniques/T1588.002/atomic_red_team/windows-sysmon.log",
+  "datasets/attack_techniques/T1590.002/enum_dns_record/sysmon.log",
+  "datasets/attack_techniques/T1590.005/windows-sysmon.log",
+  "datasets/attack_techniques/T1595/attacker_scan_tools/windows-sysmon.log",
+  "datasets/attack_techniques/T1595/sysmon_scanning_events/sysmon_scanning_events.log",
+  "datasets/attack_techniques/T1598.002/rdp/mstsc_rdpfile-windows-sysmon.log",
+  "datasets/attack_techniques/T1620/common_language_runtim_loaded/windows-sysmon.log",
+  "datasets/attack_techniques/T1649/atomic_red_team/backupdb_certutil_windows-sysmon.log",
+  "datasets/attack_techniques/T1649/atomic_red_team/certwrite_windows-sysmon.log",
+  "datasets/attack_techniques/T1649/atomic_red_team/export_certificate_windows-sysmon.log",
+  "datasets/attack_techniques/T1649/atomic_red_team/export_pfxcertificate_windows-sysmon.log",
+  "datasets/attack_techniques/T1649/certify_abuse/certify_esc1_abuse_sysmon.log",
+  "datasets/attack_techniques/t1547.014/active_setup_stubpath/sysmon.log",
+  "datasets/attack_techniques/t1592/host_info_dxdiag/sysmon.log"
+ ],
+ "sigma_commit": "d0fff952172d12515c112bb79c853868ad58e695",
+ "pysigma_test": {
+  "ok": 400,
+  "fail": 0,
+  "errors": []
+ }
+}

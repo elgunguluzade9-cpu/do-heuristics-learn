@@ -1,0 +1,14 @@
+{
+  "id": "altuntarverdiyev/edr-03r-sigma",
+  "title": "edr-03r-sigma",
+  "code_file": "s03_sigma.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["altuntarverdiyev/edr-08-rename"]
+}

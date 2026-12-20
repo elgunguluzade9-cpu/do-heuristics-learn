@@ -1,0 +1,16 @@
+rec,guid,why,image
+SDWIN-190319131123_0,{d273d0f0-5e00-5f69-6b0c-000000000800},S2_pid_mention,C:\Windows\System32\2b25f3e0.exe
+SDWIN-190403133337_0,{d273d0f0-7031-5f69-e90c-000000000800},S2_pid_mention,C:\Windows\System32\svchost.exe
+SDWIN-201022042947_0,{313fa531-4300-5f91-ae04-000000000400},S2_pid_mention,C:\Users\pgustavo\Downloads\a0b77f36.exe
+SDWIN-201023031210_0,{39e4a257-8244-5f92-c217-000000000700},S2_pid_mention,C:\Windows\System32\eb30059f.exe
+SDWIN-201023031210_0,{39e4a257-8244-5f92-c117-000000000700},S2_pid_mention,C:\Users\wardog\Desktop\a0b77f36.exe
+SDWIN-201026235835_0,{39e4a257-1289-5f98-482d-000000000700},S2_pid_mention,C:\Users\2bf43c56.exe\Desktop\2bf43c56.exe
+SDWIN-200806035621_0,{49a15388-b7b9-5f2b-8704-000000000400},S4_manual,C:\Windows\System32\conhost.exe
+SDWIN-200806115603_0,{49a15388-2826-5f2c-4505-000000000400},S4_manual,C:\windows\system32\wsmprovhost.exe
+SDWIN-200724174200_0,{c4e35f20-f8ea-5f4e-c504-000000000400},S4_manual,C:\Windows\System32\wbem\scrcons.exe
+SDWIN-191027055035_0,{b34bc01c-b7f3-5f69-dd02-000000000900},S4_manual,C:\Windows\System32\Taskmgr.exe
+SDWIN-191027055035_0,{b34bc01c-b7f3-5f69-df02-000000000900},S4_manual,C:\windows\system32\taskmgr.exe
+SDWIN-190319131123_0,{d273d0f0-5e00-5f69-6c0c-000000000800},child_of_malicious,C:\Windows\System32\conhost.exe
+SDWIN-201023031210_0,{39e4a257-8244-5f92-c317-000000000700},child_of_malicious,C:\Windows\System32\1a7f3557.exe
+SDWIN-201026235835_0,{39e4a257-1289-5f98-492d-000000000700},child_of_malicious,C:\Windows\System32\conhost.exe
+SDWIN-201023031210_0,{39e4a257-8244-5f92-c417-000000000700},child_of_malicious,C:\Windows\System32\conhost.exe

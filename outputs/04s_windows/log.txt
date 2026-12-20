@@ -1,0 +1,159 @@
+events.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-12-splunk-parse/events.parquet']
+hits.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/hits.parquet']
+rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/rules.csv']
+recordings.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-12-splunk-parse/recordings.csv']
+events 381603 hits 22754 rules 2426
+adversary_view taken from recordings.csv (non-OTRF source)
+pid-guid pairs: 23436
+WARNING manual seed matched nothing: SDWIN-200805020926 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806012009 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806015757 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806022635 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806030120 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806031938 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806035621 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806035621 {'host': 'workstation6', 'image': 'grunthttp2.exe', 'reason': 'second Grunt started on the remote host via WMI'}
+WARNING manual seed matched nothing: SDWIN-200806115603 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200806115603 {'host': 'workstation6', 'image': 'wsmprovhost.exe', 'reason': 'remote PowerShell session host running the attacker command'}
+WARNING manual seed matched nothing: SDWIN-200806130039 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}
+WARNING manual seed matched nothing: SDWIN-200724174200 {'host': 'workstation5', 'image': 'movewmi.exe', 'reason': 'attacker tool that creates the remote WMI subscription'}
+WARNING manual seed matched nothing: SDWIN-200724174200 {'host': 'workstation6', 'image': 'scrcons.exe', 'reason': 'WMI ActiveScriptEventConsumer host executing the attacker script'}
+WARNING manual seed matched nothing: SDWIN-201018225619 {'host': 'workstation5', 'image': 'outflank-dumpert.exe', 'reason': 'Dumpert LSASS dumping tool named in the adversary view'}
+WARNING manual seed matched nothing: SDWIN-191027055035 {'host': 'workstation5', 'image': 'taskmgr.exe', 'reason': 'Task Manager used over RDP to dump LSASS (adversary view)'}
+WARNING manual seed matched nothing: SDWIN-190519005224 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent of the adversary view'}
+WARNING manual seed matched nothing: SDWIN-200807103913 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent'}
+WARNING manual seed matched nothing: SDWIN-191225045202 {'host': 'it001', 'image': 'powershell.exe', 'reason': 'only powershell in the recording = Empire agent'}
+WARNING manual seed matched nothing: SDWIN-230720004300 {'host': 'dc01', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent'}
+WARNING manual seed matched nothing: SDWIN-201020013208 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}
+WARNING manual seed matched nothing: SDWIN-201028191914 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}
+WARNING manual seed matched nothing: SDWIN-201102041306 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}
+WARNING manual seed matched nothing: SDWIN-201022035214 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console that launched mshta'}
+WARNING manual seed matched nothing: SDWIN-220703123711 {'host': 'pedro-computer', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}
+WARNING manual seed matched nothing: SDWIN-220708104215 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}
+WARNING manual seed matched nothing: SDWIN-220708104300 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}
+WARNING manual seed matched nothing: SDWIN-220803205800 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}
+S5 Atomic Red Team artifact seeds: {'S5_caldera_agent': 48, 'S5_art_path': 196, 'S5_ath_marker': 125}
+seed processes: 875 {'S3_cmdline': 506, 'S5_art_path': 196, 'S5_ath_marker': 125, 'S5_caldera_agent': 48}
+malicious processes: 1084 {'child_of_malicious': 390, 'S3_cmdline': 325, 'S5_art_path': 196, 'S5_ath_marker': 125, 'S5_caldera_agent': 48}
+Sigma hits by attachment:  attached            False  True 
+category                        
+create_stream_hash      0     37
+file_event              0   4568
+image_load              0      3
+network_connection      0     53
+pipe_created            0    285
+process_access          0  10961
+process_creation        0   6709
+registry_add            0     17
+registry_set            0    112
+wmi_event               9      0
+window-event rows: 396616 | windows: 19638
+windows: 19638 malicious: 1289 | rule cols: 257 | technique cols: 102
+recordings with >=1 malicious window: 48 of 50
+                                     rec        meta_id                                         title  n_windows  n_mal  n_mal_self                             seed_sources
+40          SPL-T1550.002-windows_sysmon  SPL-T1550.002  Manual generation of attack data includin...         46      0           0                                         
+43   SPL-T1558.003-windows_sysmon_setspn  SPL-T1558.003  Manual kerberoasting attack with mimikatz...         36      0           0                                         
+29              SPL-T1485-windows_sysmon      SPL-T1485  Manual generation of attack data by creat...        416      3           2                         S5_caldera_agent
+41          SPL-T1553.004-windows_sysmon  SPL-T1553.004  Atomic Test Results: Return value unclear...        399      3           2                         S5_caldera_agent
+32          SPL-T1546.003-windows_sysmon  SPL-T1546.003  Atomic Test Results: Return value unclear...        515      5           3                         S5_caldera_agent
+11          SPL-T1070.001-windows_sysmon  SPL-T1070.001  Atomic Test Results: Return value unclear...        391      6           4              S3_cmdline;S5_caldera_agent
+18              SPL-T1140-windows_sysmon      SPL-T1140  Atomic Red Team test results of T1140, ce...         78      6           4                               S3_cmdline
+42          SPL-T1558.003-windows_sysmon  SPL-T1558.003  Manual kerberoasting attack with mimikatz...        640      6           4                         S5_caldera_agent
+33          SPL-T1546.008-windows_sysmon  SPL-T1546.008  Generation of Atomic Red Team technique T...        144      6           4                               S3_cmdline
+37                  SPL-T1547.010-sysmon  SPL-T1547.010  Generation of Atomic Red Team technique T...        153      6           4                   S3_cmdline;S5_art_path
+20          SPL-T1218.002-windows_sysmon  SPL-T1218.002  Invoked T1218.002 From Atomic Red Team si...        208      9           8                   S3_cmdline;S5_art_path
+4               SPL-T1027-windows_sysmon      SPL-T1027  Atomic Test Results: Successful Execution...        393      9           6              S3_cmdline;S5_caldera_agent
+45  SPL-T1562.001-windows_sysmon_raccine  SPL-T1562.001  Atomic Test Results: Return value unclear...        294     11           9                               S3_cmdline
+28              SPL-T1482-windows_sysmon      SPL-T1482  Simulated execution of T1482 from Atomic ...         56     11          10                   S3_cmdline;S5_art_path
+10              SPL-T1070-windows_sysmon      SPL-T1070  Atomic Test Results: Return value unclear...        389     11           7              S3_cmdline;S5_caldera_agent
+13              SPL-T1082-windows_sysmon      SPL-T1082            Atomic Red Team Execution of T1082        406     11           9              S3_cmdline;S5_caldera_agent
+27          SPL-T1222.001-windows_sysmon  SPL-T1222.001  Atomic Test Results: Successful Execution...        440     12           7              S3_cmdline;S5_caldera_agent
+38          SPL-T1547.010-windows_sysmon  SPL-T1547.010  Generation of Atomic Red Team technique T...        397     12           7  S3_cmdline;S5_art_path;S5_caldera_agent
+23          SPL-T1218.009-windows_sysmon  SPL-T1218.009   Invoked T1218.009 via AtomicRedTeam and ...        199     13          10                   S3_cmdline;S5_art_path
+12          SPL-T1070.005-windows_sysmon  SPL-T1070.005  Atomic Test Results: Return value unclear...        405     13          10              S3_cmdline;S5_caldera_agent
+34          SPL-T1546.011-windows_sysmon  SPL-T1546.011  Atomic Test Results: Successful Execution...        392     13           8  S3_cmdline;S5_art_path;S5_caldera_agent
+48          SPL-T1574.009-windows_sysmon  SPL-T1574.009  Atomic Test Results: Successful Execution...        399     13           9  S3_cmdline;S5_art_path;S5_caldera_agent
+35          SPL-T1546.012-windows_sysmon  SPL-T1546.012  Atomic Test Results: Successful Execution...        410     14          12                               S3_cmdline
+26              SPL-T1220-windows_sysmon      SPL-T1220  Atomic Red Team tests simulating XSL exec...        134     14          13                   S3_cmdline;S5_art_path
+16              SPL-T1127-windows_sysmon      SPL-T1127  Microsoft.workflow.compiler.exe usage inc...        846     14          11             S5_art_path;S5_caldera_agent
+1           SPL-T1003.002-windows_sysmon  SPL-T1003.002  Atomic Test Results: Successful Execution...        400     15          10              S3_cmdline;S5_caldera_agent
+30                      SPL-T1531-sysmon      SPL-T1531  Atomic Red Team tests simulating delete n...        287     15          13                               S3_cmdline
+47          SPL-T1569.002-windows_sysmon  SPL-T1569.002  Adversaries may abuse the Windows SC.exe ...        423     16          11              S3_cmdline;S5_caldera_agent
+36          SPL-T1547.001-windows_sysmon  SPL-T1547.001  Atomic Test Results: Successful Execution...        393     16          12  S3_cmdline;S5_art_path;S5_caldera_agent
+2           SPL-T1003.003-windows_sysmon  SPL-T1003.003  Atomic Test Results: Successful Execution...        401     17          14              S3_cmdline;S5_caldera_agent
+17          SPL-T1136.001-windows_sysmon  SPL-T1136.001  Atomic Test Results: Return value unclear...        401     19          16              S3_cmdline;S5_caldera_agent
+5               SPL-T1033-windows_sysmon      SPL-T1033  Atomic Test Results: Return value unclear...        420     21          18              S3_cmdline;S5_caldera_agent
+15              SPL-T1112-windows_sysmon      SPL-T1112  Atomic Test Results: Successful Execution...        406     21          18              S3_cmdline;S5_caldera_agent
+8           SPL-T1053.005-windows_sysmon  SPL-T1053.005  Atomic Test Results: Return value unclear...        399     21          17              S3_cmdline;S5_caldera_agent
+14              SPL-T1105-windows_sysmon      SPL-T1105  Successful execution of Atomic Red Team T...        105     23          21                   S3_cmdline;S5_art_path
+7               SPL-T1047-windows_sysmon      SPL-T1047  Atomic Test Results: Return value unclear...        406     23          19              S3_cmdline;S5_caldera_agent
+31          SPL-T1543.003-windows_sysmon  SPL-T1543.003  Atomic Test Results: Return value unclear...        397     24          18  S3_cmdline;S5_art_path;S5_caldera_agent
+25          SPL-T1218.011-windows_sysmon  SPL-T1218.011  Atomic Test Results: Successful Execution...        792     25          21  S3_cmdline;S5_art_path;S5_caldera_agent
+49          SPL-T1588.002-windows_sysmon  SPL-T1588.002  This behavior is related to the advancedr...        125     25          23                   S3_cmdline;S5_art_path
+39          SPL-T1548.002-windows_sysmon  SPL-T1548.002  Generation of Atomic Red Team technique T...        428     28          25              S3_cmdline;S5_caldera_agent
+24          SPL-T1218.010-windows_sysmon  SPL-T1218.010  Successful execution of Atomic Tests T121...        150     29          27                   S3_cmdline;S5_art_path
+46          SPL-T1562.004-windows_sysmon  SPL-T1562.004  atomic red team execution of technique T1...       1033     30          25  S3_cmdline;S5_art_path;S5_caldera_agent
+6           SPL-T1036.003-windows_sysmon  SPL-T1036.003  Atomic Test Results: Successful Execution...        444     30          25  S3_cmdline;S5_art_path;S5_caldera_agent
+22          SPL-T1218.007-windows_sysmon  SPL-T1218.007  Simulation of all procedures from Atomic ...         68     32          30                              S5_art_path
+0           SPL-T1003.001-windows_sysmon  SPL-T1003.001  Atomic Test Results: Successful Execution...        490     42          34  S3_cmdline;S5_art_path;S5_caldera_agent
+44          SPL-T1562.001-windows_sysmon  SPL-T1562.001  Atomic Test Results: Return value unclear...        359     47          41              S3_cmdline;S5_caldera_agent
+19          SPL-T1218.001-windows_sysmon  SPL-T1218.001   Invoked AtomicTestHarnesses and executed...        149     48          33     S3_cmdline;S5_art_path;S5_ath_marker
+21          SPL-T1218.005-windows_sysmon  SPL-T1218.005   Invoked AtomicTestHarnesses executing T1...        341     93          52     S3_cmdline;S5_art_path;S5_ath_marker
+9           SPL-T1059.001-windows_sysmon  SPL-T1059.001  Invoke-atomictest T1059.001 of all Atomic...        538    132         126     S3_cmdline;S5_art_path;S5_ath_marker
+3               SPL-T1018-windows_sysmon      SPL-T1018  Atomic Test Results: Return value unclear...       2097    276         272                   S3_cmdline;S5_art_path
+
+malicious processes by image:
+ image
+powershell.exe                     257
+ping.exe                           254
+cmd.exe                            194
+reg.exe                             59
+splunkd.exe                         34
+schtasks.exe                        21
+sandcat.exe                         17
+net.exe                             16
+sc.exe                              16
+net1.exe                            13
+csc.exe                             13
+cvtres.exe                          13
+calc.exe                            12
+wmic.exe                            12
+certutil.exe                        12
+netsh.exe                           11
+conhost.exe                         10
+win32calc.exe                       10
+msiexec.exe                         10
+rundll32.exe                         9
+regsvr32.exe                         8
+mshta.exe                            5
+adfind.exe                           4
+advancedrun.exe                      3
+wscript.exe                          3
+qwinsta.exe                          3
+btool.exe                            3
+notepad.exe                          3
+icacls.exe                           3
+atomicservice.exe                    2
+vssadmin.exe                         2
+procdump.exe                         2
+regasm.exe                           2
+sdbinst.exe                          2
+nltest.exe                           2
+hh.exe                               2
+microsoft.workflow.compiler.exe      2
+procdump64.exe                       2
+fsutil.exe                           2
+quser.exe                            2
+
+label vs any-rule-hit crosstab:
+ S_n_rules  False  True 
+label                  
+0          14673   3676
+1            427    862
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 394374 bytes to __results__.html

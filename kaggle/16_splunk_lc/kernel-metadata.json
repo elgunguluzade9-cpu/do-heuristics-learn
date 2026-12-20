@@ -1,0 +1,19 @@
+{
+  "id": "altuntarverdiyev/edr-16-splunk-lc",
+  "title": "edr-16-splunk-lc",
+  "code_file": "s16_splunk_learning_curve.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "altuntarverdiyev/edr-03-sigma",
+    "altuntarverdiyev/edr-04-windows",
+    "altuntarverdiyev/edr-03s-sigma",
+    "altuntarverdiyev/edr-04s-windows"
+  ]
+}

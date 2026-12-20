@@ -1,0 +1,111 @@
+device cuda 2.11.0+cu130
+events.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/events.parquet']
+hits.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/hits.parquet']
+windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']
+windows 5547 pos 342
+window-events 670803
+seq length: mean 49.7102938525329 windows at cap 377
+rules 208
+ensemble members per fold: 3
+units: [(42, 'by_recording'), (42, 'by_technique'), (43, 'by_recording'), (43, 'by_technique'), (44, 'by_recording'), (44, 'by_technique'), (45, 'by_recording'), (45, 'by_technique'), (46, 'by_recording'), (46, 'by_technique'), (42, 'by_time_2020-10'), (42, 'by_time_2021')]
+[   405s] rep42 by_recording    N_neural_only     P=0.481 R=0.868 F1=0.619 PR-AUC=0.856 TP=297 FP=320 FN=45
+[   867s] rep42 by_recording    D2_neural_rules   P=0.753 R=0.901 F1=0.820 PR-AUC=0.851 TP=308 FP=101 FN=34
+[  1273s] rep42 by_recording    D3_context_rules  P=0.450 R=0.912 F1=0.602 PR-AUC=0.881 TP=312 FP=382 FN=30
+[  1672s] rep42 by_technique    N_neural_only     P=0.848 R=0.734 F1=0.787 PR-AUC=0.834 TP=251 FP=45 FN=91
+[  2024s] rep42 by_technique    D2_neural_rules   P=0.745 R=0.810 F1=0.776 PR-AUC=0.845 TP=277 FP=95 FN=65
+[  2431s] rep42 by_technique    D3_context_rules  P=0.826 R=0.833 F1=0.830 PR-AUC=0.809 TP=285 FP=60 FN=57
+[  2807s] rep43 by_recording    N_neural_only     P=0.884 R=0.760 F1=0.818 PR-AUC=0.859 TP=260 FP=34 FN=82
+[  3233s] rep43 by_recording    D2_neural_rules   P=0.889 R=0.772 F1=0.826 PR-AUC=0.856 TP=264 FP=33 FN=78
+[  3663s] rep43 by_recording    D3_context_rules  P=0.801 R=0.813 F1=0.807 PR-AUC=0.863 TP=278 FP=69 FN=64
+[  4106s] rep43 by_technique    N_neural_only     P=0.703 R=0.684 F1=0.693 PR-AUC=0.777 TP=234 FP=99 FN=108
+[  4500s] rep43 by_technique    D2_neural_rules   P=0.775 R=0.643 F1=0.703 PR-AUC=0.787 TP=220 FP=64 FN=122
+[  4931s] rep43 by_technique    D3_context_rules  P=0.818 R=0.763 F1=0.790 PR-AUC=0.799 TP=261 FP=58 FN=81
+[  5365s] rep44 by_recording    N_neural_only     P=0.860 R=0.865 F1=0.863 PR-AUC=0.869 TP=296 FP=48 FN=46
+[  5781s] rep44 by_recording    D2_neural_rules   P=0.848 R=0.865 F1=0.857 PR-AUC=0.849 TP=296 FP=53 FN=46
+[  6223s] rep44 by_recording    D3_context_rules  P=0.866 R=0.906 F1=0.886 PR-AUC=0.862 TP=310 FP=48 FN=32
+[  6598s] rep44 by_technique    N_neural_only     P=0.751 R=0.591 F1=0.661 PR-AUC=0.796 TP=202 FP=67 FN=140
+[  6988s] rep44 by_technique    D2_neural_rules   P=0.791 R=0.620 F1=0.695 PR-AUC=0.799 TP=212 FP=56 FN=130
+[  7374s] rep44 by_technique    D3_context_rules  P=0.702 R=0.833 F1=0.762 PR-AUC=0.845 TP=285 FP=121 FN=57
+[  7763s] rep45 by_recording    N_neural_only     P=0.886 R=0.816 F1=0.849 PR-AUC=0.827 TP=279 FP=36 FN=63
+[  8166s] rep45 by_recording    D2_neural_rules   P=0.799 R=0.743 F1=0.770 PR-AUC=0.840 TP=254 FP=64 FN=88
+[  8590s] rep45 by_recording    D3_context_rules  P=0.846 R=0.901 F1=0.873 PR-AUC=0.861 TP=308 FP=56 FN=34
+[  8987s] rep45 by_technique    N_neural_only     P=0.710 R=0.751 F1=0.730 PR-AUC=0.825 TP=257 FP=105 FN=85
+[  9407s] rep45 by_technique    D2_neural_rules   P=0.759 R=0.892 F1=0.820 PR-AUC=0.832 TP=305 FP=97 FN=37
+[  9833s] rep45 by_technique    D3_context_rules  P=0.672 R=0.816 F1=0.737 PR-AUC=0.825 TP=279 FP=136 FN=63
+[ 10257s] rep46 by_recording    N_neural_only     P=0.812 R=0.719 F1=0.763 PR-AUC=0.897 TP=246 FP=57 FN=96
+[ 10718s] rep46 by_recording    D2_neural_rules   P=0.901 R=0.822 F1=0.859 PR-AUC=0.901 TP=281 FP=31 FN=61
+[ 11119s] rep46 by_recording    D3_context_rules  P=0.880 R=0.836 F1=0.858 PR-AUC=0.894 TP=286 FP=39 FN=56
+[ 11530s] rep46 by_technique    N_neural_only     P=0.860 R=0.734 F1=0.792 PR-AUC=0.824 TP=251 FP=41 FN=91
+[ 11938s] rep46 by_technique    D2_neural_rules   P=0.878 R=0.673 F1=0.762 PR-AUC=0.823 TP=230 FP=32 FN=112
+[ 12313s] rep46 by_technique    D3_context_rules  P=0.856 R=0.763 F1=0.807 PR-AUC=0.809 TP=261 FP=44 FN=81
+[ 12371s] rep42 by_time_2020-10 N_neural_only     P=0.809 R=0.296 F1=0.433 PR-AUC=0.730 TP=55 FP=13 FN=131
+[ 12427s] rep42 by_time_2020-10 D2_neural_rules   P=0.797 R=0.505 F1=0.618 PR-AUC=0.684 TP=94 FP=24 FN=92
+[ 12472s] rep42 by_time_2020-10 D3_context_rules  P=0.641 R=0.769 F1=0.699 PR-AUC=0.663 TP=143 FP=80 FN=43
+[ 12536s] rep42 by_time_2021    N_neural_only     P=0.955 R=0.483 F1=0.641 PR-AUC=0.748 TP=42 FP=2 FN=45
+[ 12604s] rep42 by_time_2021    D2_neural_rules   P=0.943 R=0.379 F1=0.541 PR-AUC=0.778 TP=33 FP=2 FN=54
+[ 12677s] rep42 by_time_2021    D3_context_rules  P=0.653 R=0.736 F1=0.692 PR-AUC=0.808 TP=64 FP=34 FN=23
+           protocol                   system  precision  recall     f1  pr_auc     tp     fp     fn  f1_rep_std  pr_auc_rep_std
+0      by_recording          D2_neural_rules      0.838   0.820  0.826   0.860  280.6   56.4   61.4       0.036           0.024
+1      by_recording   D2_neural_rules_single      0.826   0.850  0.838   0.833  290.8   61.2   51.2       0.032           0.043
+2      by_recording         D3_context_rules      0.769   0.874  0.805   0.872  298.8  118.8   43.2       0.117           0.015
+3      by_recording  D3_context_rules_single      0.824   0.871  0.846   0.845  297.8   64.0   44.2       0.018           0.015
+4      by_recording            N_neural_only      0.785   0.806  0.782   0.862  275.6   99.0   66.4       0.099           0.025
+5      by_recording     N_neural_only_single      0.807   0.853  0.829   0.835  291.8   70.2   50.2       0.038           0.034
+6      by_technique          D2_neural_rules      0.789   0.727  0.751   0.817  248.8   68.8   93.2       0.052           0.024
+7      by_technique   D2_neural_rules_single      0.731   0.834  0.779   0.789  285.2  105.4   56.8       0.033           0.034
+8      by_technique         D3_context_rules      0.775   0.802  0.785   0.817  274.2   83.8   67.8       0.036           0.018
+9      by_technique  D3_context_rules_single      0.755   0.851  0.800   0.822  291.0   95.8   51.0       0.039           0.019
+10     by_technique            N_neural_only      0.774   0.699  0.733   0.811  239.0   71.4  103.0       0.057           0.024
+11     by_technique     N_neural_only_single      0.741   0.822  0.779   0.795  281.2   99.0   60.8       0.043           0.046
+12  by_time_2020-10          D2_neural_rules      0.797   0.505  0.618   0.684   94.0   24.0   92.0         NaN             NaN
+13  by_time_2020-10   D2_neural_rules_single      0.660   0.167  0.266   0.719   31.0   16.0  155.0         NaN             NaN
+14  by_time_2020-10         D3_context_rules      0.641   0.769  0.699   0.663  143.0   80.0   43.0         NaN             NaN
+15  by_time_2020-10  D3_context_rules_single      0.621   0.097  0.167   0.538   18.0   11.0  168.0         NaN             NaN
+16  by_time_2020-10            N_neural_only      0.809   0.296  0.433   0.730   55.0   13.0  131.0         NaN             NaN
+17  by_time_2020-10     N_neural_only_single      0.696   0.172  0.276   0.678   32.0   14.0  154.0         NaN             NaN
+18     by_time_2021          D2_neural_rules      0.943   0.379  0.541   0.778   33.0    2.0   54.0         NaN             NaN
+19     by_time_2021   D2_neural_rules_single      0.762   0.701  0.731   0.843   61.0   19.0   26.0         NaN             NaN
+20     by_time_2021         D3_context_rules      0.653   0.736  0.692   0.808   64.0   34.0   23.0         NaN             NaN
+21     by_time_2021  D3_context_rules_single      0.464   0.897  0.612   0.866   78.0   90.0    9.0         NaN             NaN
+22     by_time_2021            N_neural_only      0.955   0.483  0.641   0.748   42.0    2.0   45.0         NaN             NaN
+23     by_time_2021     N_neural_only_single      0.841   0.667  0.744   0.828   58.0   11.0   29.0         NaN             NaN
+D3 context-dependent rule contributions (rules hit in >= 5 test windows):
+                                   rule_id                                                           title          level   n   mean    std  mean_in_malicious  mean_in_benign  n_mal
+39   3037d961-21e9-4732-b27a-637bcc7bf539            Suspicious High IntegrityLevel Conhost Legacy Option  informational  72  0.162  0.564              0.160           0.171     60
+59   502b42de-4306-40b4-9596-6f590c81f073                                        Local Accounts Discovery            low  44  0.892  0.647              0.853           1.719     42
+138  ac7102b4-9e1e-4802-9b4f-17c5524c015c                                 New PowerShell Instance Created  informational  39  0.742  0.632              0.517           1.250     27
+198  f4bbd493-b796-416e-bbf2-121235348529                      Non Interactive PowerShell Process Spawned            low  37  0.791  0.708              0.652           1.506     31
+94   79f4ede3-402e-41c8-bc3e-ebbf5f162581                  HackTool - Empire PowerShell Launch Parameters           high  26  0.281  0.369              0.218           0.547     21
+128  a24e5861-c6ca-4fde-a93c-ba9256feddf0                 Uncommon Process Access Rights For Target Image            low  25  0.466  0.485              0.948           0.087     11
+201  fb843269-508c-4b76-8b8d-88679db22ce7                  Suspicious Execution of Powershell with Base64         medium  23  0.837  0.535              0.837             NaN     23
+139  ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94                           Suspicious WSMAN Provider Image Loads         medium  21  0.922  0.391              0.784           1.107     12
+159  c86133ad-4725-4bd0-8170-210788e0a7ba                                  Net WebClient Casing Anomalies           high  20  0.696  0.565              0.696             NaN     20
+18   178e615d-e666-498b-9630-9ed363038101     Elevated System Shell Spawned From Uncommon Parent Location         medium  18 -1.093  0.324                NaN          -1.093      0
+9    1027d292-dd87-4a1a-8701-2abe04d7783c                 PSScriptPolicyTest Creation By Uncommon Process         medium  17  0.933  0.322              0.741           1.207     10
+4    092bc4b9-3d1d-43b4-a6b4-8c8acd83522f            PowerShell Core DLL Loaded By Non PowerShell Process         medium  16  1.139  0.472              0.910           1.641     11
+30   2617e7ed-adb7-40ba-b0f3-8f9945fe6c09                         Suspicious SYSTEM User Process Creation           high  15 -0.264  0.951             -1.073           0.275      6
+70   60936b49-fca0-4f32-993d-7415edcf9a5d                                    New Application in AppCompat  informational  15 -0.311  0.084                NaN          -0.311      0
+86   734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8                  Remote PowerShell Session Host Process (WinRM)         medium  14  1.792  2.482             -0.034           2.522      4
+51   4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76          Potentially Suspicious AccessMask Requested From LSASS         medium  13  0.511  0.347              0.237           0.831      7
+63   58cb02d5-78ce-4692-b3e1-dce850aae41a                                 Alternate PowerShell Hosts Pipe         medium  11  0.974  0.355              0.936           1.359     10
+69   5ef9853e-4d0e-4a70-846f-a9ca37d876da                 Potential Credential Dumping Activity Via LSASS         medium  11  0.294  0.170              0.194           0.377      5
+181  e0d6c087-2d1c-47fd-8799-3904103c5a98                            AMSI Bypass Pattern Assembly GetType           high  11  0.382  0.130              0.382             NaN     11
+140  ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71                    Suspicious PowerShell Invocations - Specific           high  11  0.382  0.130              0.382             NaN     11
+93   79ce34ca-af29-4d0e-b832-fc1b377020db                    Whoami.EXE Execution From Privileged Process           high  10  0.819  0.049              0.819             NaN     10
+74   64e8e417-c19a-475a-8d19-98ea705394cc                  Alternate PowerShell Hosts - PowerShell Module         medium   9 -1.202  0.169             -1.137          -1.210      1
+169  d21374ff-f574-44a7-9998-4a8c8bf33d7d                                      WmiPrvSE Spawned A Process         medium   8  0.060  0.937             -0.182           0.785      6
+64   5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d      Cmd Launched with Hidden Start Flags to Suspicious Targets         medium   8 -0.406  0.372             -0.707          -0.226      3
+68   5cc2cda8-f261-4d88-a2de-e9e193c86716                           Suspicious Processes Spawned by WinRM           high   8  0.000  0.000              0.000           0.000      2
+118  962fe167-e48d-4fd6-9974-11e5b9a5d6d1                            LSASS Access From Non System Account         medium   7  0.332  0.337              0.332             NaN      7
+178  dcaa3f04-70c3-427a-80b4-b870d73c94c4                            Dynamic .NET Compilation Via Csc.EXE         medium   7 -0.917  1.056             -1.367           0.210      5
+12   12ba6a38-adb3-4d6b-91ba-a7fb248e3199                                      Password Policy Enumerated         medium   7 -0.434  0.185                NaN          -0.434      0
+5    0a13e132-651d-11eb-ae93-0242ac130002                             Audit Policy Tampering Via Auditpol           high   7  0.000  0.000              0.000             NaN      7
+45   3a6586ad-127a-4d3b-a677-1e6eacdf8fde  Windows Shell/Scripting Processes Spawning Suspicious Programs           high   6  0.565  0.036              0.565             NaN      6
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 388478 bytes to __results__.html

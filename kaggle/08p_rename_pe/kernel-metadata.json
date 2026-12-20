@@ -1,0 +1,14 @@
+{
+  "id": "altuntarverdiyev/edr-08p-rename-pe",
+  "title": "edr-08p-rename-pe",
+  "code_file": "s08_rename.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["altuntarverdiyev/edr-02-parse", "altuntarverdiyev/edr-04-windows"]
+}

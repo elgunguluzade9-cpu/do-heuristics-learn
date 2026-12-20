@@ -1,0 +1,15 @@
+a,b,protocol,f1_wins,pr_auc_wins,n_repeats,mean_d_f1,mean_d_pr_auc
+D1_hybrid_LGBM,B_event_model_LGBM,by_recording,3,2,5,0.0016069829727053397,-0.0007587307551489841
+D1_hybrid_LGBM,B_event_model_LGBM,by_technique,5,5,5,0.019554280103473664,0.015207667698401272
+D1_hybrid_LR,B_event_model_LR,by_recording,4,5,5,0.030086906474419983,0.024961674070606545
+D1_hybrid_LR,B_event_model_LR,by_technique,3,5,5,0.005709604627377263,0.03170269547539815
+D1_hybrid_LGBM,A_rules_fixed_severity,by_recording,5,5,5,0.29170674831506005,0.34368655344453564
+D1_hybrid_LGBM,A_rules_fixed_severity,by_technique,5,5,5,0.2269739227003625,0.28941726871982254
+R_rules_learned_LR,A_rules_fixed_severity,by_recording,5,5,5,0.15328206976132921,0.06143666912230157
+R_rules_learned_LR,A_rules_fixed_severity,by_technique,5,5,5,0.14578474366513994,0.05352670135253899
+abl_D1_no_names_LGBM,abl_B_no_names_LGBM,by_recording,5,4,5,0.02883137452232045,0.008910161361258818
+abl_D1_no_names_LGBM,abl_B_no_names_LGBM,by_technique,5,5,5,0.029995671803913493,0.023379854781009145
+abl_D1_no_names_LR,abl_B_no_names_LR,by_recording,5,5,5,0.08014030984430628,0.04603934306831152
+abl_D1_no_names_LR,abl_B_no_names_LR,by_technique,5,5,5,0.07145978925851282,0.06811473573475109
+abl_D1_predata_LGBM,B_event_model_LGBM,by_recording,5,4,5,0.015908605485407422,0.0051813636210334526
+abl_D1_predata_LGBM,B_event_model_LGBM,by_technique,5,5,5,0.022526057605283013,0.01915795235683577

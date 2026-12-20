@@ -1,0 +1,160 @@
+[      0s] versions: sklearn 1.6.1 lightgbm 4.6.0 pandas 2.3.3
+[      0s] windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+[      1s] windows 5547 pos 342 metadata ids 94
+[      1s] jobs: 480 (each = 6 systems x 4 fits)
+[   1922s] all jobs done
+[   1928s] 
+        protocol                  system  frac     f1  pr_auc  precision  recall  mean_train_windows  mean_train_pos  mean_train_recordings  f1_sd  pr_auc_sd  n_runs
+0   by_recording  A_rules_fixed_severity   0.1  0.587   0.556      0.629   0.550             443.911          26.867                  7.733  0.000      0.000       9
+1   by_recording  A_rules_fixed_severity   0.2  0.587   0.556      0.629   0.550             913.667          56.022                 15.067  0.000      0.000       9
+2   by_recording  A_rules_fixed_severity   0.4  0.587   0.556      0.629   0.550            1776.556         111.356                 30.067  0.000      0.000       9
+3   by_recording  A_rules_fixed_severity   0.6  0.587   0.556      0.629   0.550            2592.222         161.533                 45.133  0.000      0.000       9
+4   by_recording  A_rules_fixed_severity   0.8  0.587   0.556      0.629   0.550            3589.600         219.444                 60.133  0.000      0.000       9
+5   by_recording  A_rules_fixed_severity   1.0  0.587   0.556      0.629   0.550            4437.600         273.600                 75.200  0.000      0.000       3
+6   by_recording      B_event_model_LGBM   0.1  0.551   0.609      0.514   0.630             443.911          26.867                  7.733  0.049      0.088       9
+7   by_recording      B_event_model_LGBM   0.2  0.718   0.780      0.687   0.757             913.667          56.022                 15.067  0.035      0.054       9
+8   by_recording      B_event_model_LGBM   0.4  0.820   0.863      0.809   0.835            1776.556         111.356                 30.067  0.030      0.019       9
+9   by_recording      B_event_model_LGBM   0.6  0.848   0.888      0.847   0.850            2592.222         161.533                 45.133  0.014      0.012       9
+10  by_recording      B_event_model_LGBM   0.8  0.866   0.899      0.866   0.868            3589.600         219.444                 60.133  0.009      0.011       9
+11  by_recording      B_event_model_LGBM   1.0  0.874   0.904      0.873   0.875            4437.600         273.600                 75.200  0.017      0.015       3
+12  by_recording        B_event_model_LR   0.1  0.580   0.531      0.504   0.709             443.911          26.867                  7.733  0.048      0.068       9
+13  by_recording        B_event_model_LR   0.2  0.694   0.623      0.666   0.738             913.667          56.022                 15.067  0.053      0.058       9
+14  by_recording        B_event_model_LR   0.4  0.769   0.728      0.719   0.830            1776.556         111.356                 30.067  0.043      0.060       9
+15  by_recording        B_event_model_LR   0.6  0.802   0.780      0.753   0.858            2592.222         161.533                 45.133  0.033      0.013       9
+16  by_recording        B_event_model_LR   0.8  0.818   0.799      0.788   0.852            3589.600         219.444                 60.133  0.024      0.028       9
+17  by_recording        B_event_model_LR   1.0  0.818   0.803      0.766   0.877            4437.600         273.600                 75.200  0.021      0.022       3
+18  by_recording          D1_hybrid_LGBM   0.1  0.649   0.716      0.628   0.703             443.911          26.867                  7.733  0.070      0.058       9
+19  by_recording          D1_hybrid_LGBM   0.2  0.757   0.818      0.737   0.784             913.667          56.022                 15.067  0.026      0.039       9
+20  by_recording          D1_hybrid_LGBM   0.4  0.846   0.877      0.828   0.867            1776.556         111.356                 30.067  0.025      0.014       9
+21  by_recording          D1_hybrid_LGBM   0.6  0.871   0.899      0.854   0.889            2592.222         161.533                 45.133  0.006      0.013       9
+22  by_recording          D1_hybrid_LGBM   0.8  0.881   0.903      0.864   0.899            3589.600         219.444                 60.133  0.008      0.009       9
+23  by_recording          D1_hybrid_LGBM   1.0  0.874   0.903      0.848   0.903            4437.600         273.600                 75.200  0.005      0.013       3
+24  by_recording            D1_hybrid_LR   0.1  0.594   0.583      0.522   0.711             443.911          26.867                  7.733  0.059      0.070       9
+25  by_recording            D1_hybrid_LR   0.2  0.687   0.649      0.636   0.765             913.667          56.022                 15.067  0.089      0.060       9
+26  by_recording            D1_hybrid_LR   0.4  0.778   0.757      0.726   0.841            1776.556         111.356                 30.067  0.032      0.041       9
+27  by_recording            D1_hybrid_LR   0.6  0.812   0.799      0.782   0.846            2592.222         161.533                 45.133  0.018      0.025       9
+28  by_recording            D1_hybrid_LR   0.8  0.829   0.807      0.795   0.866            3589.600         219.444                 60.133  0.013      0.021       9
+29  by_recording            D1_hybrid_LR   1.0  0.838   0.822      0.806   0.872            4437.600         273.600                 75.200  0.012      0.016       3
+30  by_recording    R_rules_learned_LGBM   0.1  0.593   0.516      0.580   0.636             443.911          26.867                  7.733  0.087      0.041       9
+31  by_recording    R_rules_learned_LGBM   0.2  0.663   0.555      0.639   0.690             913.667          56.022                 15.067  0.013      0.033       9
+32  by_recording    R_rules_learned_LGBM   0.4  0.680   0.591      0.690   0.673            1776.556         111.356                 30.067  0.017      0.022       9
+33  by_recording    R_rules_learned_LGBM   0.6  0.686   0.595      0.694   0.680            2592.222         161.533                 45.133  0.019      0.010       9
+34  by_recording    R_rules_learned_LGBM   0.8  0.696   0.592      0.713   0.680            3589.600         219.444                 60.133  0.010      0.015       9
+35  by_recording    R_rules_learned_LGBM   1.0  0.697   0.598      0.703   0.692            4437.600         273.600                 75.200  0.006      0.001       3
+36  by_recording      R_rules_learned_LR   0.1  0.655   0.564      0.693   0.623             443.911          26.867                  7.733  0.020      0.023       9
+37  by_recording      R_rules_learned_LR   0.2  0.680   0.600      0.726   0.640             913.667          56.022                 15.067  0.026      0.024       9
+38  by_recording      R_rules_learned_LR   0.4  0.705   0.606      0.771   0.649            1776.556         111.356                 30.067  0.022      0.026       9
+39  by_recording      R_rules_learned_LR   0.6  0.720   0.617      0.798   0.656            2592.222         161.533                 45.133  0.017      0.016       9
+40  by_recording      R_rules_learned_LR   0.8  0.730   0.612      0.827   0.653            3589.600         219.444                 60.133  0.014      0.013       9
+41  by_recording      R_rules_learned_LR   1.0  0.738   0.610      0.834   0.662            4437.600         273.600                 75.200  0.018      0.022       3
+42  by_technique  A_rules_fixed_severity   0.1  0.587   0.556      0.629   0.550             440.778          27.111                  7.667  0.000      0.000       9
+43  by_technique  A_rules_fixed_severity   0.2  0.587   0.556      0.629   0.550             868.644          52.756                 15.067  0.000      0.000       9
+44  by_technique  A_rules_fixed_severity   0.4  0.587   0.556      0.629   0.550            1896.178         110.467                 30.067  0.000      0.000       9
+45  by_technique  A_rules_fixed_severity   0.6  0.587   0.556      0.629   0.550            2679.844         163.111                 45.133  0.000      0.000       9
+46  by_technique  A_rules_fixed_severity   0.8  0.587   0.556      0.629   0.550            3595.000         221.156                 60.133  0.000      0.000       9
+47  by_technique  A_rules_fixed_severity   1.0  0.587   0.556      0.629   0.550            4437.600         273.600                 75.200  0.000      0.000       3
+48  by_technique      B_event_model_LGBM   0.1  0.503   0.557      0.444   0.616             440.778          27.111                  7.667  0.073      0.092       9
+49  by_technique      B_event_model_LGBM   0.2  0.663   0.742      0.691   0.664             868.644          52.756                 15.067  0.061      0.060       9
+50  by_technique      B_event_model_LGBM   0.4  0.785   0.826      0.817   0.755            1896.178         110.467                 30.067  0.023      0.009       9
+51  by_technique      B_event_model_LGBM   0.6  0.789   0.815      0.816   0.766            2679.844         163.111                 45.133  0.024      0.020       9
+52  by_technique      B_event_model_LGBM   0.8  0.804   0.825      0.824   0.787            3595.000         221.156                 60.133  0.017      0.017       9
+53  by_technique      B_event_model_LGBM   1.0  0.790   0.832      0.832   0.751            4437.600         273.600                 75.200  0.020      0.008       3
+54  by_technique        B_event_model_LR   0.1  0.536   0.458      0.453   0.701             440.778          27.111                  7.667  0.057      0.122       9
+55  by_technique        B_event_model_LR   0.2  0.665   0.604      0.592   0.771             868.644          52.756                 15.067  0.041      0.083       9
+56  by_technique        B_event_model_LR   0.4  0.731   0.726      0.720   0.755            1896.178         110.467                 30.067  0.050      0.042       9
+57  by_technique        B_event_model_LR   0.6  0.740   0.743      0.726   0.761            2679.844         163.111                 45.133  0.043      0.032       9
+58  by_technique        B_event_model_LR   0.8  0.758   0.731      0.749   0.769            3595.000         221.156                 60.133  0.028      0.039       9
+59  by_technique        B_event_model_LR   1.0  0.793   0.781      0.788   0.798            4437.600         273.600                 75.200  0.008      0.008       3
+60  by_technique          D1_hybrid_LGBM   0.1  0.620   0.698      0.595   0.681             440.778          27.111                  7.667  0.068      0.061       9
+61  by_technique          D1_hybrid_LGBM   0.2  0.716   0.786      0.722   0.731             868.644          52.756                 15.067  0.029      0.029       9
+62  by_technique          D1_hybrid_LGBM   0.4  0.805   0.845      0.827   0.787            1896.178         110.467                 30.067  0.018      0.012       9
+63  by_technique          D1_hybrid_LGBM   0.6  0.800   0.841      0.821   0.782            2679.844         163.111                 45.133  0.030      0.019       9
+64  by_technique          D1_hybrid_LGBM   0.8  0.810   0.841      0.818   0.805            3595.000         221.156                 60.133  0.026      0.020       9
+65  by_technique          D1_hybrid_LGBM   1.0  0.812   0.845      0.822   0.803            4437.600         273.600                 75.200  0.025      0.013       3
+66  by_technique            D1_hybrid_LR   0.1  0.619   0.564      0.578   0.697             440.778          27.111                  7.667  0.066      0.089       9
+67  by_technique            D1_hybrid_LR   0.2  0.659   0.631      0.597   0.750             868.644          52.756                 15.067  0.034      0.074       9
+68  by_technique            D1_hybrid_LR   0.4  0.750   0.750      0.756   0.748            1896.178         110.467                 30.067  0.031      0.035       9
+69  by_technique            D1_hybrid_LR   0.6  0.768   0.766      0.763   0.778            2679.844         163.111                 45.133  0.037      0.041       9
+70  by_technique            D1_hybrid_LR   0.8  0.759   0.761      0.756   0.765            3595.000         221.156                 60.133  0.038      0.034       9
+71  by_technique            D1_hybrid_LR   1.0  0.797   0.808      0.797   0.797            4437.600         273.600                 75.200  0.019      0.016       3
+72  by_technique    R_rules_learned_LGBM   0.1  0.527   0.504      0.542   0.592             440.778          27.111                  7.667  0.172      0.035       9
+73  by_technique    R_rules_learned_LGBM   0.2  0.645   0.545      0.642   0.651             868.644          52.756                 15.067  0.020      0.035       9
+74  by_technique    R_rules_learned_LGBM   0.4  0.669   0.597      0.671   0.670            1896.178         110.467                 30.067  0.013      0.018       9
+75  by_technique    R_rules_learned_LGBM   0.6  0.692   0.607      0.687   0.699            2679.844         163.111                 45.133  0.012      0.019       9
+76  by_technique    R_rules_learned_LGBM   0.8  0.689   0.602      0.701   0.679            3595.000         221.156                 60.133  0.011      0.025       9
+77  by_technique    R_rules_learned_LGBM   1.0  0.708   0.610      0.722   0.695            4437.600         273.600                 75.200  0.004      0.019       3
+78  by_technique      R_rules_learned_LR   0.1  0.641   0.568      0.728   0.578             440.778          27.111                  7.667  0.054      0.047       9
+79  by_technique      R_rules_learned_LR   0.2  0.662   0.591      0.712   0.623             868.644          52.756                 15.067  0.034      0.031       9
+80  by_technique      R_rules_learned_LR   0.4  0.696   0.598      0.763   0.640            1896.178         110.467                 30.067  0.017      0.021       9
+81  by_technique      R_rules_learned_LR   0.6  0.720   0.606      0.806   0.651            2679.844         163.111                 45.133  0.017      0.021       9
+82  by_technique      R_rules_learned_LR   0.8  0.732   0.616      0.814   0.665            3595.000         221.156                 60.133  0.011      0.014       9
+83  by_technique      R_rules_learned_LR   1.0  0.742   0.615      0.836   0.667            4437.600         273.600                 75.200  0.008      0.006       3
+[   1928s] 
+                       a                       b      protocol  frac  n_runs  mean_d_f1  f1_wins  mean_d_pr_auc  pr_auc_wins
+0         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.1       9      0.098        9          0.107            9
+1         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.2       9      0.039        9          0.038            9
+2         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.4       9      0.026        8          0.014            7
+3         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.6       9      0.023        9          0.012            9
+4         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.8       9      0.015        9          0.004            6
+5         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   1.0       3      0.000        2         -0.002            1
+6         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.1       9      0.118        9          0.141            9
+7         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.2       9      0.054        8          0.045            9
+8         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.4       9      0.020        8          0.019            9
+9         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.6       9      0.011        6          0.026            9
+10        D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.8       9      0.006        7          0.016            9
+11        D1_hybrid_LGBM      B_event_model_LGBM  by_technique   1.0       3      0.022        3          0.013            3
+12          D1_hybrid_LR        B_event_model_LR  by_recording   0.1       9      0.014        6          0.052            8
+13          D1_hybrid_LR        B_event_model_LR  by_recording   0.2       9     -0.007        5          0.025            7
+14          D1_hybrid_LR        B_event_model_LR  by_recording   0.4       9      0.008        5          0.029            8
+15          D1_hybrid_LR        B_event_model_LR  by_recording   0.6       9      0.011        5          0.019            8
+16          D1_hybrid_LR        B_event_model_LR  by_recording   0.8       9      0.011        5          0.008            6
+17          D1_hybrid_LR        B_event_model_LR  by_recording   1.0       3      0.020        2          0.018            3
+18          D1_hybrid_LR        B_event_model_LR  by_technique   0.1       9      0.082        8          0.107            8
+19          D1_hybrid_LR        B_event_model_LR  by_technique   0.2       9     -0.006        4          0.027            6
+20          D1_hybrid_LR        B_event_model_LR  by_technique   0.4       9      0.020        6          0.024            8
+21          D1_hybrid_LR        B_event_model_LR  by_technique   0.6       9      0.028        6          0.023            7
+22          D1_hybrid_LR        B_event_model_LR  by_technique   0.8       9      0.001        6          0.030            7
+23          D1_hybrid_LR        B_event_model_LR  by_technique   1.0       3      0.004        2          0.027            3
+24    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.1       9      0.068        9          0.008            5
+25    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.2       9      0.093        9          0.044            8
+26    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.4       9      0.118        9          0.050            9
+27    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.6       9      0.133        9          0.061            9
+28    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.8       9      0.143        9          0.055            9
+29    R_rules_learned_LR  A_rules_fixed_severity  by_recording   1.0       3      0.151        3          0.054            3
+30    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.1       9      0.054        8          0.011            6
+31    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.2       9      0.076        9          0.035            7
+32    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.4       9      0.109        9          0.042            9
+33    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.6       9      0.133        9          0.049            9
+34    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.8       9      0.145        9          0.060            9
+35    R_rules_learned_LR  A_rules_fixed_severity  by_technique   1.0       3      0.155        3          0.058            3
+36  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.1       9      0.006        7         -0.040            1
+37  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.2       9      0.076        9         -0.001            4
+38  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.4       9      0.093        9          0.035            8
+39  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.6       9      0.099        9          0.038            9
+40  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.8       9      0.109        9          0.036            9
+41  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   1.0       3      0.111        3          0.042            3
+42  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.1       9     -0.060        6         -0.052            1
+43  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.2       9      0.059        9         -0.011            3
+44  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.4       9      0.082        9          0.041            9
+45  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.6       9      0.106        9          0.050            9
+46  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.8       9      0.103        9          0.046            9
+47  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   1.0       3      0.121        3          0.053            3
+48        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.1       9      0.056        6          0.200            9
+49        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.2       9      0.094        9          0.263            9
+50        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.4       9      0.167        9          0.286            9
+51        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.6       9      0.185        9          0.305            9
+52        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.8       9      0.185        9          0.311            9
+53        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   1.0       3      0.177        3          0.305            3
+54        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.1       9      0.094        6          0.194            9
+55        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.2       9      0.071        9          0.241            9
+56        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.4       9      0.136        9          0.248            9
+57        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.6       9      0.107        9          0.234            9
+58        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.8       9      0.121        9          0.239            9
+59        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   1.0       3      0.104        3          0.235            3
+[   1930s] DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 342782 bytes to __results__.html

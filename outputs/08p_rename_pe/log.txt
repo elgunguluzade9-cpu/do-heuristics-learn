@@ -1,0 +1,48 @@
+events.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/events.parquet']
+malicious_processes.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/malicious_processes.csv']
+recordings.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/recordings.csv']
+attack processes: 277 | renamed: 229 | not renamed: 48
+img
+powershell.exe     52
+cmd.exe            22
+whoami.exe         20
+grunthttp.exe      18
+payload.exe        17
+reg.exe             9
+calc.exe            7
+sc.exe              7
+auditpol.exe        6
+net1.exe            5
+net.exe             5
+netsh.exe           4
+schtasks.exe        3
+notepad.exe         3
+wmic.exe            3
+rundll32.exe        3
+cvtres.exe          3
+csc.exe             3
+wevtutil.exe        3
+mshta.exe           3
+rubeus.exe          2
+purplesharp.exe     2
+python.exe          2
+fodhelper.exe       2
+regsvr32.exe        1
+events touched: 63984
+variant: pe | PE OriginalFileName changed too: True
+events whose raw fields changed: 63138
+   C:\Windows\System32\c0299e3a.exe | "C:\windows\system32\c0299e3a.exe" /user
+   C:\Windows\System32\c64187cf.exe | "C:\windows\system32\c64187cf.exe" localgroup Administrators
+   C:\Windows\System32\a1f067ac.exe | C:\windows\system32\a1f067ac.exe localgroup Administrators
+   C:\Windows\System32\c64187cf.exe | "C:\windows\system32\c64187cf.exe" user
+   C:\Windows\System32\a1f067ac.exe | C:\windows\system32\a1f067ac.exe user
+   C:\Windows\System32\c64187cf.exe | "C:\windows\system32\c64187cf.exe" user /domain
+   C:\Windows\System32\a1f067ac.exe | C:\windows\system32\a1f067ac.exe user /domain
+   C:\Windows\System32\47070bf5.exe | "C:\windows\system32\47070bf5.exe" /Create /F /SC DAILY /ST 09:00 /TN MordorSchtask /TR "C:\Windows\System32\WindowsPowerShell\v1.0\powershe
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 303406 bytes to __results__.html

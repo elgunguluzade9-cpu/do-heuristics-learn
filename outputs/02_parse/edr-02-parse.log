@@ -1,0 +1,202 @@
+[{"stream_name":"stdout","time":3.305383214,"data":"cloning metadata @ d9d40ef123d2c87d5d3df28c96bcab4f0faccc87\n"}
+,{"stream_name":"stdout","time":6.313652303,"data":"recording files: 111\n"}
+,{"stream_name":"stdout","time":8.533130255,"data":"SDWIN-190301125905_0 Empire Powerview Add-DomainObjectAcl | bytes=1002782 lines=9002 bad=0 kept=6207 2.2s\n"}
+,{"stream_name":"stdout","time":10.886568947,"data":"SDWIN-190301174830_0 Empire DCSync | bytes=655112 lines=8465 bad=0 kept=4575 4.5s\n"}
+,{"stream_name":"stdout","time":10.939963034,"data":"SDWIN-190319020147_0 Empire Net Local Administrators Group | bytes=107970 lines=884 bad=0 kept=770 0.6s\n"}
+,{"stream_name":"stdout","time":10.951221478,"data":"SDWIN-190319020729_0 Empire Net Local Users | bytes=222730 lines=1907 bad=0 kept=1767 0.7s\n"}
+,{"stream_name":"stdout","time":11.000996799,"data":"SDWIN-190319021158_0 Empire Net Domain Users | bytes=99564 lines=633 bad=0 kept=555 0.5s\n"}
+,{"stream_name":"stdout","time":24.773435664,"data":"SDWIN-190319023812_0 Empire Userland Registry Run Keys | bytes=3550216 lines=40569 bad=0 kept=39903 18.3s\n"}
+,{"stream_name":"stdout","time":24.817181784,"data":"SDWIN-190319024742_0 Empire Userland Scheduled Tasks | bytes=263732 lines=1297 bad=0 kept=1096 1.2s\n"}
+,{"stream_name":"stdout","time":24.853444747,"data":"SDWIN-190319131123_0 Empire Over-Pass-The-Hash | bytes=829257 lines=10271 bad=0 kept=6531 3.5s\n"}
+,{"stream_name":"stdout","time":24.864475722,"data":"SDWIN-190319145126_0 Rubeus Userland ASKTGT PTT | bytes=224344 lines=1179 bad=0 kept=1011 1.2s\n"}
+,{"stream_name":"stdout","time":24.869960121,"data":"SDWIN-190403133337_0 IKEEXT Remote Service DLL Hijack | bytes=865367 lines=6349 bad=0 kept=5652 4.2s\n"}
+,{"stream_name":"stdout","time":24.880825007,"data":"SDWIN-190518182022_0 Empire VBS Execution | bytes=313016 lines=2067 bad=0 kept=1930 0.8s\n"}
+,{"stream_name":"stdout","time":32.248207352,"data":"SDWIN-190518184306_0 Empire Elevated WMI Eventing | bytes=6043932 lines=79896 bad=0 kept=79431 24.7s\n"}
+,{"stream_name":"stdout","time":32.293168394,"data":"SDWIN-190518200432_0 Empire PSInject | bytes=827949 lines=5898 bad=0 kept=3815 2.5s\n"}
+,{"stream_name":"stdout","time":32.314582699,"data":"SDWIN-190518201207_0 Empire Shell Net Domain Admins | bytes=224198 lines=1749 bad=0 kept=1584 1.4s\n"}
+,{"stream_name":"stdout","time":32.430384219,"data":"SDWIN-190518201922_0 Empire WDigest Downgrade | bytes=526548 lines=2710 bad=0 kept=0 3.8s\n"}
+,{"stream_name":"stdout","time":32.472351729,"data":"SDWIN-190518202151_0 Empire Mimikatz LogonPasswords | bytes=716749 lines=6026 bad=0 kept=3076 1.9s\n"}
+,{"stream_name":"stdout","time":32.488631487,"data":"SDWIN-190518203650_0 Empire Enable RDP | bytes=520499 lines=2668 bad=0 kept=0 1.9s\n"}
+,{"stream_name":"stdout","time":32.520577749,"data":"SDWIN-190518210125_0 Empire Invoke SMBExec | bytes=753172 lines=7504 bad=0 kept=6914 5.6s\n"}
+,{"stream_name":"stdout","time":32.553815337,"data":"SDWIN-190518210652_0 Empire Invoke PsExec | bytes=656179 lines=4348 bad=0 kept=3891 4.6s\n"}
+,{"stream_name":"stdout","time":32.620527165,"data":"SDWIN-190518211052_0 Empire Invoke DCOM ShellWindows | bytes=2169218 lines=32706 bad=0 kept=32337 12.7s\n"}
+,{"stream_name":"stdout","time":32.653038783,"data":"SDWIN-190518211456_0 Empire Invoke PSRemoting | bytes=409741 lines=2744 bad=0 kept=2503 3.1s\n"}
+,{"stream_name":"stdout","time":32.728624741,"data":"SDWIN-190518213907_0 Empire Invoke Execute MSBuild | bytes=653574 lines=4559 bad=0 kept=4178 4.3s\n"}
+,{"stream_name":"stdout","time":32.734894792,"data":"SDWIN-190518221344_0 Empire Invoke DLLInjection | bytes=1103116 lines=12200 bad=0 kept=11380 7.8s\n"}
+,{"stream_name":"stdout","time":32.798342581,"data":"SDWIN-190518224039_0 Empire Find Local Admin Access | bytes=719316 lines=4570 bad=0 kept=3746 4.9s\n"}
+,{"stream_name":"stdout","time":32.821007458,"data":"SDWIN-190518230752_0 Empire Mimikatz Extract Kerberos Keys | bytes=1032818 lines=13199 bad=0 kept=9500 8.2s\n"}
+,{"stream_name":"stdout","time":32.847952125,"data":"SDWIN-190518235535_0 Empire Mimikatz Backup Keys | bytes=618319 lines=7887 bad=0 kept=3905 4.8s\n"}
+,{"stream_name":"stdout","time":32.913015806,"data":"SDWIN-190519005224_0 Empire Remote Get Session | bytes=468097 lines=5047 bad=0 kept=4461 2.7s\n"}
+,{"stream_name":"stdout","time":32.924045034,"data":"SDWIN-190625103712_0 Empire Mimikatz SAM Extract Hashes | bytes=777887 lines=12349 bad=0 kept=8704 5.9s\n"}
+,{"stream_name":"stdout","time":32.928961409,"data":"SDWIN-190625133822_0 Empire Reg Dump SAM Hive | bytes=138425 lines=738 bad=0 kept=629 1.7s\n"}
+,{"stream_name":"stdout","time":32.931249591,"data":"SDWIN-191027055035_0 RDP TaskManager LSASS Dump | bytes=402013 lines=5489 bad=0 kept=5481 3.6s\n"}
+,{"stream_name":"stdout","time":32.955676715,"data":"SDWIN-191027223020_0 Covenant ShellCmd InstallUtil | bytes=111142 lines=1730 bad=0 kept=1729 2.0s\n"}
+,{"stream_name":"stdout","time":32.967096925999996,"data":"SDWIN-191225045202_0 Empire Invoke InternalMonologue | bytes=268217 lines=1635 bad=0 kept=1486 3.5s\n"}
+,{"stream_name":"stdout","time":32.973112602,"data":"SDWIN-200609225055_0 MSF Record Mic | bytes=468775 lines=6202 bad=0 kept=6193 2.7s\n"}
+,{"stream_name":"stdout","time":32.984914075,"data":"SDWIN-200721232741_0 Empire Regsvr32 Execution | bytes=310095 lines=2390 bad=0 kept=2331 2.1s\n"}
+,{"stream_name":"stdout","time":32.984953933,"data":"SDWIN-200722001847_0 Empire Elevated Registry Run Keys | bytes=102384 lines=657 bad=0 kept=584 1.0s\n"}
+,{"stream_name":"stdout","time":32.984968752,"data":"SDWIN-200724174200_0 Covenant Remote WMI Eventing ActiveScriptEventCons | bytes=351088 lines=3719 bad=0 kept=3707 1.9s\n"}
+,{"stream_name":"stdout","time":32.985186017,"data":"SDWIN-200805020926_0 Covenant DCSync | bytes=76924 lines=869 bad=0 kept=869 0.8s\n"}
+,{"stream_name":"stdout","time":32.985351027,"data":"SDWIN-200805034820_0 Covenant SC.exe Utility Query | bytes=62198 lines=629 bad=0 kept=629 1.4s\n"}
+,{"stream_name":"stdout","time":32.985434819,"data":"SDWIN-200806012009_0 Covenant SharpSC Query | bytes=49471 lines=349 bad=0 kept=348 1.1s\n"}
+,{"stream_name":"stdout","time":32.985491202,"data":"SDWIN-200806015757_0 Covenant Remote File Copy | bytes=25786 lines=506 bad=0 kept=506 0.7s\n"}
+,{"stream_name":"stdout","time":32.985498151,"data":"SDWIN-200806015757_1 Covenant Remote File Copy | bytes=25786 lines=506 bad=0 kept=506 0.6s\n"}
+,{"stream_name":"stdout","time":32.986006529,"data":"SDWIN-200806022635_0 Covenant SharpSC Create | bytes=276984 lines=3390 bad=0 kept=3380 1.2s\n"}
+,{"stream_name":"stdout","time":32.986214064,"data":"SDWIN-200806030120_0 Covenant SharpSC Start | bytes=368726 lines=6046 bad=0 kept=5859 2.2s\n"}
+,{"stream_name":"stdout","time":32.986683761,"data":"SDWIN-200806031938_0 Covenant SharpSC Stop Service | bytes=145689 lines=1264 bad=0 kept=1258 1.7s\n"}
+,{"stream_name":"stdout","time":32.987461759,"data":"SDWIN-200806035621_0 Covenant SharpWMI Exec | bytes=195240 lines=2343 bad=0 kept=2338 1.3s\n"}
+,{"stream_name":"stdout","time":32.987575791,"data":"SDWIN-200806115603_0 Covenant PowerShell Remoting Command | bytes=359550 lines=4284 bad=0 kept=4256 1.7s\n"}
+,{"stream_name":"stdout","time":32.988015029,"data":"SDWIN-200806130039_0 Covenant GetDomainGroup Domain Admins | bytes=34808 lines=619 bad=0 kept=619 0.8s\n"}
+,{"stream_name":"stdout","time":32.988128677,"data":"SDWIN-200807103913_0 Empire Mimikatz Lsadump LSA Patch | bytes=899075 lines=6982 bad=0 kept=4112 3.2s\n"}
+,{"stream_name":"stdout","time":32.988349958,"data":"SDWIN-200904032946_0 Invoke BypassUAC FodHelper | bytes=712457 lines=4139 bad=0 kept=3818 3.2s\n"}
+,{"stream_name":"stdout","time":32.98853796,"data":"SDWIN-200914080546_0 Empire Remote WMIC Add User | bytes=1166833 lines=12278 bad=0 kept=12111 6.1s\n"}
+,{"stream_name":"stdout","time":32.989096814,"data":"SDWIN-200916232559_0 Mimikatz Netlogon Unauthenticated NetrServerAuthen | bytes=78819 lines=790 bad=0 kept=787 1.3s\n"}
+,{"stream_name":"stdout","time":32.990271562,"data":"SDWIN-200917174542_0 DCOM ExecuteExcel4macro | bytes=695021 lines=8121 bad=0 kept=8104 4.0s\n"}
+,{"stream_name":"stdout","time":32.990835598,"data":"SDWIN-200918145959_0 DCOM RegisterXLL | bytes=369026 lines=5504 bad=0 kept=5314 2.5s\n"}
+,{"stream_name":"stdout","time":32.99159553,"data":"SDWIN-200921001437_0 Empire Invoke WMI | bytes=675407 lines=6383 bad=0 kept=5804 2.7s\n"}
+,{"stream_name":"stdout","time":47.944582687,"data":"SDWIN-200921175806_0 Empire Elevated Scheduled Tasks | bytes=4241110 lines=59399 bad=0 kept=58630 19.5s\n"}
+,{"stream_name":"stdout","time":48.019552914,"data":"SDWIN-200921230246_0 Rubeus Elevated ASKTGT CreateNetOnly | bytes=432741 lines=3590 bad=0 kept=3403 2.4s\n"}
+,{"stream_name":"stdout","time":48.184122228,"data":"SDWIN-200922042230_0 Empire Powerdump Extract Hashes | bytes=200413 lines=1182 bad=0 kept=1038 1.3s\n"}
+,{"stream_name":"stdout","time":48.225569309,"data":"SDWIN-201009173318_0 Covenant Remote WMI Wbemcomn DLL Hijacking | bytes=620355 lines=8947 bad=0 kept=8616 2.9s\n"}
+,{"stream_name":"stdout","time":48.267143335,"data":"SDWIN-201009183000_0 Covenant Remote DCOM Iertutil DLL Hijacking | bytes=3369148 lines=37814 bad=0 kept=37777 13.2s\n"}
+,{"stream_name":"stdout","time":48.395242624,"data":"SDWIN-201012183248_0 Covenant Wuauclt CreateRemoteThread Execution | bytes=137136 lines=1326 bad=0 kept=1323 1.2s\n"}
+,{"stream_name":"stdout","time":48.451861064,"data":"SDWIN-201017061100_0 WMIC Remote XSL Jscript Execution | bytes=132543 lines=1364 bad=0 kept=1364 1.3s\n"}
+,{"stream_name":"stdout","time":48.540978666,"data":"SDWIN-201018195009_0 Lsass Memory Dump via Comsvcs.dll | bytes=17957 lines=184 bad=0 kept=184 0.7s\n"}
+,{"stream_name":"stdout","time":48.541093906,"data":"SDWIN-201018225619_0 Lsass Memory Dump via Syscalls | bytes=12915 lines=118 bad=0 kept=118 0.5s\n"}
+,{"stream_name":"stdout","time":48.57731871,"data":"SDWIN-201019002900_0 SAM Copy via Esentutl VSS | bytes=40653 lines=915 bad=0 kept=913 0.7s\n"}
+,{"stream_name":"stdout","time":48.757848048,"data":"SDWIN-201019033054_0 Psexec Reg LSA Secrets Dump | bytes=38086 lines=286 bad=0 kept=284 0.6s\n"}
+,{"stream_name":"stdout","time":48.793923124,"data":"SDWIN-201019224718_0 Logon Scripts via UserInitMprLogonScript | bytes=12864 lines=122 bad=0 kept=121 0.5s\n"}
+,{"stream_name":"stdout","time":48.810364953,"data":"SDWIN-201019232515_0 Mavinject Process DLL Injection | bytes=53452 lines=509 bad=0 kept=508 1.0s\n"}
+,{"stream_name":"stdout","time":48.956116889,"data":"SDWIN-201020013208_0 UI Prompt For Credentials Function | bytes=15631 lines=163 bad=0 kept=162 0.4s\n"}
+,{"stream_name":"stdout","time":49.013770642,"data":"SDWIN-201021001911_0 Netsh Open FW Proxy Ports | bytes=97711 lines=2366 bad=0 kept=2365 2.0s\n"}
+,{"stream_name":"stdout","time":49.044007038,"data":"SDWIN-201021204544_0 Service Modification Fax | bytes=36023 lines=437 bad=0 kept=434 1.5s\n"}
+,{"stream_name":"stdout","time":49.091311139,"data":"SDWIN-201021232814_0 Internet Explorer Version Discovery | bytes=9193 lines=68 bad=0 kept=67 1.3s\n"}
+,{"stream_name":"stdout","time":49.122748922,"data":"SDWIN-201022002145_0 HH Execution of Local Compiled HTML Payload | bytes=135975 lines=1221 bad=0 kept=1220 1.5s\n"}
+,{"stream_name":"stdout","time":49.216222436,"data":"SDWIN-201022013121_0 Control Panel Execution | bytes=151047 lines=1291 bad=0 kept=1290 1.6s\n"}
+,{"stream_name":"stdout","time":49.326697264,"data":"SDWIN-201022015432_0 CMSTP Proxy Execution | bytes=81318 lines=1166 bad=0 kept=1165 1.4s\n"}
+,{"stream_name":"stdout","time":49.365249969,"data":"SDWIN-201022022144_0 Mshta Javascript GetObject Sct | bytes=125926 lines=1151 bad=0 kept=1149 0.8s\n"}
+,{"stream_name":"stdout","time":49.471227529,"data":"SDWIN-201022025808_0 Mshta VBScript Execute PowerShell | bytes=88544 lines=1127 bad=0 kept=1125 0.9s\n"}
+,{"stream_name":"stdout","time":49.476872148,"data":"SDWIN-201022035214_0 Mshta HTML Application (HTA) Execution | bytes=155028 lines=1553 bad=0 kept=1551 1.4s\n"}
+,{"stream_name":"stdout","time":49.50335167,"data":"SDWIN-201022042947_0 PurpleSharp Active Directory Playbook I | bytes=1362498 lines=25993 bad=0 kept=25231 9.4s\n"}
+,{"stream_name":"stdout","time":49.51479975,"data":"SDWIN-201023020513_0 Register-CimProvider Execute Dll | bytes=129780 lines=1316 bad=0 kept=1314 0.8s\n"}
+,{"stream_name":"stdout","time":49.5306802,"data":"SDWIN-201023023651_0 Bitsadmin Download Malicious File | bytes=51563 lines=424 bad=0 kept=421 1.0s\n"}
+,{"stream_name":"stdout","time":49.558390801,"data":"SDWIN-201023031210_0 PurpleSharp PE Injection CreateRemoteThread | bytes=82238 lines=692 bad=0 kept=690 0.7s\n"}
+,{"stream_name":"stdout","time":49.632086262,"data":"SDWIN-201026235835_0 Process Herpaderping Mimikatz | bytes=36181 lines=282 bad=0 kept=282 1.0s\n"}
+,{"stream_name":"stdout","time":49.632176452,"data":"SDWIN-201028191914_0 Windows Vault Web Credentials | bytes=10543 lines=120 bad=0 kept=120 0.5s\n"}
+,{"stream_name":"stdout","time":49.637862602,"data":"SDWIN-201029001615_0 Python HTTP Server | bytes=112642 lines=2395 bad=0 kept=2395 1.6s\n"}
+,{"stream_name":"stdout","time":49.638372291,"data":"SDWIN-201029202324_0 SharpView PCRE.NET | bytes=28626 lines=267 bad=0 kept=267 0.7s\n"}
+,{"stream_name":"stdout","time":49.680175299,"data":"SDWIN-201102041306_0 PowerShell HTTP Listener | bytes=10491 lines=110 bad=0 kept=110 0.4s\n"}
+,{"stream_name":"stdout","time":49.706853409,"data":"SDWIN-201102163918_0 Seatbelt Group User Discovery | bytes=48537 lines=451 bad=0 kept=451 0.7s\n"}
+,{"stream_name":"stdout","time":49.733474802,"data":"SDWIN-201219070027_0 Remote Scheduled Task Creation | bytes=126281 lines=1041 bad=0 kept=1039 0.7s\n"}
+,{"stream_name":"stdout","time":49.824170416,"data":"SDWIN-201219075059_0 Remote Scheduled Task Modification | bytes=244069 lines=2657 bad=0 kept=2650 1.6s\n"}
+,{"stream_name":"stdout","time":49.960267703,"data":"SDWIN-210314014019_0 Exchange ProxyLogon SSRF RCE Vuln POC | bytes=378892 lines=10487 bad=0 kept=9906 4.8s\n"}
+,{"stream_name":"stdout","time":49.965839285,"data":"SDWIN-210427020247_0 Export ADFS Database Configuration Remotely | bytes=38555 lines=285 bad=0 kept=285 1.2s\n"}
+,{"stream_name":"stdout","time":50.02907159,"data":"SDWIN-220630130349_0 Disabling Windows Event Logging via Audit Policy M | bytes=611270 lines=13645 bad=0 kept=13586 5.3s\n"}
+,{"stream_name":"stdout","time":50.03988254,"data":"SDWIN-220703123711_0 Disabling Process Command Line Logging via Registr | bytes=357127 lines=8705 bad=0 kept=8644 5.1s\n"}
+,{"stream_name":"stdout","time":50.103380738,"data":"SDWIN-220703123711_1 Disabling Process Command Line Logging via Registr | bytes=483159 lines=12752 bad=0 kept=12689 5.4s\n"}
+,{"stream_name":"stdout","time":50.16602198,"data":"SDWIN-220705170038_0 Modifying Security Event Log File Path via Modific | bytes=1350260 lines=25209 bad=1 kept=25200 10.2s\n"}
+,{"stream_name":"stdout","time":50.245348424,"data":"SDWIN-220708104215_0 Stopping Event Log Service via Modification of Sta | bytes=380571 lines=6564 bad=1 kept=6468 3.3s\n"}
+,{"stream_name":"stdout","time":50.245591053,"data":"SDWIN-220708104215_1 Stopping Event Log Service via Modification of Sta | bytes=235697 lines=3873 bad=1 kept=3827 1.9s\n"}
+,{"stream_name":"stdout","time":50.313680937,"data":"SDWIN-220708104215_2 Stopping Event Log Service via Modification of Sta | bytes=367047 lines=7492 bad=1 kept=7429 3.3s\n"}
+,{"stream_name":"stdout","time":50.371606287,"data":"SDWIN-220708104300_0 Stopping Event Log Service after Stopping Dependin | bytes=391165 lines=7512 bad=1 kept=7410 3.3s\n"}
+,{"stream_name":"stdout","time":50.405790755,"data":"SDWIN-220708104300_1 Stopping Event Log Service after Stopping Dependin | bytes=726101 lines=12705 bad=1 kept=12538 5.5s\n"}
+,{"stream_name":"stdout","time":51.319543561,"data":"SDWIN-220708104300_2 Stopping Event Log Service after Stopping Dependin | bytes=1228640 lines=24253 bad=1 kept=24150 7.1s\n"}
+,{"stream_name":"stdout","time":51.336184982,"data":"SDWIN-220708104300_3 Stopping Event Log Service after Stopping Dependin | bytes=632728 lines=10855 bad=1 kept=10713 5.1s\n"}
+,{"stream_name":"stdout","time":51.362810597,"data":"SDWIN-220803205800_0 Stopping Event Logging via Creation of MiniNt Regi | bytes=325973 lines=6134 bad=1 kept=6088 4.0s\n"}
+,{"stream_name":"stdout","time":51.394477583,"data":"SDWIN-220803205800_1 Stopping Event Logging via Creation of MiniNt Regi | bytes=275519 lines=4924 bad=1 kept=4861 3.4s\n"}
+,{"stream_name":"stdout","time":51.420917764,"data":"SDWIN-220803205800_2 Stopping Event Logging via Creation of MiniNt Regi | bytes=357954 lines=6368 bad=1 kept=6264 2.8s\n"}
+,{"stream_name":"stdout","time":51.457432957,"data":"SDWIN-220803205800_3 Stopping Event Logging via Creation of MiniNt Regi | bytes=460113 lines=8286 bad=1 kept=8182 2.5s\n"}
+,{"stream_name":"stdout","time":51.499218081,"data":"SDWIN-220803205800_4 Stopping Event Logging via Creation of MiniNt Regi | bytes=320866 lines=5779 bad=1 kept=5733 2.9s\n"}
+,{"stream_name":"stdout","time":53.346632883,"data":"SDWIN-220803205800_5 Stopping Event Logging via Creation of MiniNt Regi | bytes=872671 lines=16011 bad=1 kept=15964 4.6s\n"}
+,{"stream_name":"stdout","time":53.402466149,"data":"SDWIN-230718150800_0 Dumping NTDS.dit from Volume Shadow Copy | bytes=701880 lines=16843 bad=0 kept=16605 4.4s\n"}
+,{"stream_name":"stdout","time":53.402904592,"data":"SDWIN-230718151900_0 Dumping NTDS.dit using NTDSutil | bytes=472024 lines=11184 bad=0 kept=10908 3.7s\n"}
+,{"stream_name":"stdout","time":53.648091524,"data":"SDWIN-230720004300_0 Dumping NTDS.dit using NinjaCopy | bytes=950147 lines=13969 bad=0 kept=11637 4.3s\n"}
+,{"stream_name":"stdout","time":57.91646817,"data":"events: 721044 | bad ts: 2218\n"}
+,{"stream_name":"stdout","time":58.090022105,"data":"TimeCreated -\u003e UTC offset per recording: {'SDWIN-201017061100_0': Timedelta('0 days 04:00:00'), 'SDWIN-201018195009_0': Timedelta('0 days 16:00:00'), 'SDWIN-201018225619_0': Timedelta('0 days 16:00:00'), 'SDWIN-201019002900_0': Timedelta('-1 days +16:00:00'), 'SDWIN-201019033054_0': Timedelta('0 days 04:00:00'), 'SDWIN-201019224718_0': Timedelta('0 days 16:00:00'), 'SDWIN-201020013208_0': Timedelta('0 days 04:00:00'), 'SDWIN-201021001911_0': Timedelta('-1 days +16:00:00')}\n"}
+,{"stream_name":"stdout","time":58.114501172,"data":"bad ts after TimeCreated fix: 0\n"}
+,{"stream_name":"stdout","time":58.264759785,"data":"channel                                   eid \n"}
+,{"stream_name":"stdout","time":58.26479525,"data":"Microsoft-Windows-Sysmon/Operational      10      247003\n"}
+,{"stream_name":"stdout","time":58.264800619,"data":"                                          12      146703\n"}
+,{"stream_name":"stdout","time":58.264805339,"data":"                                          7        73037\n"}
+,{"stream_name":"stdout","time":58.264809386,"data":"                                          13       63449\n"}
+,{"stream_name":"stdout","time":58.264837237,"data":"Microsoft-Windows-PowerShell/Operational  4103     35734\n"}
+,{"stream_name":"stdout","time":58.264840236,"data":"Security                                  4658     32098\n"}
+,{"stream_name":"stdout","time":58.26484266,"data":"                                          4656     16634\n"}
+,{"stream_name":"stdout","time":58.264845352,"data":"                                          4690     15587\n"}
+,{"stream_name":"stdout","time":58.264847836,"data":"                                          4663     12120\n"}
+,{"stream_name":"stdout","time":58.264850245,"data":"                                          5447     10283\n"}
+,{"stream_name":"stdout","time":58.264852855,"data":"                                          5156     10021\n"}
+,{"stream_name":"stdout","time":58.264855436,"data":"                                          5158      9438\n"}
+,{"stream_name":"stdout","time":58.264857962,"data":"                                          4703      7555\n"}
+,{"stream_name":"stdout","time":58.264860558,"data":"Microsoft-Windows-Sysmon/Operational      11        6299\n"}
+,{"stream_name":"stdout","time":58.264863051,"data":"Security                                  5154      3500\n"}
+,{"stream_name":"stdout","time":58.264865679,"data":"Microsoft-Windows-Sysmon/Operational      3         3419\n"}
+,{"stream_name":"stdout","time":58.264868091,"data":"Security                                  4673      2805\n"}
+,{"stream_name":"stdout","time":58.264870576,"data":"Microsoft-Windows-Sysmon/Operational      9         2753\n"}
+,{"stream_name":"stdout","time":58.264873072,"data":"                                          23        2013\n"}
+,{"stream_name":"stdout","time":58.26487554,"data":"Security                                  4688      1886\n"}
+,{"stream_name":"stdout","time":58.264878015,"data":"                                          4689      1616\n"}
+,{"stream_name":"stdout","time":58.264880417,"data":"Microsoft-Windows-Sysmon/Operational      18        1470\n"}
+,{"stream_name":"stdout","time":58.264883276,"data":"                                          1         1449\n"}
+,{"stream_name":"stdout","time":58.264885968,"data":"                                          5         1269\n"}
+,{"stream_name":"stdout","time":58.264888388,"data":"Security                                  4624      1133\n"}
+,{"stream_name":"stdout","time":58.264890894,"data":"                                          4627      1133\n"}
+,{"stream_name":"stdout","time":58.264893321,"data":"                                          4672       924\n"}
+,{"stream_name":"stdout","time":58.264896979,"data":"                                          4634       830\n"}
+,{"stream_name":"stdout","time":58.264899507,"data":"Microsoft-Windows-PowerShell/Operational  4104       798\n"}
+,{"stream_name":"stdout","time":58.264902015,"data":"Security                                  5379       708\n"}
+,{"stream_name":"stdout","time":58.2649044,"data":"Microsoft-Windows-Sysmon/Operational      22         679\n"}
+,{"stream_name":"stdout","time":58.264907166,"data":"                                          2          639\n"}
+,{"stream_name":"stdout","time":58.264909658,"data":"Security                                  4674       617\n"}
+,{"stream_name":"stdout","time":58.264912155,"data":"                                          4661       526\n"}
+,{"stream_name":"stdout","time":58.264914676,"data":"                                          4670       509\n"}
+,{"stream_name":"stdout","time":58.264918906,"data":"                                          4945       494\n"}
+,{"stream_name":"stdout","time":58.264923903,"data":"                                          4799       472\n"}
+,{"stream_name":"stdout","time":58.264926427,"data":"Microsoft-Windows-Sysmon/Operational      8          350\n"}
+,{"stream_name":"stdout","time":58.264928814,"data":"                                          17         297\n"}
+,{"stream_name":"stdout","time":58.264931439,"data":"Security                                  5145       252\n"}
+,{"stream_name":"stdout","time":69.645491133,"data":"Microsoft-Windows-PowerShell/Operational events: 36532, with pid: 35213, mapped to a process guid: 32736\n"}
+,{"stream_name":"stdout","time":72.259479517,"data":"Security events: 133237, with pid: 122695, mapped to a process guid: 94266\n"}
+,{"stream_name":"stdout","time":72.928341666,"data":"Security EventIDs (all / attached to a process):\n"}
+,{"stream_name":"stdout","time":73.108132478,"data":"        all  attached\n"}
+,{"stream_name":"stdout","time":73.10816545,"data":"eid                  \n"}
+,{"stream_name":"stdout","time":73.108169354,"data":"4658  32098     24328\n"}
+,{"stream_name":"stdout","time":73.108171981,"data":"4656  16634     12693\n"}
+,{"stream_name":"stdout","time":73.108174536,"data":"4690  15587      9319\n"}
+,{"stream_name":"stdout","time":73.108176995,"data":"4663  12120      8578\n"}
+,{"stream_name":"stdout","time":73.108179483,"data":"5447  10283     10047\n"}
+,{"stream_name":"stdout","time":73.108181971,"data":"5156  10021      4534\n"}
+,{"stream_name":"stdout","time":73.108184383,"data":"5158   9438      6852\n"}
+,{"stream_name":"stdout","time":73.108186935,"data":"4703   7555      6596\n"}
+,{"stream_name":"stdout","time":73.108189265,"data":"5154   3500      3495\n"}
+,{"stream_name":"stdout","time":73.108191591,"data":"4673   2805      2320\n"}
+,{"stream_name":"stdout","time":73.108194599,"data":"4688   1886      1451\n"}
+,{"stream_name":"stdout","time":73.108198247,"data":"4689   1616      1182\n"}
+,{"stream_name":"stdout","time":73.108201637,"data":"4627   1133         0\n"}
+,{"stream_name":"stdout","time":73.108205296,"data":"4624   1133       295\n"}
+,{"stream_name":"stdout","time":73.108209143,"data":"4672    924         0\n"}
+,{"stream_name":"stdout","time":73.108212896,"data":"4634    830         0\n"}
+,{"stream_name":"stdout","time":73.108216684,"data":"5379    708         0\n"}
+,{"stream_name":"stdout","time":73.108220193,"data":"4674    617       616\n"}
+,{"stream_name":"stdout","time":73.10832073,"data":"4661    526       501\n"}
+,{"stream_name":"stdout","time":73.108336559,"data":"4670    509       493\n"}
+,{"stream_name":"stdout","time":73.108340662,"data":"4945    494         0\n"}
+,{"stream_name":"stdout","time":73.108344976,"data":"4799    472       462\n"}
+,{"stream_name":"stdout","time":73.108348586,"data":"5145    252         0\n"}
+,{"stream_name":"stdout","time":73.108351104,"data":"5441    171         0\n"}
+,{"stream_name":"stdout","time":73.108353873,"data":"5140    135         0\n"}
+,{"stream_name":"stdout","time":73.108357261,"data":"4769    125         0\n"}
+,{"stream_name":"stdout","time":73.108360881,"data":"4957    121         0\n"}
+,{"stream_name":"stdout","time":73.108364049,"data":"4657    115       109\n"}
+,{"stream_name":"stdout","time":73.108366556,"data":"5446    106        98\n"}
+,{"stream_name":"stdout","time":73.108369144,"data":"5152     99         0\n"}
+,{"stream_name":"stdout","time":77.909210704,"data":"saved events.parquet 28.761081 MB\n"}
+,{"stream_name":"stdout","time":85.166802922,"data":"report written\n"}
+,{"stream_name":"stdout","time":85.166865735,"data":"DONE\n"}
+,{"stream_name":"stderr","time":89.035070171,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":89.035109116,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":89.417178915,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":89.417210951,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":91.601004118,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":93.043578874,"data":"[NbConvertApp] Writing 359715 bytes to __results__.html\n"}
+]

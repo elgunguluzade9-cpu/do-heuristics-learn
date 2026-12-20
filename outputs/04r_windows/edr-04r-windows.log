@@ -1,0 +1,188 @@
+[{"stream_name":"stdout","time":3.128383873,"data":"events.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-08-rename/events.parquet']\n"}
+,{"stream_name":"stdout","time":8.206158033,"data":"hits.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03r-sigma/hits.parquet']\n"}
+,{"stream_name":"stdout","time":8.279649926,"data":"rules.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03r-sigma/rules.csv']\n"}
+,{"stream_name":"stdout","time":8.380811155,"data":"recordings.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-08-rename/recordings.csv']\n"}
+,{"stream_name":"stdout","time":8.418260526,"data":"events 721044 hits 36483 rules 2426\n"}
+,{"stream_name":"stdout","time":21.286547733,"data":"pid-guid pairs: 10113\n"}
+,{"stream_name":"stdout","time":31.137246807,"data":"WARNING manual seed matched nothing: SDWIN-200805020926 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.142265553,"data":"WARNING manual seed matched nothing: SDWIN-200806012009 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.147235757,"data":"WARNING manual seed matched nothing: SDWIN-200806015757 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.153181232,"data":"WARNING manual seed matched nothing: SDWIN-200806022635 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.158138055,"data":"WARNING manual seed matched nothing: SDWIN-200806030120 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.163318006,"data":"WARNING manual seed matched nothing: SDWIN-200806031938 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.168076959,"data":"WARNING manual seed matched nothing: SDWIN-200806035621 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.178024594,"data":"WARNING manual seed matched nothing: SDWIN-200806115603 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.187937534,"data":"WARNING manual seed matched nothing: SDWIN-200806130039 {'host': 'workstation5', 'image': 'grunthttp.exe', 'reason': 'Covenant Grunt implant (C2 agent)'}\n"}
+,{"stream_name":"stdout","time":31.192735309,"data":"WARNING manual seed matched nothing: SDWIN-200724174200 {'host': 'workstation5', 'image': 'movewmi.exe', 'reason': 'attacker tool that creates the remote WMI subscription'}\n"}
+,{"stream_name":"stdout","time":31.202730249,"data":"WARNING manual seed matched nothing: SDWIN-201018225619 {'host': 'workstation5', 'image': 'outflank-dumpert.exe', 'reason': 'Dumpert LSASS dumping tool named in the adversary view'}\n"}
+,{"stream_name":"stdout","time":31.212877694,"data":"WARNING manual seed matched nothing: SDWIN-190519005224 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent of the adversary view'}\n"}
+,{"stream_name":"stdout","time":31.217591606,"data":"WARNING manual seed matched nothing: SDWIN-200807103913 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent'}\n"}
+,{"stream_name":"stdout","time":31.222264036,"data":"WARNING manual seed matched nothing: SDWIN-191225045202 {'host': 'it001', 'image': 'powershell.exe', 'reason': 'only powershell in the recording = Empire agent'}\n"}
+,{"stream_name":"stdout","time":31.227533471,"data":"WARNING manual seed matched nothing: SDWIN-230720004300 {'host': 'dc01', 'image': 'powershell.exe', 'reason': 'only powershell on the host = Empire agent'}\n"}
+,{"stream_name":"stdout","time":31.232366997,"data":"WARNING manual seed matched nothing: SDWIN-201020013208 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}\n"}
+,{"stream_name":"stdout","time":31.237069496,"data":"WARNING manual seed matched nothing: SDWIN-201028191914 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}\n"}
+,{"stream_name":"stdout","time":31.241873679,"data":"WARNING manual seed matched nothing: SDWIN-201102041306 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console in which the attack commands ran'}\n"}
+,{"stream_name":"stdout","time":31.246568262,"data":"WARNING manual seed matched nothing: SDWIN-201022035214 {'host': 'workstation5', 'image': 'powershell.exe', 'reason': 'only powershell = console that launched mshta'}\n"}
+,{"stream_name":"stdout","time":31.251850617,"data":"WARNING manual seed matched nothing: SDWIN-220703123711 {'host': 'pedro-computer', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":31.256653087,"data":"WARNING manual seed matched nothing: SDWIN-220708104215 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":31.26141985,"data":"WARNING manual seed matched nothing: SDWIN-220708104300 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":31.266198688,"data":"WARNING manual seed matched nothing: SDWIN-220803205800 {'host': 'pedro01', 'image': 'payload.exe', 'reason': 'Metasploit payload (meterpreter) process'}\n"}
+,{"stream_name":"stdout","time":31.268852789,"data":"seed processes: 12 {'S2_pid_mention': 6, 'S4_manual': 5, 'S4_implant_image': 1}\n"}
+,{"stream_name":"stdout","time":31.378174161,"data":"malicious processes: 15 {'S2_pid_mention': 6, 'S4_manual': 5, 'child_of_malicious': 4}\n"}
+,{"stream_name":"stdout","time":31.622763314,"data":"Sigma hits by attachment:  attached              False  True \n"}
+,{"stream_name":"stdout","time":31.622814374,"data":"category                          \n"}
+,{"stream_name":"stdout","time":31.622818657,"data":"create_remote_thread      0      4\n"}
+,{"stream_name":"stdout","time":31.622822062,"data":"dns_query                 0      4\n"}
+,{"stream_name":"stdout","time":31.622826182,"data":"file_event                0    104\n"}
+,{"stream_name":"stdout","time":31.622830788,"data":"image_load                0     82\n"}
+,{"stream_name":"stdout","time":31.622835267,"data":"network_connection        0     54\n"}
+,{"stream_name":"stdout","time":31.62283989,"data":"pipe_created              0     67\n"}
+,{"stream_name":"stdout","time":31.622844281,"data":"process_access            0    232\n"}
+,{"stream_name":"stdout","time":31.622855969,"data":"process_creation          0    366\n"}
+,{"stream_name":"stdout","time":31.62286032,"data":"ps_module              1316  32556\n"}
+,{"stream_name":"stdout","time":31.622864944,"data":"ps_script                29     27\n"}
+,{"stream_name":"stdout","time":31.622869697,"data":"raw_access_thread         0     25\n"}
+,{"stream_name":"stdout","time":31.62287945,"data":"registry_add              0     14\n"}
+,{"stream_name":"stdout","time":31.622884609,"data":"registry_set              0    233\n"}
+,{"stream_name":"stdout","time":31.622889188,"data":"security                977    383\n"}
+,{"stream_name":"stdout","time":31.622908434,"data":"wmi_event                10      0\n"}
+,{"stream_name":"stdout","time":32.76900122,"data":"window-event rows: 679707 | windows: 5713\n"}
+,{"stream_name":"stdout","time":107.781013847,"data":"windows: 5713 malicious: 24 | rule cols: 185 | technique cols: 100\n"}
+,{"stream_name":"stdout","time":107.781218986,"data":"recordings with \u003e=1 malicious window: 9 of 109\n"}
+,{"stream_name":"stdout","time":107.786513318,"data":"                      rec             meta_id                                         title  n_windows  n_mal  n_mal_self                seed_sources\n"}
+,{"stream_name":"stdout","time":107.78655214,"data":"0    SDWIN-190301125905_0  SDWIN-190301125905          Empire Powerview Add-DomainObjectAcl         55      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78655794,"data":"1    SDWIN-190301174830_0  SDWIN-190301174830                                 Empire DCSync         31      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786562057,"data":"2    SDWIN-190319020147_0  SDWIN-190319020147         Empire Net Local Administrators Group         19      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786565911,"data":"3    SDWIN-190319020729_0  SDWIN-190319020729                        Empire Net Local Users         33      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786569728,"data":"4    SDWIN-190319021158_0  SDWIN-190319021158                       Empire Net Domain Users         20      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786573625,"data":"5    SDWIN-190319023812_0  SDWIN-190319023812             Empire Userland Registry Run Keys        251      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786577573,"data":"6    SDWIN-190319024742_0  SDWIN-190319024742               Empire Userland Scheduled Tasks         31      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786581857,"data":"8    SDWIN-190319145126_0  SDWIN-190319145126                    Rubeus Userland ASKTGT PTT         37      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78658565,"data":"14   SDWIN-190518202151_0  SDWIN-190518202151                Empire Mimikatz LogonPasswords         44      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786589484,"data":"10   SDWIN-190518182022_0  SDWIN-190518182022                          Empire VBS Execution         41      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786593357,"data":"11   SDWIN-190518184306_0  SDWIN-190518184306                  Empire Elevated WMI Eventing        392      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786597303,"data":"12   SDWIN-190518200432_0  SDWIN-190518200432                               Empire PSInject         44      0           0                            \n"}
+,{"stream_name":"stdout","time":107.7866021,"data":"15   SDWIN-190518210125_0  SDWIN-190518210125                         Empire Invoke SMBExec         44      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786605978,"data":"13   SDWIN-190518201207_0  SDWIN-190518201207                Empire Shell Net Domain Admins         35      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786609836,"data":"17   SDWIN-190518211052_0  SDWIN-190518211052               Empire Invoke DCOM ShellWindows        166      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78661365,"data":"16   SDWIN-190518210652_0  SDWIN-190518210652                          Empire Invoke PsExec         58      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786660013,"data":"24   SDWIN-190519005224_0  SDWIN-190519005224                     Empire Remote Get Session         35      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786667965,"data":"25   SDWIN-190625103712_0  SDWIN-190625103712            Empire Mimikatz SAM Extract Hashes         30      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786672647,"data":"18   SDWIN-190518211456_0  SDWIN-190518211456                      Empire Invoke PSRemoting         42      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786677143,"data":"19   SDWIN-190518213907_0  SDWIN-190518213907                 Empire Invoke Execute MSBuild         52      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786681899,"data":"20   SDWIN-190518221344_0  SDWIN-190518221344                    Empire Invoke DLLInjection         71      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78668709,"data":"21   SDWIN-190518224039_0  SDWIN-190518224039                Empire Find Local Admin Access         41      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786692333,"data":"22   SDWIN-190518230752_0  SDWIN-190518230752         Empire Mimikatz Extract Kerberos Keys         61      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786732949,"data":"23   SDWIN-190518235535_0  SDWIN-190518235535                   Empire Mimikatz Backup Keys         31      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786738332,"data":"30   SDWIN-200609225055_0  SDWIN-200609225055                                MSF Record Mic         84      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78674401,"data":"29   SDWIN-191225045202_0  SDWIN-191225045202               Empire Invoke InternalMonologue         31      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786748465,"data":"26   SDWIN-190625133822_0  SDWIN-190625133822                      Empire Reg Dump SAM Hive         18      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786751704,"data":"28   SDWIN-191027223020_0  SDWIN-191027223020                 Covenant ShellCmd InstallUtil         37      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786754973,"data":"31   SDWIN-200721232741_0  SDWIN-200721232741                     Empire Regsvr32 Execution         50      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786758132,"data":"35   SDWIN-200805034820_0  SDWIN-200805034820                 Covenant SC.exe Utility Query         33      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786761286,"data":"34   SDWIN-200805020926_0  SDWIN-200805020926                               Covenant DCSync         35      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786764902,"data":"32   SDWIN-200722001847_0  SDWIN-200722001847             Empire Elevated Registry Run Keys         25      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786768078,"data":"56   SDWIN-201009183000_0  SDWIN-201009183000   Covenant Remote DCOM Iertutil DLL Hijacking        222      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786771223,"data":"57   SDWIN-201012183248_0  SDWIN-201012183248  Covenant Wuauclt CreateRemoteThread Execu...         48      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786774422,"data":"58   SDWIN-201017061100_0  SDWIN-201017061100             WMIC Remote XSL Jscript Execution         28      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786781603,"data":"36   SDWIN-200806012009_0  SDWIN-200806012009                        Covenant SharpSC Query         35      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786784992,"data":"38   SDWIN-200806015757_1  SDWIN-200806015757                     Covenant Remote File Copy         27      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786788185,"data":"37   SDWIN-200806015757_0  SDWIN-200806015757                     Covenant Remote File Copy         27      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786791413,"data":"39   SDWIN-200806022635_0  SDWIN-200806022635                       Covenant SharpSC Create         64      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786795043,"data":"40   SDWIN-200806030120_0  SDWIN-200806030120                        Covenant SharpSC Start         51      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786798216,"data":"46   SDWIN-200904032946_0  SDWIN-200904032946                    Invoke BypassUAC FodHelper         71      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786801362,"data":"41   SDWIN-200806031938_0  SDWIN-200806031938                 Covenant SharpSC Stop Service         59      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786804607,"data":"45   SDWIN-200807103913_0  SDWIN-200807103913             Empire Mimikatz Lsadump LSA Patch         54      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786807813,"data":"44   SDWIN-200806130039_0  SDWIN-200806130039         Covenant GetDomainGroup Domain Admins         24      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786810995,"data":"47   SDWIN-200914080546_0  SDWIN-200914080546                   Empire Remote WMIC Add User        101      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786814107,"data":"50   SDWIN-200918145959_0  SDWIN-200918145959                              DCOM RegisterXLL         49      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786817209,"data":"49   SDWIN-200917174542_0  SDWIN-200917174542                       DCOM ExecuteExcel4macro        105      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786820323,"data":"48   SDWIN-200916232559_0  SDWIN-200916232559  Mimikatz Netlogon Unauthenticated NetrSer...         34      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786823418,"data":"60   SDWIN-201018225619_0  SDWIN-201018225619                Lsass Memory Dump via Syscalls          8      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786826578,"data":"61   SDWIN-201019002900_0  SDWIN-201019002900                     SAM Copy via Esentutl VSS         21      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786829698,"data":"62   SDWIN-201019033054_0  SDWIN-201019033054                   Psexec Reg LSA Secrets Dump         16      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786832793,"data":"51   SDWIN-200921001437_0  SDWIN-200921001437                             Empire Invoke WMI         48      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78683589,"data":"52   SDWIN-200921175806_0  SDWIN-200921175806               Empire Elevated Scheduled Tasks        344      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786842412,"data":"53   SDWIN-200921230246_0  SDWIN-200921230246          Rubeus Elevated ASKTGT CreateNetOnly         59      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786845806,"data":"54   SDWIN-200922042230_0  SDWIN-200922042230               Empire Powerdump Extract Hashes         26      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786849077,"data":"55   SDWIN-201009173318_0  SDWIN-201009173318    Covenant Remote WMI Wbemcomn DLL Hijacking         68      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78685227,"data":"63   SDWIN-201019224718_0  SDWIN-201019224718      Logon Scripts via UserInitMprLogonScript         16      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786855503,"data":"59   SDWIN-201018195009_0  SDWIN-201018195009             Lsass Memory Dump via Comsvcs.dll         13      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786858645,"data":"69   SDWIN-201022002145_0  SDWIN-201022002145   HH Execution of Local Compiled HTML Payload         26      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78686177,"data":"68   SDWIN-201021232814_0  SDWIN-201021232814           Internet Explorer Version Discovery          9      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786864873,"data":"67   SDWIN-201021204544_0  SDWIN-201021204544                      Service Modification Fax         18      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786867999,"data":"66   SDWIN-201021001911_0  SDWIN-201021001911                     Netsh Open FW Proxy Ports         25      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78687111,"data":"65   SDWIN-201020013208_0  SDWIN-201020013208            UI Prompt For Credentials Function         12      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78687423,"data":"64   SDWIN-201019232515_0  SDWIN-201019232515               Mavinject Process DLL Injection         18      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78687737999999,"data":"104  SDWIN-220803205800_4  SDWIN-220803205800  Stopping Event Logging via Creation of Mi...         48      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78688049,"data":"105  SDWIN-220803205800_5  SDWIN-220803205800  Stopping Event Logging via Creation of Mi...         83      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786883587,"data":"106  SDWIN-230718150800_0  SDWIN-230718150800      Dumping NTDS.dit from Volume Shadow Copy         52      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786886915,"data":"99   SDWIN-220708104300_3  SDWIN-220708104300  Stopping Event Log Service after Stopping...         55      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78689002,"data":"100  SDWIN-220803205800_0  SDWIN-220803205800  Stopping Event Logging via Creation of Mi...         48      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786893135,"data":"101  SDWIN-220803205800_1  SDWIN-220803205800  Stopping Event Logging via Creation of Mi...         37      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786896298,"data":"70   SDWIN-201022013121_0  SDWIN-201022013121                       Control Panel Execution         29      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786900785,"data":"71   SDWIN-201022015432_0  SDWIN-201022015432                         CMSTP Proxy Execution         24      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786908673,"data":"72   SDWIN-201022022144_0  SDWIN-201022022144                Mshta Javascript GetObject Sct         26      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786912068,"data":"73   SDWIN-201022025808_0  SDWIN-201022025808             Mshta VBScript Execute PowerShell         18      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78691525,"data":"74   SDWIN-201022035214_0  SDWIN-201022035214        Mshta HTML Application (HTA) Execution         31      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786918415,"data":"76   SDWIN-201023020513_0  SDWIN-201023020513              Register-CimProvider Execute Dll         26      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786921555,"data":"77   SDWIN-201023023651_0  SDWIN-201023023651             Bitsadmin Download Malicious File         20      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786924669,"data":"82   SDWIN-201029202324_0  SDWIN-201029202324                            SharpView PCRE.NET          9      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786927855,"data":"81   SDWIN-201029001615_0  SDWIN-201029001615                            Python HTTP Server         22      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786931019,"data":"80   SDWIN-201028191914_0  SDWIN-201028191914                 Windows Vault Web Credentials          8      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786934428,"data":"88   SDWIN-210427020247_0  SDWIN-210427020247   Export ADFS Database Configuration Remotely         18      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786937576,"data":"89   SDWIN-220630130349_0  SDWIN-220630130349  Disabling Windows Event Logging via Audit...         47      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78694204,"data":"90   SDWIN-220703123711_0  SDWIN-220703123711  Disabling Process Command Line Logging vi...         35      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786947463,"data":"83   SDWIN-201102041306_0  SDWIN-201102041306                      PowerShell HTTP Listener          7      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786951052,"data":"84   SDWIN-201102163918_0  SDWIN-201102163918                 Seatbelt Group User Discovery         20      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78695424,"data":"85   SDWIN-201219070027_0  SDWIN-201219070027                Remote Scheduled Task Creation         52      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786957387,"data":"86   SDWIN-201219075059_0  SDWIN-201219075059            Remote Scheduled Task Modification         64      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78696050799999,"data":"87   SDWIN-210314014019_0  SDWIN-210314014019         Exchange ProxyLogon SSRF RCE Vuln POC         57      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786963628,"data":"92   SDWIN-220705170038_0  SDWIN-220705170038  Modifying Security Event Log File Path vi...        103      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786966733,"data":"93   SDWIN-220708104215_0  SDWIN-220708104215  Stopping Event Log Service via Modificati...         42      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786982145,"data":"94   SDWIN-220708104215_1  SDWIN-220708104215  Stopping Event Log Service via Modificati...         36      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786985655,"data":"91   SDWIN-220703123711_1  SDWIN-220703123711  Disabling Process Command Line Logging vi...         41      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786988825,"data":"95   SDWIN-220708104215_2  SDWIN-220708104215  Stopping Event Log Service via Modificati...         42      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786991998,"data":"98   SDWIN-220708104300_2  SDWIN-220708104300  Stopping Event Log Service after Stopping...         86      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786995522,"data":"97   SDWIN-220708104300_1  SDWIN-220708104300  Stopping Event Log Service after Stopping...         74      0           0                            \n"}
+,{"stream_name":"stdout","time":107.786998825,"data":"96   SDWIN-220708104300_0  SDWIN-220708104300  Stopping Event Log Service after Stopping...         43      0           0                            \n"}
+,{"stream_name":"stdout","time":107.787002286,"data":"108  SDWIN-230720004300_0  SDWIN-230720004300              Dumping NTDS.dit using NinjaCopy         50      0           0                            \n"}
+,{"stream_name":"stdout","time":107.78700552,"data":"107  SDWIN-230718151900_0  SDWIN-230718151900               Dumping NTDS.dit using NTDSutil         57      0           0                            \n"}
+,{"stream_name":"stdout","time":107.787008666,"data":"102  SDWIN-220803205800_2  SDWIN-220803205800  Stopping Event Logging via Creation of Mi...         46      0           0                            \n"}
+,{"stream_name":"stdout","time":107.787011777,"data":"103  SDWIN-220803205800_3  SDWIN-220803205800  Stopping Event Logging via Creation of Mi...         54      0           0                            \n"}
+,{"stream_name":"stdout","time":107.787015013,"data":"42   SDWIN-200806035621_0  SDWIN-200806035621                        Covenant SharpWMI Exec         55      2           1  S4_implant_image;S4_manual\n"}
+,{"stream_name":"stdout","time":107.78701843,"data":"9    SDWIN-190403133337_0  SDWIN-190403133337              IKEEXT Remote Service DLL Hijack         59      2           1              S2_pid_mention\n"}
+,{"stream_name":"stdout","time":107.78702155,"data":"43   SDWIN-200806115603_0  SDWIN-200806115603          Covenant PowerShell Remoting Command         68      2           1                   S4_manual\n"}
+,{"stream_name":"stdout","time":107.78702467,"data":"33   SDWIN-200724174200_0  SDWIN-200724174200  Covenant Remote WMI Eventing ActiveScript...         66      2           1                   S4_manual\n"}
+,{"stream_name":"stdout","time":107.787027761,"data":"75   SDWIN-201022042947_0  SDWIN-201022042947       PurpleSharp Active Directory Playbook I         93      2           1              S2_pid_mention\n"}
+,{"stream_name":"stdout","time":107.787030897,"data":"27   SDWIN-191027055035_0  SDWIN-191027055035                    RDP TaskManager LSASS Dump         77      3           2                   S4_manual\n"}
+,{"stream_name":"stdout","time":107.787034086,"data":"7    SDWIN-190319131123_0  SDWIN-190319131123                     Empire Over-Pass-The-Hash         42      3           2              S2_pid_mention\n"}
+,{"stream_name":"stdout","time":107.787037187,"data":"79   SDWIN-201026235835_0  SDWIN-201026235835                 Process Herpaderping Mimikatz         16      3           2              S2_pid_mention\n"}
+,{"stream_name":"stdout","time":107.787040653,"data":"78   SDWIN-201023031210_0  SDWIN-201023031210   PurpleSharp PE Injection CreateRemoteThread         24      5           4              S2_pid_mention\n"}
+,{"stream_name":"stdout","time":107.787648111,"data":"\n"}
+,{"stream_name":"stdout","time":107.78767443,"data":"malicious processes by image:\n"}
+,{"stream_name":"stdout","time":107.78768018,"data":" image\n"}
+,{"stream_name":"stdout","time":107.787684917,"data":"conhost.exe        4\n"}
+,{"stream_name":"stdout","time":107.787689579,"data":"a0b77f36.exe       2\n"}
+,{"stream_name":"stdout","time":107.7876943,"data":"taskmgr.exe        2\n"}
+,{"stream_name":"stdout","time":107.787698874,"data":"2b25f3e0.exe       1\n"}
+,{"stream_name":"stdout","time":107.787703504,"data":"svchost.exe        1\n"}
+,{"stream_name":"stdout","time":107.787708227,"data":"eb30059f.exe       1\n"}
+,{"stream_name":"stdout","time":107.787712864,"data":"2bf43c56.exe       1\n"}
+,{"stream_name":"stdout","time":107.787717421,"data":"wsmprovhost.exe    1\n"}
+,{"stream_name":"stdout","time":107.787739646,"data":"scrcons.exe        1\n"}
+,{"stream_name":"stdout","time":107.787743021,"data":"1a7f3557.exe       1\n"}
+,{"stream_name":"stdout","time":107.794312017,"data":"\n"}
+,{"stream_name":"stdout","time":107.794349363,"data":"label vs any-rule-hit crosstab:\n"}
+,{"stream_name":"stdout","time":107.794355572,"data":" S_n_rules  False  True \n"}
+,{"stream_name":"stdout","time":107.794360264,"data":"label                  \n"}
+,{"stream_name":"stdout","time":107.794364771,"data":"0           5289    400\n"}
+,{"stream_name":"stdout","time":107.794369295,"data":"1              4     20\n"}
+,{"stream_name":"stdout","time":107.794373625,"data":"DONE\n"}
+,{"stream_name":"stderr","time":111.410524958,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":111.410560215,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":111.75355874,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":111.753585981,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":113.537167467,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":114.93846818,"data":"[NbConvertApp] Writing 386159 bytes to __results__.html\n"}
+]

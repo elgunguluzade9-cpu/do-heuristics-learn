@@ -1,0 +1,155 @@
+rec,title,techniques,img,par,why,cmdline,rules
+SDWIN-190301174830_0,Empire DCSync,T1003.006,powershell.exe,,S1_agent_table,,Local Accounts Discovery
+SDWIN-190301174830_0,Empire DCSync,T1003.006,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-190319020729_0,Empire Net Local Users,T1087.001,powershell.exe,,S1_agent_table,,Local Accounts Discovery
+SDWIN-190319020729_0,Empire Net Local Users,T1087.001,net.exe,powershell.exe,S3_cmdline,"""C:\windows\system32\net.exe"" user",Local Accounts Discovery
+SDWIN-190319020729_0,Empire Net Local Users,T1087.001,net1.exe,net.exe,child_of_malicious,C:\windows\system32\net1 user,Local Accounts Discovery
+SDWIN-190319021158_0,Empire Net Domain Users,T1087.002,powershell.exe,,S1_agent_table,,
+SDWIN-190319021158_0,Empire Net Domain Users,T1087.002,net.exe,powershell.exe,S3_cmdline,"""C:\windows\system32\net.exe"" user /domain",
+SDWIN-190319021158_0,Empire Net Domain Users,T1087.002,net1.exe,net.exe,child_of_malicious,C:\windows\system32\net1 user /domain,
+SDWIN-190319131123_0,Empire Over-Pass-The-Hash,T1550.002,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-190319131123_0,Empire Over-Pass-The-Hash,T1550.002,cmd.exe,powershell.exe,S2_pid_mention,cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-190319131123_0,Empire Over-Pass-The-Hash,T1550.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-190403133337_0,IKEEXT Remote Service DLL Hijack,T1574.001,sc.exe,powershell.exe,S3_cmdline,"""C:\windows\system32\sc.exe"" \\WORKSTATION6 stop IKEEXT",Stop Windows Service Via Sc.EXE
+SDWIN-190403133337_0,IKEEXT Remote Service DLL Hijack,T1574.001,services.exe,,child_spawned,,
+SDWIN-190403133337_0,IKEEXT Remote Service DLL Hijack,T1574.001,sc.exe,powershell.exe,S3_cmdline,"""C:\windows\system32\sc.exe"" \\WORKSTATION6 query IKEEXT",
+SDWIN-190403133337_0,IKEEXT Remote Service DLL Hijack,T1574.001,sc.exe,powershell.exe,S3_cmdline,"""C:\windows\system32\sc.exe"" \\WORKSTATION6 start IKEEXT",
+SDWIN-190518182022_0,Empire VBS Execution,T1059.005,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-190518182022_0,Empire VBS Execution,T1059.005,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe""",Local Accounts Discovery
+SDWIN-190518184306_0,Empire Elevated WMI Eventing,T1546.003,powershell.exe,,S1_agent_table,,
+SDWIN-190518184306_0,Empire Elevated WMI Eventing,T1546.003,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-190518202151_0,Empire Mimikatz LogonPasswords,T1003.001,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-190518210125_0,Empire Invoke SMBExec,T1021.002,powershell.exe,,S1_agent_table,,
+SDWIN-190518210652_0,Empire Invoke PsExec,T1021,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-190518211052_0,Empire Invoke DCOM ShellWindows,T1021.003,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe""",Local Accounts Discovery
+SDWIN-190518211456_0,Empire Invoke PSRemoting,T1021.006,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-190518211456_0,Empire Invoke PSRemoting,T1021.006,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe""",Local Accounts Discovery
+SDWIN-190518213907_0,Empire Invoke Execute MSBuild,T1047,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe""",Local Accounts Discovery
+SDWIN-190518230752_0,Empire Mimikatz Extract Kerberos Keys,T1003.004,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-190518235535_0,Empire Mimikatz Backup Keys,T1003,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-190519005224_0,Empire Remote Get Session,T1049,powershell.exe,,S4_manual,,
+SDWIN-190625103712_0,Empire Mimikatz SAM Extract Hashes,T1003.002,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-191027055035_0,RDP TaskManager LSASS Dump,T1003.001,explorer.exe,,child_spawned,,
+SDWIN-191027055035_0,RDP TaskManager LSASS Dump,T1003.001,taskmgr.exe,explorer.exe,S4_manual,"""C:\windows\system32\taskmgr.exe"" /4",
+SDWIN-191027223020_0,Covenant ShellCmd InstallUtil,T1218.004,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-200721232741_0,Empire Regsvr32 Execution,T1218.010,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200724174200_0,Covenant Remote WMI Eventing ActiveScriptEventConsumers,T1047,powershell.exe,,child_spawned,,
+SDWIN-200724174200_0,Covenant Remote WMI Eventing ActiveScriptEventConsumers,T1047,movewmi.exe,powershell.exe,S4_manual,"""C:\Users\pgustavo\Desktop\MoveWMI.exe"" 172.18.39.6",
+SDWIN-200805020926_0,Covenant DCSync,T1003.006,grunthttp.exe,,S4_manual,,
+SDWIN-200805034820_0,Covenant SC.exe Utility Query,T1021.002,grunthttp.exe,,S4_implant_image,,
+SDWIN-200805034820_0,Covenant SC.exe Utility Query,T1021.002,cmd.exe,grunthttp.exe,child_of_malicious,"""cmd.exe"" /c sc.exe \\MORDORDC.theshire.local query IKEEXT",
+SDWIN-200805034820_0,Covenant SC.exe Utility Query,T1021.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-200805034820_0,Covenant SC.exe Utility Query,T1021.002,sc.exe,cmd.exe,S3_cmdline,sc.exe  \\MORDORDC.theshire.local query IKEEXT,
+SDWIN-200806012009_0,Covenant SharpSC Query,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806015757_0,Covenant Remote File Copy,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806015757_1,Covenant Remote File Copy,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806022635_0,Covenant SharpSC Create,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806030120_0,Covenant SharpSC Start,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806031938_0,Covenant SharpSC Stop Service,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806035621_0,Covenant SharpWMI Exec,T1047,conhost.exe,grunthttp2.exe,S4_manual,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200806035621_0,Covenant SharpWMI Exec,T1047,grunthttp.exe,,S4_manual,,
+SDWIN-200807103913_0,Empire Mimikatz Lsadump LSA Patch,T1003.001,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe"" /user",Local Accounts Discovery
+SDWIN-200904032946_0,Invoke BypassUAC FodHelper,T1548.002,fodhelper.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\fodhelper.exe"" ",
+SDWIN-200904032946_0,Invoke BypassUAC FodHelper,T1548.002,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200904032946_0,Invoke BypassUAC FodHelper,T1548.002,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe""",Local Accounts Discovery
+SDWIN-200914080546_0,Empire Remote WMIC Add User,T1047,conhost.exe,net.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200916232559_0,Mimikatz Netlogon Unauthenticated NetrServerAuthenticate2,T1210,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-200917174542_0,DCOM ExecuteExcel4macro,T1021.003,grunthttp.exe,,S4_implant_image,,
+SDWIN-200917174542_0,DCOM ExecuteExcel4macro,T1021.003,cmd.exe,grunthttp.exe,child_of_malicious,"""cmd.exe"" /c C:\Users\pgustavo\Desktop\MoveExcel4.exe 172.18.39.6",
+SDWIN-200917174542_0,DCOM ExecuteExcel4macro,T1021.003,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-200917174542_0,DCOM ExecuteExcel4macro,T1021.003,moveexcel4.exe,cmd.exe,S3_cmdline,C:\Users\pgustavo\Desktop\MoveExcel4.exe  172.18.39.6,
+SDWIN-200918145959_0,DCOM RegisterXLL,T1021.003,grunthttp.exe,,S4_implant_image,,
+SDWIN-200918145959_0,DCOM RegisterXLL,T1021.003,cmd.exe,grunthttp.exe,child_of_malicious,"""cmd.exe"" /c C:\Users\pgustavo\Desktop\MoveExcelXLL.exe 172.18.39.6 C:\\programdata\calc.xll ",
+SDWIN-200918145959_0,DCOM RegisterXLL,T1021.003,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-200918145959_0,DCOM RegisterXLL,T1021.003,moveexcelxll.exe,cmd.exe,S3_cmdline,C:\Users\pgustavo\Desktop\MoveExcelXLL.exe  172.18.39.6 C:\\programdata\calc.xll ,
+SDWIN-200921001437_0,Empire Invoke WMI,T1047,powershell.exe,,S1_agent_table,,
+SDWIN-200921001437_0,Empire Invoke WMI,T1047,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200921001437_0,Empire Invoke WMI,T1047,whoami.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\whoami.exe""",Local Accounts Discovery
+SDWIN-200921175806_0,Empire Elevated Scheduled Tasks,T1053.005,shutdown.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\shutdown.exe"" /r",
+SDWIN-200921230246_0,Rubeus Elevated ASKTGT CreateNetOnly,T1003.003,cmd.exe,rubeus.exe,child_of_malicious,"""C:\Windows\System32\cmd.exe""",Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200921230246_0,Rubeus Elevated ASKTGT CreateNetOnly,T1003.003,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,cvtres.exe,csc.exe,child_of_malicious,"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\cvtres.exe /NOLOGO /READONLY /MACHINE:IX86 ""/OUT:C:\Users\pgustavo\AppData\Local\Temp\RES4CA4.tmp"" ""c:\Users\pgustavo\AppData\Local\Temp\swetvsln\CSCB57CBDD97A63426FA3A46968EC8A762.TMP""",
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,cvtres.exe,csc.exe,child_of_malicious,"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\cvtres.exe /NOLOGO /READONLY /MACHINE:IX86 ""/OUT:C:\Users\pgustavo\AppData\Local\Temp\RES4D50.tmp"" ""c:\Users\pgustavo\AppData\Local\Temp\avdbqyi5\CSC53475E54696744FB91A0DFE26EC4E97.TMP""",
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,cvtres.exe,csc.exe,child_of_malicious,"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\cvtres.exe /NOLOGO /READONLY /MACHINE:IX86 ""/OUT:C:\Users\pgustavo\AppData\Local\Temp\RES4E3A.tmp"" ""c:\Users\pgustavo\AppData\Local\Temp\tbj1ab1i\CSC176E7C2999C24E898E3F62FDA0FD3AC2.TMP""",
+SDWIN-201009173318_0,Covenant Remote WMI Wbemcomn DLL Hijacking,T1047,grunthttp.exe,,S4_implant_image,,
+SDWIN-201009173318_0,Covenant Remote WMI Wbemcomn DLL Hijacking,T1047,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-201009183000_0,Covenant Remote DCOM Iertutil DLL Hijacking,T1021.003,grunthttp.exe,,S4_implant_image,,
+SDWIN-201012183248_0,Covenant Wuauclt CreateRemoteThread Execution,T1218,grunthttp.exe,,S4_implant_image,,
+SDWIN-201012183248_0,Covenant Wuauclt CreateRemoteThread Execution,T1218,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201017061100_0,WMIC Remote XSL Jscript Execution,T1220,calc.exe,wmic.exe,child_of_malicious,"""C:\Windows\System32\calc.exe"" ",
+SDWIN-201019033054_0,Psexec Reg LSA Secrets Dump,T1003.004,conhost.exe,reg.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-201019232515_0,Mavinject Process DLL Injection,T1055,notepad.exe,powershell.exe,remote_thread_target,"""C:\windows\system32\notepad.exe"" ",
+SDWIN-201020013208_0,UI Prompt For Credentials Function,T1056.002,powershell.exe,,S4_manual,,
+SDWIN-201021204544_0,Service Modification Fax,T1543.003,sc.exe,cmd.exe,S3_cmdline,sc  start Fax,
+SDWIN-201022002145_0,HH Execution of Local Compiled HTML Payload,T1218.001,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201022002145_0,HH Execution of Local Compiled HTML Payload,T1218.001,calc.exe,cmd.exe,child_of_malicious,calc.exe,
+SDWIN-201022013121_0,Control Panel Execution,T1218.002,powershell.exe,,child_spawned,,
+SDWIN-201022013121_0,Control Panel Execution,T1218.002,control.exe,powershell.exe,S3_cmdline,"""C:\windows\system32\control.exe"" C:\ProgramData\calc.cpl",
+SDWIN-201022013121_0,Control Panel Execution,T1218.002,cmd.exe,rundll32.exe,child_of_malicious,C:\windows\system32\cmd.exe /c c:\windows\system32\calc.exe,Suspicious High IntegrityLevel Conhost Legacy Option; Uncommon Process Access Rights For Target Image
+SDWIN-201022013121_0,Control Panel Execution,T1218.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201022013121_0,Control Panel Execution,T1218.002,calc.exe,cmd.exe,child_of_malicious,c:\windows\system32\calc.exe,
+SDWIN-201022022144_0,Mshta Javascript GetObject Sct,T1218.005,calc.exe,mshta.exe,child_of_malicious,"""C:\Windows\System32\calc.exe"" ",
+SDWIN-201022025808_0,Mshta VBScript Execute PowerShell,T1218.005,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201022035214_0,Mshta HTML Application (HTA) Execution,T1218.005,conhost.exe,cmd.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201022035214_0,Mshta HTML Application (HTA) Execution,T1218.005,calc.exe,cmd.exe,child_of_malicious,calc.exe,
+SDWIN-201023020513_0,Register-CimProvider Execute Dll,T1218,calc.exe,register-cimprovider.exe,child_of_malicious,calc,
+SDWIN-201023020513_0,Register-CimProvider Execute Dll,T1218,calc.exe,register-cimprovider.exe,child_of_malicious,calc,
+SDWIN-201023031210_0,PurpleSharp PE Injection CreateRemoteThread,T1055.002,conhost.exe,ping.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option; Uncommon Process Access Rights For Target Image
+SDWIN-201026235835_0,Process Herpaderping Mimikatz,T1055,wardog.exe,processherpaderping.exe,S2_pid_mention,"""wardog.exe""",Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201026235835_0,Process Herpaderping Mimikatz,T1055,conhost.exe,wardog.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-201028191914_0,Windows Vault Web Credentials,T1055,powershell.exe,,S4_manual,,
+SDWIN-201029001615_0,Python HTTP Server,T1059,python.exe,powershell.exe,S3_cmdline,"""C:\Users\wardog\AppData\Local\Programs\Python\Python39\python.exe"" -m http.server 8000",
+SDWIN-201102041306_0,PowerShell HTTP Listener,T1059.001,powershell.exe,,S4_manual,,
+SDWIN-201219070027_0,Remote Scheduled Task Creation,T1053.005,powershell.exe,,child_spawned,,
+SDWIN-210314014019_0,Exchange ProxyLogon SSRF RCE Vuln POC,T1505.003,cmd.exe,,child_spawned,,
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,conhost.exe,auditpol.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,conhost.exe,auditpol.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,conhost.exe,auditpol.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,conhost.exe,auditpol.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,conhost.exe,auditpol.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220630130349_0,Disabling Windows Event Logging via Audit Policy Modification,T1562.002,conhost.exe,auditpol.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220703123711_0,Disabling Process Command Line Logging via Registry Modification,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220703123711_0,Disabling Process Command Line Logging via Registry Modification,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\pedro\Downloads\payload.exe"" ",
+SDWIN-220703123711_0,Disabling Process Command Line Logging via Registry Modification,T1562.002,cmd.exe,payload.exe,child_of_malicious,C:\Windows\system32\cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220703123711_0,Disabling Process Command Line Logging via Registry Modification,T1562.002,reg.exe,cmd.exe,S3_cmdline,reg  add HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Audit /t REG_DWORD /v ProcessCreationIncludeCmdLine_Enabled /d 0 /f,
+SDWIN-220703123711_0,Disabling Process Command Line Logging via Registry Modification,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220703123711_1,Disabling Process Command Line Logging via Registry Modification,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220703123711_1,Disabling Process Command Line Logging via Registry Modification,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\pedro\Downloads\payload.exe"" ",
+SDWIN-220705170038_0,Modifying Security Event Log File Path via Modification of Log Configuration,T1562.002,cmd.exe,payload.exe,child_of_malicious,C:\Windows\system32\cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220705170038_0,Modifying Security Event Log File Path via Modification of Log Configuration,T1562.002,payload.exe,explorer.exe,S4_implant_image,"""C:\Users\pedro\Downloads\payload.exe"" ",
+SDWIN-220705170038_0,Modifying Security Event Log File Path via Modification of Log Configuration,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220705170038_0,Modifying Security Event Log File Path via Modification of Log Configuration,T1562.002,wevtutil.exe,cmd.exe,S3_cmdline,wevtutil  get-log Security,
+SDWIN-220705170038_0,Modifying Security Event Log File Path via Modification of Log Configuration,T1562.002,wevtutil.exe,cmd.exe,S3_cmdline,wevtutil  get-log Security,
+SDWIN-220708104215_0,Stopping Event Log Service via Modification of Start Up Type,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220708104215_1,Stopping Event Log Service via Modification of Start Up Type,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220708104215_1,Stopping Event Log Service via Modification of Start Up Type,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\IT01-Pedro\Downloads\payload.exe"" ",
+SDWIN-220708104215_2,Stopping Event Log Service via Modification of Start Up Type,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220708104215_2,Stopping Event Log Service via Modification of Start Up Type,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\IT01-Pedro\Downloads\payload.exe"" ",
+SDWIN-220708104215_2,Stopping Event Log Service via Modification of Start Up Type,T1562.002,cmd.exe,payload.exe,child_of_malicious,C:\Windows\system32\cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220708104215_2,Stopping Event Log Service via Modification of Start Up Type,T1562.002,reg.exe,cmd.exe,S3_cmdline,REG  ADD HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\EventLog /t REG_DWORD /v Start /d 4,
+SDWIN-220708104215_2,Stopping Event Log Service via Modification of Start Up Type,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220708104300_0,Stopping Event Log Service after Stopping Depending Services,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220708104300_0,Stopping Event Log Service after Stopping Depending Services,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\IT01-Pedro\Downloads\payload.exe"" ",
+SDWIN-220708104300_0,Stopping Event Log Service after Stopping Depending Services,T1562.002,cmd.exe,payload.exe,child_of_malicious,C:\Windows\system32\cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option; Non Interactive PowerShell Process Spawned
+SDWIN-220708104300_0,Stopping Event Log Service after Stopping Depending Services,T1562.002,powershell.exe,cmd.exe,child_of_malicious,powershell,New PowerShell Instance Created; Non Interactive PowerShell Process Spawned
+SDWIN-220708104300_0,Stopping Event Log Service after Stopping Depending Services,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220708104300_1,Stopping Event Log Service after Stopping Depending Services,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220708104300_1,Stopping Event Log Service after Stopping Depending Services,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\IT01-Pedro\Downloads\payload.exe"" ",
+SDWIN-220708104300_1,Stopping Event Log Service after Stopping Depending Services,T1562.002,cmd.exe,payload.exe,child_of_malicious,C:\Windows\system32\cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option; Non Interactive PowerShell Process Spawned
+SDWIN-220708104300_1,Stopping Event Log Service after Stopping Depending Services,T1562.002,powershell.exe,cmd.exe,child_of_malicious,powershell,New PowerShell Instance Created; Non Interactive PowerShell Process Spawned
+SDWIN-220708104300_1,Stopping Event Log Service after Stopping Depending Services,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220708104300_2,Stopping Event Log Service after Stopping Depending Services,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220708104300_3,Stopping Event Log Service after Stopping Depending Services,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_0,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_1,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_2,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_3,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_4,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_4,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\IT01-Pedro\Downloads\payload.exe"" ",
+SDWIN-220803205800_4,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220803205800_5,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,explorer.exe,,child_spawned,,
+SDWIN-220803205800_5,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,payload.exe,explorer.exe,S4_manual,"""C:\Users\IT01-Pedro\Downloads\payload.exe"" ",
+SDWIN-220803205800_5,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,cmd.exe,payload.exe,child_of_malicious,C:\Windows\system32\cmd.exe,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-220803205800_5,Stopping Event Logging via Creation of MiniNt Registry Key,T1562.002,conhost.exe,cmd.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option
+SDWIN-230720004300_0,Dumping NTDS.dit using NinjaCopy,T1003.003,conhost.exe,powershell.exe,child_of_malicious,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,Suspicious High IntegrityLevel Conhost Legacy Option

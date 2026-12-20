@@ -1,0 +1,132 @@
+[{"stream_name":"stderr","time":9.820751155,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":9.82083109,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":10.678100588,"data":"events.parquet candidates: ['/kaggle/input/notebooks/altuntarverdiyev/edr-08-rename/events.parquet']\n"}
+,{"stream_name":"stdout","time":14.950207291,"data":"events: 721044\n"}
+,{"stream_name":"stdout","time":15.018217952,"data":"category\n"}
+,{"stream_name":"stdout","time":15.018253752,"data":"process_access          247003\n"}
+,{"stream_name":"stdout","time":15.01825742,"data":"registry_add            146703\n"}
+,{"stream_name":"stdout","time":15.018260183,"data":"security                133237\n"}
+,{"stream_name":"stdout","time":15.018263757,"data":"image_load               73037\n"}
+,{"stream_name":"stdout","time":15.018284509,"data":"registry_set             63449\n"}
+,{"stream_name":"stdout","time":15.018288988,"data":"ps_module                35734\n"}
+,{"stream_name":"stdout","time":15.018293706,"data":"file_event                6299\n"}
+,{"stream_name":"stdout","time":15.018298185,"data":"network_connection        3419\n"}
+,{"stream_name":"stdout","time":15.018302917,"data":"raw_access_thread         2753\n"}
+,{"stream_name":"stdout","time":15.018307419,"data":"file_delete               2189\n"}
+,{"stream_name":"stdout","time":15.01831125,"data":"pipe_created              1767\n"}
+,{"stream_name":"stdout","time":15.018315046,"data":"process_creation          1449\n"}
+,{"stream_name":"stdout","time":15.01831892,"data":"process_termination       1269\n"}
+,{"stream_name":"stdout","time":15.018322717,"data":"ps_script                  798\n"}
+,{"stream_name":"stdout","time":15.018326598,"data":"dns_query                  679\n"}
+,{"stream_name":"stdout","time":15.018331086,"data":"file_change                639\n"}
+,{"stream_name":"stdout","time":15.018341001,"data":"create_remote_thread       350\n"}
+,{"stream_name":"stdout","time":15.018344703,"data":"file_block                 140\n"}
+,{"stream_name":"stdout","time":15.018347251,"data":"create_stream_hash          76\n"}
+,{"stream_name":"stdout","time":15.018349766,"data":"clipboard                   33\n"}
+,{"stream_name":"stdout","time":15.018352322,"data":"wmi_event                    9\n"}
+,{"stream_name":"stdout","time":15.018354835,"data":"sysmon_255                   6\n"}
+,{"stream_name":"stdout","time":15.018357326,"data":"sysmon_4                     3\n"}
+,{"stream_name":"stdout","time":15.018359853,"data":"registry_rename              1\n"}
+,{"stream_name":"stdout","time":15.018362417,"data":"driver_load                  1\n"}
+,{"stream_name":"stdout","time":15.018364951,"data":"process_tampering            1\n"}
+,{"stream_name":"stdout","time":15.15680949,"data":"table t_clipboard: 33 rows, 20 cols\n"}
+,{"stream_name":"stdout","time":15.169432677,"data":"table t_create_remote_thread: 350 rows, 24 cols\n"}
+,{"stream_name":"stdout","time":15.172482566,"data":"table t_create_stream_hash: 76 rows, 18 cols\n"}
+,{"stream_name":"stdout","time":15.18944474,"data":"table t_dns_query: 679 rows, 20 cols\n"}
+,{"stream_name":"stdout","time":15.190305552,"data":"table t_driver_load: 1 rows, 16 cols\n"}
+,{"stream_name":"stdout","time":15.193853583,"data":"table t_file_block: 140 rows, 14 cols\n"}
+,{"stream_name":"stdout","time":15.2123989,"data":"table t_file_change: 639 rows, 20 cols\n"}
+,{"stream_name":"stdout","time":15.284142755,"data":"table t_file_delete: 2189 rows, 21 cols\n"}
+,{"stream_name":"stdout","time":15.470095895,"data":"table t_file_event: 6299 rows, 20 cols\n"}
+,{"stream_name":"stdout","time":18.604465704,"data":"table t_image_load: 73037 rows, 28 cols\n"}
+,{"stream_name":"stdout","time":18.808353903,"data":"table t_network_connection: 3419 rows, 30 cols\n"}
+,{"stream_name":"stdout","time":18.858951167,"data":"table t_pipe_created: 1767 rows, 19 cols\n"}
+,{"stream_name":"stdout","time":28.851785192,"data":"table t_process_access: 247003 rows, 26 cols\n"}
+,{"stream_name":"stdout","time":29.152565321,"data":"table t_process_creation: 1449 rows, 35 cols\n"}
+,{"stream_name":"stdout","time":29.158618995,"data":"table t_process_tampering: 1 rows, 12 cols\n"}
+,{"stream_name":"stdout","time":29.189805898,"data":"table t_process_termination: 1269 rows, 18 cols\n"}
+,{"stream_name":"stdout","time":31.056975037,"data":"table t_ps_module: 35734 rows, 17 cols\n"}
+,{"stream_name":"stdout","time":31.120717623,"data":"table t_ps_script: 798 rows, 18 cols\n"}
+,{"stream_name":"stdout","time":31.188883746,"data":"table t_raw_access_thread: 2753 rows, 18 cols\n"}
+,{"stream_name":"stdout","time":35.271946591,"data":"table t_registry_add: 146703 rows, 19 cols\n"}
+,{"stream_name":"stdout","time":35.366430487,"data":"table t_registry_rename: 1 rows, 14 cols\n"}
+,{"stream_name":"stdout","time":37.227454753,"data":"table t_registry_set: 63449 rows, 20 cols\n"}
+,{"stream_name":"stdout","time":49.086262483,"data":"table t_security: 133237 rows, 247 cols\n"}
+,{"stream_name":"stdout","time":49.207183039,"data":"table t_sysmon_255: 6 rows, 12 cols\n"}
+,{"stream_name":"stdout","time":49.208086308,"data":"table t_sysmon_4: 3 rows, 13 cols\n"}
+,{"stream_name":"stdout","time":49.208928572,"data":"table t_wmi_event: 9 rows, 20 cols\n"}
+,{"stream_name":"stdout","time":55.632505367,"data":"rule files under rules/windows: 2426\n"}
+,{"stream_name":"stdout","time":158.825934055,"data":"rules processed in 103s; skipped files: {}\n"}
+,{"stream_name":"stdout","time":158.944133035,"data":"conv\n"}
+,{"stream_name":"stdout","time":158.944169313,"data":"ok               2216\n"}
+,{"stream_name":"stdout","time":158.944176793,"data":"skip_category     210\n"}
+,{"stream_name":"stdout","time":158.949694331,"data":"event-rule hits: 36483 | distinct rules hit: 210 | events with \u003e=1 hit: 35872\n"}
+,{"stream_name":"stdout","time":158.969105233,"data":"                                                                         title          level            category   n_hits\n"}
+,{"stream_name":"stdout","time":158.969168911,"data":"753                             Alternate PowerShell Hosts - PowerShell Module         medium           ps_module  33506.0\n"}
+,{"stream_name":"stdout","time":158.969178799,"data":"229                                                          User Logoff Event  informational                None    833.0\n"}
+,{"stream_name":"stdout","time":158.969186154,"data":"778            Suspicious PowerShell Invocations - Generic - PowerShell Module           high           ps_module    267.0\n"}
+,{"stream_name":"stdout","time":158.969193414,"data":"173                                                 Password Policy Enumerated         medium                None    262.0\n"}
+,{"stream_name":"stdout","time":158.969200437,"data":"2338                                      Modification of IE Registry Settings            low        registry_set    168.0\n"}
+,{"stream_name":"stdout","time":158.969214319,"data":"969                                          Suspicious Svchost Process Access           high      process_access    153.0\n"}
+,{"stream_name":"stdout","time":158.969262255,"data":"772                              Malicious PowerShell Commandlets - PoshModule           high           ps_module     99.0\n"}
+,{"stream_name":"stdout","time":158.969269444,"data":"487                            PSScriptPolicyTest Creation By Uncommon Process         medium          file_event     65.0\n"}
+,{"stream_name":"stdout","time":158.969275323,"data":"205                     Potentially Suspicious AccessMask Requested From LSASS         medium                None     52.0\n"}
+,{"stream_name":"stdout","time":158.969281087,"data":"955                                            HackTool - SysmonEnte Execution           high      process_access     46.0\n"}
+,{"stream_name":"stdout","time":158.969286974,"data":"132                                            Windows Event Auditing Disabled            low                None     45.0\n"}
+,{"stream_name":"stdout","time":158.969292243,"data":"1740                               Potential Defense Evasion Via Binary Rename         medium    process_creation     40.0\n"}
+,{"stream_name":"stdout","time":158.969297586,"data":"732                                            New PowerShell Instance Created  informational        pipe_created     40.0\n"}
+,{"stream_name":"stdout","time":158.969302846,"data":"1741          Potential Defense Evasion Via Rename Of Highly Relevant Binaries           high    process_creation     37.0\n"}
+,{"stream_name":"stdout","time":158.969308192,"data":"1081                      Suspicious High IntegrityLevel Conhost Legacy Option  informational    process_creation     37.0\n"}
+,{"stream_name":"stdout","time":158.969315591,"data":"581                       PowerShell Core DLL Loaded By Non PowerShell Process         medium          image_load     32.0\n"}
+,{"stream_name":"stdout","time":158.969320988,"data":"670                                      Suspicious WSMAN Provider Image Loads         medium          image_load     31.0\n"}
+,{"stream_name":"stdout","time":158.969337348,"data":"731                                            Alternate PowerShell Hosts Pipe         medium        pipe_created     26.0\n"}
+,{"stream_name":"stdout","time":158.969342464,"data":"2167           Potential Defense Evasion Via Raw Disk Access By Uncommon Tools            low   raw_access_thread     25.0\n"}
+,{"stream_name":"stdout","time":158.969361653,"data":"1930                                                  Local Accounts Discovery            low    process_creation     21.0\n"}
+,{"stream_name":"stdout","time":158.969367727,"data":"2098                                              Whoami.EXE Execution Anomaly         medium    process_creation     20.0\n"}
+,{"stream_name":"stdout","time":158.969373908,"data":"1770                                                  Renamed Whoami Execution       critical    process_creation     20.0\n"}
+,{"stream_name":"stdout","time":158.969379767,"data":"672                       Uncommon Connection to Active Directory Web Services         medium  network_connection     20.0\n"}
+,{"stream_name":"stdout","time":158.969385365,"data":"1554                                Non Interactive PowerShell Process Spawned            low    process_creation     19.0\n"}
+,{"stream_name":"stdout","time":158.969391187,"data":"133                                  Important Windows Event Auditing Disabled           high                None     18.0\n"}
+,{"stream_name":"stdout","time":158.969396543,"data":"1213                            HackTool - Empire PowerShell Launch Parameters           high    process_creation     16.0\n"}
+,{"stream_name":"stdout","time":158.969401939,"data":"220                                                SysKey Registry Keys Access           high                None     16.0\n"}
+,{"stream_name":"stdout","time":158.969416496,"data":"163                                       LSASS Access From Non System Account         medium                None     15.0\n"}
+,{"stream_name":"stdout","time":158.969428717,"data":"183                     Remote PowerShell Sessions Network Connections (WinRM)           high                None     15.0\n"}
+,{"stream_name":"stdout","time":158.969434354,"data":"716                              Potential Remote PowerShell Session Initiated           high  network_connection     15.0\n"}
+,{"stream_name":"stdout","time":158.969439682,"data":"853                             Malicious PowerShell Commandlets - ScriptBlock           high           ps_script     15.0\n"}
+,{"stream_name":"stdout","time":158.969445064,"data":"2310                                              New Application in AppCompat  informational        registry_set     15.0\n"}
+,{"stream_name":"stdout","time":158.969453208,"data":"792                                       AMSI Bypass Pattern Assembly GetType           high           ps_script     15.0\n"}
+,{"stream_name":"stdout","time":158.969461282,"data":"902                               Suspicious PowerShell Invocations - Specific           high           ps_script     15.0\n"}
+,{"stream_name":"stdout","time":158.969467634,"data":"2252                              Windows Defender Exclusions Added - Registry         medium        registry_set     13.0\n"}
+,{"stream_name":"stdout","time":158.969473521,"data":"958                            Potential Credential Dumping Activity Via LSASS         medium      process_access     13.0\n"}
+,{"stream_name":"stdout","time":158.969479677,"data":"960              Remote LSASS Process Access Through Windows Remote Management           high      process_access     12.0\n"}
+,{"stream_name":"stdout","time":158.969485159,"data":"1971                                   Suspicious SYSTEM User Process Creation           high    process_creation     11.0\n"}
+,{"stream_name":"stdout","time":158.969491124,"data":"1906               Elevated System Shell Spawned From Uncommon Parent Location         medium    process_creation     11.0\n"}
+,{"stream_name":"stdout","time":158.969497092,"data":"699                                                Python Initiated Connection         medium  network_connection     10.0\n"}
+,{"stream_name":"stdout","time":158.969502547,"data":"894           Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy            low           ps_script     10.0\n"}
+,{"stream_name":"stdout","time":158.969507925,"data":"1580                                            Net WebClient Casing Anomalies           high    process_creation     10.0\n"}
+,{"stream_name":"stdout","time":158.969513471,"data":"2110                            Remote PowerShell Session Host Process (WinRM)         medium    process_creation      9.0\n"}
+,{"stream_name":"stdout","time":158.969518717,"data":"2423                                                    WMI Event Subscription         medium           wmi_event      9.0\n"}
+,{"stream_name":"stdout","time":158.96952402,"data":"2224                                          Office Autorun Keys Modification         medium        registry_set      7.0\n"}
+,{"stream_name":"stdout","time":158.969529294,"data":"101                                                Failed Logon From Public IP         medium                None      7.0\n"}
+,{"stream_name":"stdout","time":158.969534641,"data":"99                                    External Remote RDP Logon from Public IP         medium                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969539898,"data":"230                                VSSAudit Security Event Source Registration  informational                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969545844,"data":"2175                          Removal of Potential COM Hijacking Registry Keys         medium     registry_delete      6.0\n"}
+,{"stream_name":"stdout","time":158.969556646,"data":"2182                     Disable Security Events Logging Adding Reg Key MiniNt           high      registry_event      6.0\n"}
+,{"stream_name":"stdout","time":158.969563561,"data":"994                                        Audit Policy Tampering Via Auditpol           high    process_creation      6.0\n"}
+,{"stream_name":"stdout","time":158.96956972,"data":"965                            Uncommon Process Access Rights For Target Image            low      process_access      6.0\n"}
+,{"stream_name":"stdout","time":158.969575731,"data":"169                                                   NetNTLM Downgrade Attack           high                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969581025,"data":"109                       Powerview Add-DomainObjectAcl DCSync AD Extend Right           high                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969586302,"data":"192                                         SMB Create Remote File Admin Share           high                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969591535,"data":"113   Active Directory Replication from Non Machine Account - DcSync Indicator         medium                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969596682,"data":"125                              Processes Accessing the Microphone and Webcam         medium                None      6.0\n"}
+,{"stream_name":"stdout","time":158.969601938,"data":"499                               Windows Binaries Write Suspicious Extensions           high          file_event      5.0\n"}
+,{"stream_name":"stdout","time":158.969607148,"data":"697            Office Application Initiated Network Connection To Non-Local IP         medium  network_connection      5.0\n"}
+,{"stream_name":"stdout","time":158.969612392,"data":"584                              Suspicious Volume Shadow Copy VSS_PS.dll Load           high          image_load      5.0\n"}
+,{"stream_name":"stdout","time":158.969617645,"data":"DONE\n"}
+,{"stream_name":"stderr","time":162.142569279,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":162.142635443,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":162.485981849,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":162.486013464,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":163.640120112,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":164.985139421,"data":"[NbConvertApp] Writing 312678 bytes to __results__.html\n"}
+]

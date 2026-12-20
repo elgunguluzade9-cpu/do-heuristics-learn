@@ -1,0 +1,14 @@
+# Versions used in the Kaggle runs that produced every reported number (Kaggle Python image, Dec 2026).
+# Grouped fold assignment depends on the scikit-learn version: use exactly these to reproduce the numbers.
+scikit-learn==1.6.1
+lightgbm==4.6.0
+pandas==2.3.3
+pyarrow==23.0.1
+PyYAML==6.0.5
+pySigma==2.5.0
+pySigma-backend-sqlite==2.3.0
+torch==2.11.0        # neural stage 07 only (ran on a Kaggle GPU, CUDA 13.0)
+numpy
+scipy
+matplotlib
+kaggle               # only to push kernels / download outputs

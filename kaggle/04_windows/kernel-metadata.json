@@ -1,0 +1,14 @@
+{
+  "id": "altuntarverdiyev/edr-04-windows",
+  "title": "edr-04-windows",
+  "code_file": "s04_windows.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["altuntarverdiyev/edr-02-parse", "altuntarverdiyev/edr-03-sigma"]
+}

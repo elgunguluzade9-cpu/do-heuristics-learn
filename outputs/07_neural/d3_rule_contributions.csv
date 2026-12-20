@@ -1,0 +1,941 @@
+wid,rule_id,contribution,label,fold,static_w,title,level
+86,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,0.6279322504997253,1,0,0.015683675184845924,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+90,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,0.699347972869873,1,0,0.015683675184845924,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+94,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,0.7527869343757629,1,0,0.015683675184845924,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+1734,502b42de-4306-40b4-9596-6f590c81f073,1.1493759155273438,1,0,0.03277463838458061,Local Accounts Discovery,low
+1734,9a4ff3b8-6187-4fd2-8e8b-e0eae1129495,0.0,1,0,0.0,SysKey Registry Keys Access,high
+1754,502b42de-4306-40b4-9596-6f590c81f073,1.1583038568496704,1,0,0.03277463838458061,Local Accounts Discovery,low
+1898,166e9c50-8cd9-44af-815d-d1f0c0e90dde,0.9557637572288513,1,0,0.016278117895126343,Suspicious Svchost Process Access,high
+1898,d67572a0-e2ec-45d6-b8db-c100d14b8ef2,0.0,1,0,0.0,NetNTLM Downgrade Attack - Registry,high
+1939,2dd2c217-bf68-437a-b57c-fe9fd01d5de8,0.0,1,0,0.0,Potentially Suspicious Regsvr32 HTTP IP Pattern,high
+1939,6f0947a4-1c5e-4e0d-8ac7-53159b8f23ca,0.0,1,0,0.0,Potentially Suspicious Child Process Of Regsvr32,high
+1939,754ed792-634f-40ae-b3bc-e0448d33f695,0.46829426288604736,1,0,0.014660735614597797,Suspicious PowerShell Parent Process,high
+1939,79f4ede3-402e-41c8-bc3e-ebbf5f162581,-0.06789965182542801,1,0,0.01736481674015522,HackTool - Empire PowerShell Launch Parameters,high
+1939,867356ee-9352-41c9-a8f2-1be690d78216,0.0,1,0,0.0,Potentially Suspicious Regsvr32 HTTP/FTP Pattern,medium
+1939,ab37a6ec-6068-432b-a64e-2c7bf95b1d22,0.0,1,0,0.0,Scripting/CommandLine Process Spawned Regsvr32,medium
+1939,c7e91a02-d771-4a6d-a700-42587e0b1095,0.0,1,0,0.0,Network Connection Initiated By Regsvr32.EXE,medium
+1939,c86133ad-4725-4bd0-8170-210788e0a7ba,0.5597426295280457,1,0,0.039831873029470444,Net WebClient Casing Anomalies,high
+1939,f4bbd493-b796-416e-bbf2-121235348529,0.37470749020576477,1,0,0.02934621088206768,Non Interactive PowerShell Process Spawned,low
+1939,fb843269-508c-4b76-8b8d-88679db22ce7,0.7425077557563782,1,0,0.04237109422683716,Suspicious Execution of Powershell with Base64,medium
+1940,2dd2c217-bf68-437a-b57c-fe9fd01d5de8,0.0,1,0,0.0,Potentially Suspicious Regsvr32 HTTP IP Pattern,high
+1940,867356ee-9352-41c9-a8f2-1be690d78216,0.0,1,0,0.0,Potentially Suspicious Regsvr32 HTTP/FTP Pattern,medium
+1940,ab37a6ec-6068-432b-a64e-2c7bf95b1d22,0.0,1,0,0.0,Scripting/CommandLine Process Spawned Regsvr32,medium
+1948,3037d961-21e9-4732-b27a-637bcc7bf539,0.15142767131328583,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+1948,6f0947a4-1c5e-4e0d-8ac7-53159b8f23ca,0.0,1,0,0.0,Potentially Suspicious Child Process Of Regsvr32,high
+1948,754ed792-634f-40ae-b3bc-e0448d33f695,0.46001240611076355,1,0,0.014660735614597797,Suspicious PowerShell Parent Process,high
+1948,79f4ede3-402e-41c8-bc3e-ebbf5f162581,-0.09156811237335205,1,0,0.01736481674015522,HackTool - Empire PowerShell Launch Parameters,high
+1948,ac7102b4-9e1e-4802-9b4f-17c5524c015c,-0.21866577863693237,1,0,0.031038889661431313,New PowerShell Instance Created,informational
+1948,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.485641747713089,1,0,0.019890910014510155,Suspicious PowerShell Invocations - Specific,high
+1948,c86133ad-4725-4bd0-8170-210788e0a7ba,0.5011560916900635,1,0,0.039831873029470444,Net WebClient Casing Anomalies,high
+1948,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.485641747713089,1,0,0.019890910014510155,AMSI Bypass Pattern Assembly GetType,high
+1948,f4bbd493-b796-416e-bbf2-121235348529,0.29885241389274597,1,0,0.02934621088206768,Non Interactive PowerShell Process Spawned,low
+1948,fb843269-508c-4b76-8b8d-88679db22ce7,0.6823229789733887,1,0,0.04237109422683716,Suspicious Execution of Powershell with Base64,medium
+1950,3037d961-21e9-4732-b27a-637bcc7bf539,0.2564636766910553,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2304,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,2.0678720474243164,0,0,0.04244774952530861,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+2304,1027d292-dd87-4a1a-8701-2abe04d7783c,1.6310213804244995,0,0,0.0342574380338192,PSScriptPolicyTest Creation By Uncommon Process,medium
+2304,64e8e417-c19a-475a-8d19-98ea705394cc,-1.4429106712341309,0,0,-0.030448943376541138,Alternate PowerShell Hosts - PowerShell Module,medium
+2304,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.634900450706482,0,0,0.031038889661431313,New PowerShell Instance Created,informational
+2304,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.8571462631225586,0,0,0.024722205474972725,Suspicious WSMAN Provider Image Loads,medium
+2304,b3ad3c0f-c949-47a1-a30e-b0491ccae876,-1.0773075819015503,0,0,-0.03370457887649536,Uncommon Connection to Active Directory Web Services,medium
+2360,178e615d-e666-498b-9630-9ed363038101,-1.1464849710464478,0,0,-0.0496542751789093,Elevated System Shell Spawned From Uncommon Parent Location,medium
+2360,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.9232307076454163,0,0,0.023096397519111633,Potentially Suspicious AccessMask Requested From LSASS,medium
+2367,178e615d-e666-498b-9630-9ed363038101,-1.595119595527649,0,0,-0.0496542751789093,Elevated System Shell Spawned From Uncommon Parent Location,medium
+3415,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.31347209215164185,1,0,0.023096397519111633,Potentially Suspicious AccessMask Requested From LSASS,medium
+3415,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.18787439167499542,1,0,0.031555283814668655,LSASS Access From Non System Account,medium
+3415,9a4ff3b8-6187-4fd2-8e8b-e0eae1129495,0.0,1,0,0.0,SysKey Registry Keys Access,high
+3415,dcaa3f04-70c3-427a-80b4-b870d73c94c4,-1.6163500547409058,1,0,-0.039077792316675186,Dynamic .NET Compilation Via Csc.EXE,medium
+3415,e4a74e34-ecde-4aab-b2fb-9112dd01aed0,0.03128410875797272,1,0,0.018908051773905754,Dynamic CSharp Compile Artefact,low
+3417,dcaa3f04-70c3-427a-80b4-b870d73c94c4,-1.803840160369873,1,0,-0.039077792316675186,Dynamic .NET Compilation Via Csc.EXE,medium
+3422,dcaa3f04-70c3-427a-80b4-b870d73c94c4,-1.8137670755386353,1,0,-0.039077792316675186,Dynamic .NET Compilation Via Csc.EXE,medium
+3424,dcaa3f04-70c3-427a-80b4-b870d73c94c4,-1.8129841089248657,1,0,-0.039077792316675186,Dynamic .NET Compilation Via Csc.EXE,medium
+3775,06ce37c2-61ab-4f05-9ff5-b1a96d18ae32,0.52619868516922,1,0,0.012440103106200695,WMIC Loading Scripting Libraries,medium
+3775,221b251a-357a-49a9-920a-271802777cc0,0.0,1,0,0.0,Potential Process Reconnaissance via Wmic.EXE,medium
+3775,8d63dadf-b91b-4187-87b6-34a1114577ea,0.0,1,0,0.0,Potential Remote SquiblyTwo Technique Execution,high
+3775,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.675927460193634,1,0,0.018337801098823547,Uncommon Process Access Rights For Target Image,low
+3785,221b251a-357a-49a9-920a-271802777cc0,0.0,1,0,0.0,Potential Process Reconnaissance via Wmic.EXE,medium
+3785,8d63dadf-b91b-4187-87b6-34a1114577ea,0.0,1,0,0.0,Potential Remote SquiblyTwo Technique Execution,high
+3792,a24e5861-c6ca-4fde-a93c-ba9256feddf0,-0.1482848972082138,0,0,0.018337801098823547,Uncommon Process Access Rights For Target Image,low
+3825,1cf465a1-2609-4c15-9b66-c32dbe4bfd67,0.3010443150997162,1,0,0.008733732625842094,Legitimate Application Writing Files In Uncommon Location,high
+3825,333cdbe8-27bb-4246-bf82-b41a0dca4b70,0.0,1,0,0.0,Suspicious Volume Shadow Copy VSS_PS.dll Load,high
+3825,4e87b8e2-2ee9-4b2a-a715-4727d297ece0,0.0,1,0,0.0,Potential SAM Database Dump,high
+3825,5aad0995-46ab-41bd-a9ff-724f41114971,0.0,1,0,0.0,Esentutl Volume Shadow Copy Service Keys,high
+3825,e7be6119-fc37-43f0-ad4f-1f3f99be2f9f,0.0,1,0,0.0,Copying Sensitive Files with Credential Data,high
+3826,e9faba72-4974-4ab2-a4c5-46e25ad59e9b,0.0,0,0,0.0,VSSAudit Security Event Source Registration,informational
+3827,e7be6119-fc37-43f0-ad4f-1f3f99be2f9f,0.0,1,0,0.0,Copying Sensitive Files with Credential Data,high
+3960,68c8acb4-1b60-4890-8e82-3ddf7a6dba84,0.0,1,0,0.0,HH.EXE Execution,low
+3960,7047d730-036f-4f40-b9d8-1c63e36d5e62,0.7081739902496338,1,0,0.015506929717957973,Potential Binary Or Script Dropper Via PowerShell,medium
+3961,1cf465a1-2609-4c15-9b66-c32dbe4bfd67,0.2974016070365906,1,0,0.008733732625842094,Legitimate Application Writing Files In Uncommon Location,high
+3961,52cad028-0ff0-4854-8f67-d25dfcbc78b4,0.0,1,0,0.0,HTML Help HH.EXE Suspicious Child Process,high
+3961,68c8acb4-1b60-4890-8e82-3ddf7a6dba84,0.0,1,0,0.0,HH.EXE Execution,low
+3962,3037d961-21e9-4732-b27a-637bcc7bf539,0.32539501786231995,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3962,52cad028-0ff0-4854-8f67-d25dfcbc78b4,0.0,1,0,0.0,HTML Help HH.EXE Suspicious Child Process,high
+3962,a24e5861-c6ca-4fde-a93c-ba9256feddf0,1.040000081062317,1,0,0.018337801098823547,Uncommon Process Access Rights For Target Image,low
+3963,3037d961-21e9-4732-b27a-637bcc7bf539,0.38288965821266174,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3974,a24e5861-c6ca-4fde-a93c-ba9256feddf0,-0.1655512899160385,0,0,0.018337801098823547,Uncommon Process Access Rights For Target Image,low
+4083,1228c958-e64e-4e71-92ad-7d429f4138ba,0.0,1,0,0.0,Script Interpreter Execution From Suspicious Folder,high
+4083,28208707-fe31-437f-9a7f-4b1108b94d2e,0.0,1,0,0.0,Suspicious Startup Folder Persistence,high
+4083,2aa0a6b4-a865-495b-ab51-c28249537b75,0.0,1,0,0.0,Startup Folder File Write,medium
+4083,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,0.5080352425575256,1,0,0.015581863932311535,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+4083,7047d730-036f-4f40-b9d8-1c63e36d5e62,0.7264866232872009,1,0,0.015506929717957973,Potential Binary Or Script Dropper Via PowerShell,medium
+4083,cea72823-df4d-4567-950c-0b579eaf0846,0.0,1,0,0.0,Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium
+4085,03cc0c25-389f-4bf8-b48d-11878079f1ca,0.3783254623413086,1,0,0.010215259157121181,Suspicious MSHTA Child Process,high
+4085,1228c958-e64e-4e71-92ad-7d429f4138ba,0.0,1,0,0.0,Script Interpreter Execution From Suspicious Folder,high
+4085,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,0.5315159559249878,1,0,0.015581863932311535,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+4085,7f4c43f9-b1a5-4c7d-b24a-b41bf3a3ebf2,0.5050324201583862,1,0,0.013372446410357952,Registry Tampering by Potentially Suspicious Processes,medium
+4085,cea72823-df4d-4567-950c-0b579eaf0846,0.0,1,0,0.0,Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium
+4086,03cc0c25-389f-4bf8-b48d-11878079f1ca,0.3586028516292572,1,0,0.010215259157121181,Suspicious MSHTA Child Process,high
+4086,3037d961-21e9-4732-b27a-637bcc7bf539,0.29175153374671936,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4086,a24e5861-c6ca-4fde-a93c-ba9256feddf0,1.0855876207351685,1,0,0.018337801098823547,Uncommon Process Access Rights For Target Image,low
+4087,3037d961-21e9-4732-b27a-637bcc7bf539,0.3364926278591156,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4104,a24e5861-c6ca-4fde-a93c-ba9256feddf0,-0.15480740368366241,0,0,0.018337801098823547,Uncommon Process Access Rights For Target Image,low
+4233,2ddef153-167b-4e89-86b6-757a9e65dcac,0.0,1,0,0.0,File Download Via Bitsadmin To A Suspicious Target Folder,high
+4233,5b80a791-ad9b-4b75-bcc1-ad4e1e89c200,0.0,1,0,0.0,File With Suspicious Extension Downloaded Via Bitsadmin,high
+4233,8518ed3d-f7c9-4601-a26c-f361a4256a0c,0.0,1,0,0.0,Suspicious Download From File-Sharing Website Via Bitsadmin,high
+4233,d059842b-6b9d-4ed1-b5c3-5b89143c6ede,0.0,1,0,0.0,File Download Via Bitsadmin,medium
+4234,2ddef153-167b-4e89-86b6-757a9e65dcac,0.0,1,0,0.0,File Download Via Bitsadmin To A Suspicious Target Folder,high
+4234,5b80a791-ad9b-4b75-bcc1-ad4e1e89c200,0.0,1,0,0.0,File With Suspicious Extension Downloaded Via Bitsadmin,high
+4234,8518ed3d-f7c9-4601-a26c-f361a4256a0c,0.0,1,0,0.0,Suspicious Download From File-Sharing Website Via Bitsadmin,high
+4234,d059842b-6b9d-4ed1-b5c3-5b89143c6ede,0.0,1,0,0.0,File Download Via Bitsadmin,medium
+4362,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,0.6378293037414551,0,0,0.021335696801543236,Suspicious SYSTEM User Process Creation,high
+4363,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,0.9440937042236328,0,0,0.021335696801543236,Suspicious SYSTEM User Process Creation,high
+4366,7a02e22e-b885-4404-b38b-1ddc7e65258a,0.2731151580810547,1,0,0.009160168468952179,Suspicious Schtasks Schedule Type With High Privileges,medium
+4366,89ca78fd-b37c-4310-b3d3-81a023f83936,0.2731151580810547,1,0,0.009160168468952179,Schtasks Creation Or Modification With SYSTEM Privileges,high
+4366,92626ddd-662c-49e3-ac59-f6535f12d189,0.5221958160400391,1,0,0.015581863932311535,Scheduled Task Creation Via Schtasks.EXE,low
+4366,f2c64357-b1d2-41b7-849f-34d2682c0fad,0.5221958160400391,1,0,0.015581863932311535,Suspicious Command Patterns In Scheduled Task Creation,high
+4367,7a02e22e-b885-4404-b38b-1ddc7e65258a,0.29664453864097595,1,0,0.009160168468952179,Suspicious Schtasks Schedule Type With High Privileges,medium
+4367,89ca78fd-b37c-4310-b3d3-81a023f83936,0.29664453864097595,1,0,0.009160168468952179,Schtasks Creation Or Modification With SYSTEM Privileges,high
+4367,92626ddd-662c-49e3-ac59-f6535f12d189,0.5692484378814697,1,0,0.015581863932311535,Scheduled Task Creation Via Schtasks.EXE,low
+4367,f2c64357-b1d2-41b7-849f-34d2682c0fad,0.5692484378814697,1,0,0.015581863932311535,Suspicious Command Patterns In Scheduled Task Creation,high
+4394,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,0.6378293037414551,0,0,0.021335696801543236,Suspicious SYSTEM User Process Creation,high
+4395,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,0.9441266059875488,0,0,0.021335696801543236,Suspicious SYSTEM User Process Creation,high
+4431,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,1.1134880781173706,0,0,0.021335696801543236,Suspicious SYSTEM User Process Creation,high
+4439,bef0bc5a-b9ae-425d-85c6-7b2d705980c6,0.0,1,0,0.0,Python Initiated Connection,medium
+4450,8202070f-edeb-4d31-a010-a26c72ac5600,0.0,1,0,0.0,Suspicious Process By Web Server Process,high
+4453,502b42de-4306-40b4-9596-6f590c81f073,1.2709304094314575,1,0,0.03277463838458061,Local Accounts Discovery,low
+4453,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7889077067375183,1,0,0.01857222430408001,Whoami.EXE Execution From Privileged Process,high
+4453,8202070f-edeb-4d31-a010-a26c72ac5600,0.0,1,0,0.0,Suspicious Process By Web Server Process,high
+4453,f35c5d71-b489-4e22-a115-f003df287317,0.0,1,0,0.0,Potential CobaltStrike Process Patterns,high
+4454,502b42de-4306-40b4-9596-6f590c81f073,1.2709306478500366,1,0,0.03277463838458061,Local Accounts Discovery,low
+4454,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7889143824577332,1,0,0.01857222430408001,Whoami.EXE Execution From Privileged Process,high
+4454,8202070f-edeb-4d31-a010-a26c72ac5600,0.0,1,0,0.0,Suspicious Process By Web Server Process,high
+4454,f35c5d71-b489-4e22-a115-f003df287317,0.0,1,0,0.0,Potential CobaltStrike Process Patterns,high
+4455,f35c5d71-b489-4e22-a115-f003df287317,0.0,1,0,0.0,Potential CobaltStrike Process Patterns,high
+4456,f35c5d71-b489-4e22-a115-f003df287317,0.0,1,0,0.0,Potential CobaltStrike Process Patterns,high
+4457,502b42de-4306-40b4-9596-6f590c81f073,1.477791666984558,1,0,0.03277463838458061,Local Accounts Discovery,low
+4457,79ce34ca-af29-4d0e-b832-fc1b377020db,0.9089900851249695,1,0,0.01857222430408001,Whoami.EXE Execution From Privileged Process,high
+4458,502b42de-4306-40b4-9596-6f590c81f073,1.4777861833572388,1,0,0.03277463838458061,Local Accounts Discovery,low
+4458,79ce34ca-af29-4d0e-b832-fc1b377020db,0.9089899659156799,1,0,0.01857222430408001,Whoami.EXE Execution From Privileged Process,high
+5388,0b8baa3f-575c-46ee-8715-d6f28cc7d33c,0.0,1,0,0.0,NTDS.DIT Created,low
+5388,11b1ed55-154d-4e82-8ad7-83739298f720,0.0,1,0,0.0,NTDS.DIT Creation By Uncommon Process,high
+5388,3037d961-21e9-4732-b27a-637bcc7bf539,0.27826622128486633,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5388,b17ea6f7-6e90-447e-a799-e6c0a493d6ce,0.0,1,0,0.0,Shadow Copies Creation Using Operating Systems Utilities,medium
+5388,fd877b94-9bb5-4191-bb25-d79cbd93c167,0.4116859436035156,1,0,0.038668643683195114,Dumping of Sensitive Hives Via Reg.EXE,high
+5392,b17ea6f7-6e90-447e-a799-e6c0a493d6ce,0.0,1,0,0.0,Shadow Copies Creation Using Operating Systems Utilities,medium
+5393,e9faba72-4974-4ab2-a4c5-46e25ad59e9b,0.0,0,0,0.0,VSSAudit Security Event Source Registration,informational
+5394,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.35821184515953064,0,0,-0.019693274050951004,Password Policy Enumerated,medium
+5408,fd877b94-9bb5-4191-bb25-d79cbd93c167,0.3757517337799072,1,0,0.038668643683195114,Dumping of Sensitive Hives Via Reg.EXE,high
+5425,3037d961-21e9-4732-b27a-637bcc7bf539,0.38843557238578796,0,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5436,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.3583270311355591,0,0,-0.019693274050951004,Password Policy Enumerated,medium
+5436,333cdbe8-27bb-4246-bf82-b41a0dca4b70,0.0,0,0,0.0,Suspicious Volume Shadow Copy VSS_PS.dll Load,high
+5440,2afafd61-6aae-4df4-baed-139fa1f4c345,0.0,1,0,0.0,Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium
+5440,3037d961-21e9-4732-b27a-637bcc7bf539,0.3125973045825958,1,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5440,8bc64091-6875-4881-aaf9-7bd25b5dda08,0.0,1,0,0.0,Suspicious Process Patterns NTDS.DIT Exfil,high
+5440,a58353df-af43-4753-bad0-cd83ef35eef5,0.0,1,0,0.0,Suspicious Usage Of Active Directory Diagnostic Tool (ntdsutil.exe),medium
+5445,0b8baa3f-575c-46ee-8715-d6f28cc7d33c,0.0,1,0,0.0,NTDS.DIT Created,low
+5445,2afafd61-6aae-4df4-baed-139fa1f4c345,0.0,1,0,0.0,Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium
+5445,333cdbe8-27bb-4246-bf82-b41a0dca4b70,0.0,1,0,0.0,Suspicious Volume Shadow Copy VSS_PS.dll Load,high
+5445,8bc64091-6875-4881-aaf9-7bd25b5dda08,0.0,1,0,0.0,Suspicious Process Patterns NTDS.DIT Exfil,high
+5445,a58353df-af43-4753-bad0-cd83ef35eef5,0.0,1,0,0.0,Suspicious Usage Of Active Directory Diagnostic Tool (ntdsutil.exe),medium
+5447,e9faba72-4974-4ab2-a4c5-46e25ad59e9b,0.0,0,0,0.0,VSSAudit Security Event Source Registration,informational
+5471,3037d961-21e9-4732-b27a-637bcc7bf539,0.40326130390167236,0,0,0.021982131525874138,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5481,333cdbe8-27bb-4246-bf82-b41a0dca4b70,0.0,0,0,0.0,Suspicious Volume Shadow Copy VSS_PS.dll Load,high
+5544,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,0.45934024453163147,0,0,0.021335696801543236,Suspicious SYSTEM User Process Creation,high
+522,7047d730-036f-4f40-b9d8-1c63e36d5e62,0.5900969505310059,1,1,0.017403418198227882,Potential Binary Or Script Dropper Via PowerShell,medium
+522,81bcb81b-5b1f-474b-b373-52c871aaa7b1,0.0,1,1,0.0,Stop Windows Service Via Sc.EXE,low
+522,df6ecb8b-7822-4f4b-b412-08f524b4576c,-0.012720842845737934,1,1,-0.018964504823088646,Creation Of Non-Existent System DLL,medium
+553,df6ecb8b-7822-4f4b-b412-08f524b4576c,-0.06148447096347809,0,1,-0.018964504823088646,Creation Of Non-Existent System DLL,medium
+564,81bcb81b-5b1f-474b-b373-52c871aaa7b1,0.0,1,1,0.0,Stop Windows Service Via Sc.EXE,low
+572,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.383366584777832,1,1,0.0335257351398468,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+572,1027d292-dd87-4a1a-8701-2abe04d7783c,0.9784491062164307,1,1,0.02710331417620182,PSScriptPolicyTest Creation By Uncommon Process,medium
+572,58cb02d5-78ce-4692-b3e1-dce850aae41a,1.437174677848816,1,1,0.03497691825032234,Alternate PowerShell Hosts Pipe,medium
+572,6b98b92b-4f00-4f62-b4fe-4d1920215771,-0.1274724304676056,1,1,-0.01570439524948597,Potential DLL Sideloading Of Non-Existent DLLs From System Folders,high
+572,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.6086581945419312,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+572,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,-0.20746135711669922,1,1,-0.016941197216510773,Windows Binaries Write Suspicious Extensions,high
+1055,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,0.5210583806037903,1,1,0.016308501362800598,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+1073,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,0.5584837794303894,1,1,0.016308501362800598,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+1076,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,0.6598570346832275,1,1,0.016308501362800598,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+1091,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.12415935844182968,1,1,0.020184410735964775,Potentially Suspicious AccessMask Requested From LSASS,medium
+1091,502b42de-4306-40b4-9596-6f590c81f073,0.15457366406917572,1,1,0.02868184633553028,Local Accounts Discovery,low
+1091,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.034391533583402634,1,1,0.021034518256783485,LSASS Access From Non System Account,medium
+1109,502b42de-4306-40b4-9596-6f590c81f073,0.12228429317474365,1,1,0.02868184633553028,Local Accounts Discovery,low
+1265,178e615d-e666-498b-9630-9ed363038101,-0.8466152548789978,0,1,-0.06112794950604439,Elevated System Shell Spawned From Uncommon Parent Location,medium
+1321,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.21043874323368073,0,1,-0.002501647686585784,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1321,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.6822357177734375,0,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1335,178e615d-e666-498b-9630-9ed363038101,-1.4149235486984253,0,1,-0.06112794950604439,Elevated System Shell Spawned From Uncommon Parent Location,medium
+1343,85b88e05-dadc-430b-8a9e-53ff1cd30aae,-0.1920701116323471,0,1,-0.014475659467279911,Potentially Suspicious Desktop Background Change Via Registry,medium
+1343,96f697b0-b499-4e5d-9908-a67bec11cdb6,-0.1920701116323471,0,1,-0.014475659467279911,Removal of Potential COM Hijacking Registry Keys,medium
+1358,96f697b0-b499-4e5d-9908-a67bec11cdb6,-0.15941929817199707,0,1,-0.014475659467279911,Removal of Potential COM Hijacking Registry Keys,medium
+1373,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.28561049699783325,0,1,-0.002501647686585784,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1373,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.40903544425964355,0,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1376,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.27427852153778076,1,1,-0.002501647686585784,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1376,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.43534716963768005,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1376,c86133ad-4725-4bd0-8170-210788e0a7ba,0.5978573560714722,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+1376,f4bbd493-b796-416e-bbf2-121235348529,1.1820690631866455,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+1376,fb843269-508c-4b76-8b8d-88679db22ce7,0.7682625651359558,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+1378,502b42de-4306-40b4-9596-6f590c81f073,0.3446460962295532,1,1,0.02868184633553028,Local Accounts Discovery,low
+1378,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.2158050686120987,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1378,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.55744868516922,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+1378,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.27768203616142273,1,1,0.01484749186784029,Suspicious PowerShell Invocations - Specific,high
+1378,c86133ad-4725-4bd0-8170-210788e0a7ba,0.18235993385314941,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+1378,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.27768203616142273,1,1,0.01484749186784029,AMSI Bypass Pattern Assembly GetType,high
+1378,f4bbd493-b796-416e-bbf2-121235348529,0.706898033618927,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+1378,fb843269-508c-4b76-8b8d-88679db22ce7,0.3586769998073578,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+1400,502b42de-4306-40b4-9596-6f590c81f073,0.18423433601856232,1,1,0.02868184633553028,Local Accounts Discovery,low
+1401,c539afac-c12a-46ed-b1bd-5a5567c9f045,0.22334106266498566,0,1,0.008827758952975273,Potential Remote PowerShell Session Initiated,high
+1415,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,4.351989269256592,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+1422,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,1,1,0.0,Suspicious Processes Spawned by WinRM,high
+1422,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,2.698284387588501,1,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+1422,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.9595630764961243,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1422,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.5278654098510742,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+1422,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,1.4331830739974976,1,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+1422,c86133ad-4725-4bd0-8170-210788e0a7ba,1.6454663276672363,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+1422,f4bbd493-b796-416e-bbf2-121235348529,2.200617790222168,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+1422,fb843269-508c-4b76-8b8d-88679db22ce7,1.7578750848770142,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+1427,3037d961-21e9-4732-b27a-637bcc7bf539,-0.12354183197021484,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+1427,502b42de-4306-40b4-9596-6f590c81f073,0.16033221781253815,1,1,0.02868184633553028,Local Accounts Discovery,low
+1427,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,1,1,0.0,Suspicious Processes Spawned by WinRM,high
+1427,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,-1.3008795976638794,1,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+1427,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.08533082157373428,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1427,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.3729294538497925,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+1427,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.23554997146129608,1,1,0.01484749186784029,Suspicious PowerShell Invocations - Specific,high
+1427,c86133ad-4725-4bd0-8170-210788e0a7ba,-0.03150990232825279,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+1427,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.23554997146129608,1,1,0.01484749186784029,AMSI Bypass Pattern Assembly GetType,high
+1427,f4bbd493-b796-416e-bbf2-121235348529,0.4373697340488434,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+1427,fb843269-508c-4b76-8b8d-88679db22ce7,0.1406751126050949,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+1428,3037d961-21e9-4732-b27a-637bcc7bf539,-0.030366739258170128,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+1433,502b42de-4306-40b4-9596-6f590c81f073,0.1307816058397293,1,1,0.02868184633553028,Local Accounts Discovery,low
+1465,d21374ff-f574-44a7-9998-4a8c8bf33d7d,0.9986725449562073,0,1,0.028128111734986305,WmiPrvSE Spawned A Process,medium
+1469,3037d961-21e9-4732-b27a-637bcc7bf539,-0.06701871007680893,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+1469,d21374ff-f574-44a7-9998-4a8c8bf33d7d,0.5706894397735596,0,1,0.028128111734986305,WmiPrvSE Spawned A Process,medium
+1470,3037d961-21e9-4732-b27a-637bcc7bf539,0.02438155747950077,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+1471,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.9288498759269714,1,1,0.0335257351398468,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+1471,1027d292-dd87-4a1a-8701-2abe04d7783c,0.8518975377082825,1,1,0.02710331417620182,PSScriptPolicyTest Creation By Uncommon Process,medium
+1471,58cb02d5-78ce-4692-b3e1-dce850aae41a,1.0556657314300537,1,1,0.03497691825032234,Alternate PowerShell Hosts Pipe,medium
+1471,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.6958849430084229,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1471,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.0004156827926636,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+1471,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.7851095199584961,1,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+1471,c86133ad-4725-4bd0-8170-210788e0a7ba,0.6988514065742493,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+1471,dcaa3f04-70c3-427a-80b4-b870d73c94c4,0.21013392508029938,1,1,0.006091562565416098,Dynamic .NET Compilation Via Csc.EXE,medium
+1471,e4a74e34-ecde-4aab-b2fb-9112dd01aed0,0.04467208310961723,1,1,0.002099535660818219,Dynamic CSharp Compile Artefact,low
+1471,f4bbd493-b796-416e-bbf2-121235348529,1.154681921005249,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+1471,fb843269-508c-4b76-8b8d-88679db22ce7,0.8760313987731934,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+1474,dcaa3f04-70c3-427a-80b4-b870d73c94c4,0.20851071178913116,0,1,0.006091562565416098,Dynamic .NET Compilation Via Csc.EXE,medium
+1479,dcaa3f04-70c3-427a-80b4-b870d73c94c4,0.21232789754867554,0,1,0.006091562565416098,Dynamic .NET Compilation Via Csc.EXE,medium
+1481,502b42de-4306-40b4-9596-6f590c81f073,0.694586455821991,1,1,0.02868184633553028,Local Accounts Discovery,low
+1481,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.4423162639141083,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+1481,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.8465909361839294,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+1481,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.34108784794807434,1,1,0.01484749186784029,Suspicious PowerShell Invocations - Specific,high
+1481,c86133ad-4725-4bd0-8170-210788e0a7ba,0.5545336604118347,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+1481,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.34108784794807434,1,1,0.01484749186784029,AMSI Bypass Pattern Assembly GetType,high
+1481,f4bbd493-b796-416e-bbf2-121235348529,1.138153076171875,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+1481,fb843269-508c-4b76-8b8d-88679db22ce7,0.726972758769989,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+1483,502b42de-4306-40b4-9596-6f590c81f073,0.13044781982898712,1,1,0.02868184633553028,Local Accounts Discovery,low
+1566,7d0d0329-0ef1-4e84-a9f5-49500f9d7c6c,0.30921998620033264,1,1,0.010410300455987453,Malicious PowerShell Commandlets - PoshModule,high
+1845,5ef9853e-4d0e-4a70-846f-a9ca37d876da,-0.15323810279369354,1,1,-0.00112962257117033,Potential Credential Dumping Activity Via LSASS,medium
+1845,69ca12af-119d-44ed-b50f-a47af0ebc364,0.0,1,1,0.0,LSASS Process Memory Dump Creation Via Taskmgr.EXE,high
+1845,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.7262317538261414,1,1,0.021034518256783485,LSASS Access From Non System Account,medium
+1845,a5a2d357-1ab8-4675-a967-ef9990a59391,0.0,1,1,0.0,LSASS Process Memory Dump Files,high
+2550,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.13046401739120483,1,1,0.020184410735964775,Potentially Suspicious AccessMask Requested From LSASS,medium
+2550,502b42de-4306-40b4-9596-6f590c81f073,0.16444717347621918,1,1,0.02868184633553028,Local Accounts Discovery,low
+2550,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.2500979006290436,1,1,-0.00112962257117033,Potential Credential Dumping Activity Via LSASS,medium
+2550,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.04120936617255211,1,1,0.021034518256783485,LSASS Access From Non System Account,medium
+2560,502b42de-4306-40b4-9596-6f590c81f073,0.12191641330718994,1,1,0.02868184633553028,Local Accounts Discovery,low
+2567,aa1697b7-d611-4f9a-9cb2-5125b4ccfd5c,0.0,0,1,0.0,Password Dumper Activity on LSASS,high
+2602,152f3630-77c1-4284-bcc0-4cc68ab2f6e7,0.0,1,1,0.0,Shell Open Registry Keys Manipulation,high
+2602,46dd5308-4572-4d12-aa43-8938f0184d4f,0.0,1,1,0.0,Bypass UAC Using DelegateExecute,high
+2602,502b42de-4306-40b4-9596-6f590c81f073,0.13823188841342926,1,1,0.02868184633553028,Local Accounts Discovery,low
+2602,96f697b0-b499-4e5d-9908-a67bec11cdb6,-0.07034066319465637,1,1,-0.014475659467279911,Removal of Potential COM Hijacking Registry Keys,medium
+2602,bd8b828d-0dca-48e1-8a63-8a58ecf2644f,0.0,1,1,0.0,Group Membership Reconnaissance Via Whoami.EXE,medium
+2612,502b42de-4306-40b4-9596-6f590c81f073,0.18716494739055634,1,1,0.02868184633553028,Local Accounts Discovery,low
+2612,bd8b828d-0dca-48e1-8a63-8a58ecf2644f,0.0,1,1,0.0,Group Membership Reconnaissance Via Whoami.EXE,medium
+2617,502b42de-4306-40b4-9596-6f590c81f073,0.1870853155851364,1,1,0.02868184633553028,Local Accounts Discovery,low
+2617,bd8b828d-0dca-48e1-8a63-8a58ecf2644f,0.0,1,1,0.0,Group Membership Reconnaissance Via Whoami.EXE,medium
+2630,3268b746-88d8-4cd3-bffc-30077d02c787,0.0,1,1,0.0,HackTool - Empire PowerShell UAC Bypass,critical
+2630,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.09380108118057251,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+2630,7f741dcf-fc22-4759-87b4-9ae8376676a2,0.0,1,1,0.0,Bypass UAC via Fodhelper.exe,high
+2630,f4bbd493-b796-416e-bbf2-121235348529,0.43960174918174744,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+2630,fb843269-508c-4b76-8b8d-88679db22ce7,0.1507345587015152,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+2633,3037d961-21e9-4732-b27a-637bcc7bf539,-0.15037520229816437,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2633,3268b746-88d8-4cd3-bffc-30077d02c787,0.0,1,1,0.0,HackTool - Empire PowerShell UAC Bypass,critical
+2633,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.06634614616632462,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+2633,7f741dcf-fc22-4759-87b4-9ae8376676a2,0.0,1,1,0.0,Bypass UAC via Fodhelper.exe,high
+2633,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.34654173254966736,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+2633,bbb80e91-5746-4fbe-8898-122e2cafdbf4,0.26561084389686584,1,1,0.006708215922117233,Suspicious PowerShell Invocations - Generic - PowerShell Module,high
+2633,c86133ad-4725-4bd0-8170-210788e0a7ba,-0.05599505826830864,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+2633,ed965133-513f-41d9-a441-e38076a0798f,0.0,1,1,0.0,Suspicious PowerShell Invocations - Generic,high
+2633,f4bbd493-b796-416e-bbf2-121235348529,0.4066917896270752,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+2633,fb843269-508c-4b76-8b8d-88679db22ce7,0.11518073081970215,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+2634,3037d961-21e9-4732-b27a-637bcc7bf539,-0.049433231353759766,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2637,502b42de-4306-40b4-9596-6f590c81f073,0.11983493715524673,1,1,0.02868184633553028,Local Accounts Discovery,low
+2637,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.05963413044810295,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+2637,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.3257679045200348,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+2637,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.2136543244123459,1,1,0.01484749186784029,Suspicious PowerShell Invocations - Specific,high
+2637,bbb80e91-5746-4fbe-8898-122e2cafdbf4,0.266430139541626,1,1,0.006708215922117233,Suspicious PowerShell Invocations - Generic - PowerShell Module,high
+2637,c86133ad-4725-4bd0-8170-210788e0a7ba,-0.07607104629278183,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+2637,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.2136543244123459,1,1,0.01484749186784029,AMSI Bypass Pattern Assembly GetType,high
+2637,f4bbd493-b796-416e-bbf2-121235348529,0.3807038366794586,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+2637,fb843269-508c-4b76-8b8d-88679db22ce7,0.09396139532327652,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+2667,502b42de-4306-40b4-9596-6f590c81f073,0.13077406585216522,1,1,0.02868184633553028,Local Accounts Discovery,low
+2974,692f0bec-83ba-4d04-af7e-e884a96059b6,0.2377854436635971,1,1,0.015824971720576286,Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium
+2974,79f4ede3-402e-41c8-bc3e-ebbf5f162581,1.0700639486312866,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+2974,c86133ad-4725-4bd0-8170-210788e0a7ba,1.5409377813339233,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+2974,d21374ff-f574-44a7-9998-4a8c8bf33d7d,1.1091936826705933,1,1,0.028128111734986305,WmiPrvSE Spawned A Process,medium
+2974,f4bbd493-b796-416e-bbf2-121235348529,2.112471580505371,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+2974,fb843269-508c-4b76-8b8d-88679db22ce7,1.6873689889907837,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+2977,3037d961-21e9-4732-b27a-637bcc7bf539,-0.13484227657318115,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2977,502b42de-4306-40b4-9596-6f590c81f073,0.15067477524280548,1,1,0.02868184633553028,Local Accounts Discovery,low
+2977,692f0bec-83ba-4d04-af7e-e884a96059b6,-0.19876892864704132,1,1,0.015824971720576286,Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium
+2977,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.07763946056365967,1,1,0.023295609280467033,HackTool - Empire PowerShell Launch Parameters,high
+2977,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.36166977882385254,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+2977,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.23011112213134766,1,1,0.01484749186784029,Suspicious PowerShell Invocations - Specific,high
+2977,c86133ad-4725-4bd0-8170-210788e0a7ba,-0.04212024435400963,1,1,0.03775504603981972,Net WebClient Casing Anomalies,high
+2977,d21374ff-f574-44a7-9998-4a8c8bf33d7d,0.5546236634254456,1,1,0.028128111734986305,WmiPrvSE Spawned A Process,medium
+2977,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.23011112213134766,1,1,0.01484749186784029,AMSI Bypass Pattern Assembly GetType,high
+2977,f4bbd493-b796-416e-bbf2-121235348529,0.42646822333335876,1,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+2977,fb843269-508c-4b76-8b8d-88679db22ce7,0.13001583516597748,1,1,0.040277622640132904,Suspicious Execution of Powershell with Base64,medium
+2978,3037d961-21e9-4732-b27a-637bcc7bf539,-0.03773295879364014,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2990,502b42de-4306-40b4-9596-6f590c81f073,0.1297331601381302,1,1,0.02868184633553028,Local Accounts Discovery,low
+3803,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.13601388037204742,1,1,0.020184410735964775,Potentially Suspicious AccessMask Requested From LSASS,medium
+3803,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.22421090304851532,1,1,-0.00112962257117033,Potential Credential Dumping Activity Via LSASS,medium
+3803,646ea171-dded-4578-8a4d-65e9822892e3,0.0,1,1,0.0,Process Memory Dump Via Comsvcs.DLL,high
+3803,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.04584110155701637,1,1,0.021034518256783485,LSASS Access From Non System Account,medium
+3803,a49fa4d5-11db-418c-8473-1e014a8dd462,0.0,1,1,0.0,Lsass Memory Dump via Comsvcs DLL,high
+3803,a5a2d357-1ab8-4675-a967-ef9990a59391,0.0,1,1,0.0,LSASS Process Memory Dump Files,high
+3803,e593cf51-88db-4ee1-b920-37e89012a3c9,0.0,1,1,0.0,Potentially Suspicious Rundll32 Activity,medium
+3803,ffa6861c-4461-4f59-8a41-578c39f3f23e,0.0,1,1,0.0,LSASS Dump Keyword In CommandLine,high
+3804,646ea171-dded-4578-8a4d-65e9822892e3,0.0,1,1,0.0,Process Memory Dump Via Comsvcs.DLL,high
+3804,e593cf51-88db-4ee1-b920-37e89012a3c9,0.0,1,1,0.0,Potentially Suspicious Rundll32 Activity,medium
+3804,ffa6861c-4461-4f59-8a41-578c39f3f23e,0.0,1,1,0.0,LSASS Dump Keyword In CommandLine,high
+3845,730fc21b-eaff-474b-ad23-90fd265d4988,0.0,1,1,0.0,Psexec Execution,medium
+3845,7cccd811-7ae9-4ebe-9afd-cb5c406b824b,0.0,1,1,0.0,Potential Execution of Sysinternals Tools,low
+3846,259e5a6a-b8d2-4c38-86e2-26c5e651361d,0.0,1,1,0.0,PsExec Service File Creation,low
+3846,25ffa65d-76d8-4da5-a832-3f2b0136e133,0.0,1,1,0.0,PUA - Sysinternal Tool Execution - Registry,low
+3846,730fc21b-eaff-474b-ad23-90fd265d4988,0.0,1,1,0.0,Psexec Execution,medium
+3846,7cccd811-7ae9-4ebe-9afd-cb5c406b824b,0.0,1,1,0.0,Potential Execution of Sysinternals Tools,low
+3846,c7da8edc-49ae-45a2-9e61-9fd860e4e73d,0.0,1,1,0.0,PUA - Sysinternals Tools Execution - Registry,medium
+3847,fdfcbd78-48f1-4a4b-90ac-d82241e368c5,0.0,0,1,0.0,PsExec Service Execution,medium
+3848,7c0dcd3d-acf8-4f71-9570-f448b0034f94,0.0,1,1,0.0,PsExec Service Child Process Execution as LOCAL SYSTEM,high
+3848,fd877b94-9bb5-4191-bb25-d79cbd93c167,0.16668350994586945,1,1,0.019596226513385773,Dumping of Sensitive Hives Via Reg.EXE,high
+3848,fdfcbd78-48f1-4a4b-90ac-d82241e368c5,0.0,1,1,0.0,PsExec Service Execution,medium
+3850,7c0dcd3d-acf8-4f71-9570-f448b0034f94,0.0,1,1,0.0,PsExec Service Child Process Execution as LOCAL SYSTEM,high
+3850,fd877b94-9bb5-4191-bb25-d79cbd93c167,0.4224425256252289,1,1,0.019596226513385773,Dumping of Sensitive Hives Via Reg.EXE,high
+4113,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.3166392743587494,0,1,-0.024354614317417145,Password Policy Enumerated,medium
+4116,ff23ffbc-3378-435e-992f-0624dcf93ab4,0.47618868947029114,1,1,0.013075083494186401,HackTool - PurpleSharp Execution,critical
+4117,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.6250753998756409,1,1,0.0335257351398468,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+4117,75bf09fa-1dd7-4d18-9af9-dd9e492562eb,0.4375666081905365,1,1,0.02052449621260166,ADSI-Cache File Creation By Uncommon Tool,medium
+4117,a21bcd7e-38ec-49ad-b69a-9ea17e69509e,0.16553626954555511,1,1,0.008727178908884525,DNS Server Discovery Via LDAP Query,low
+4117,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.4606778919696808,1,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+4117,c539afac-c12a-46ed-b1bd-5a5567c9f045,0.20096661150455475,1,1,0.008827758952975273,Potential Remote PowerShell Session Initiated,high
+4117,f88e112a-21aa-44bd-9b01-6ee2a2bbbed1,0.0,1,1,0.0,Failed Logon From Public IP,medium
+4117,ff23ffbc-3378-435e-992f-0624dcf93ab4,0.5039284825325012,1,1,0.013075083494186401,HackTool - PurpleSharp Execution,critical
+4122,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,4.341979026794434,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4123,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.3842161893844604,0,1,0.0335257351398468,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+4123,1027d292-dd87-4a1a-8701-2abe04d7783c,0.982189953327179,0,1,0.02710331417620182,PSScriptPolicyTest Creation By Uncommon Process,medium
+4123,64e8e417-c19a-475a-8d19-98ea705394cc,-1.5089186429977417,0,1,-0.0443708710372448,Alternate PowerShell Hosts - PowerShell Module,medium
+4123,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.6244440078735352,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4123,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,1.5755311250686646,0,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+4123,bbb9495b-58fc-4016-b9df-9a3a1b67ca82,-1.2598780393600464,0,1,-0.04778508469462395,Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy,low
+4134,13acf386-b8c6-4fe0-9a6e-c4756b974698,-0.07612315565347672,0,1,-0.016234643757343292,Remote PowerShell Sessions Network Connections (WinRM),high
+4136,13acf386-b8c6-4fe0-9a6e-c4756b974698,-0.07545686513185501,0,1,-0.016234643757343292,Remote PowerShell Sessions Network Connections (WinRM),high
+4138,13acf386-b8c6-4fe0-9a6e-c4756b974698,-0.07589665055274963,0,1,-0.016234643757343292,Remote PowerShell Sessions Network Connections (WinRM),high
+4141,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,4.353527545928955,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4150,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,4.350027084350586,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4164,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,0,1,0.0,Suspicious Processes Spawned by WinRM,high
+4164,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,3.456159830093384,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4164,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.6016923189163208,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4164,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,1.535742163658142,0,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+4164,f4bbd493-b796-416e-bbf2-121235348529,2.3701188564300537,0,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+4166,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,0,1,0.0,Suspicious Processes Spawned by WinRM,high
+4166,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,3.454179525375366,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4166,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.594922423362732,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4166,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,1.5303360223770142,0,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+4166,f4bbd493-b796-416e-bbf2-121235348529,2.3626136779785156,0,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+4169,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,0,1,0.0,Suspicious Processes Spawned by WinRM,high
+4169,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,3.5880794525146484,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4169,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.6236896514892578,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4169,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,1.558847427368164,0,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+4169,f4bbd493-b796-416e-bbf2-121235348529,2.3875272274017334,0,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+4175,3037d961-21e9-4732-b27a-637bcc7bf539,0.08631587028503418,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4175,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,0,1,0.0,Suspicious Processes Spawned by WinRM,high
+4175,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,-0.9041237235069275,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4175,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.5400084853172302,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4175,d88d0ab2-e696-4d40-a2ed-9790064e66b3,0.0,0,1,0.0,Modification of IE Registry Settings,low
+4175,f4bbd493-b796-416e-bbf2-121235348529,0.6228381991386414,0,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+4176,3037d961-21e9-4732-b27a-637bcc7bf539,-0.03645884990692139,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4177,3037d961-21e9-4732-b27a-637bcc7bf539,0.167908176779747,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4177,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,0,1,0.0,Suspicious Processes Spawned by WinRM,high
+4177,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,-0.7544748187065125,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4177,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.605809211730957,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4177,d88d0ab2-e696-4d40-a2ed-9790064e66b3,0.0,0,1,0.0,Modification of IE Registry Settings,low
+4177,f4bbd493-b796-416e-bbf2-121235348529,0.7178285121917725,0,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+4178,3037d961-21e9-4732-b27a-637bcc7bf539,-0.03190946578979492,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4183,3037d961-21e9-4732-b27a-637bcc7bf539,0.017698049545288086,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4183,5cc2cda8-f261-4d88-a2de-e9e193c86716,0.0,0,1,0.0,Suspicious Processes Spawned by WinRM,high
+4183,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,-1.0163955688476562,0,1,0.05912109091877937,Remote PowerShell Session Host Process (WinRM),medium
+4183,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.4918346703052521,0,1,0.03848882392048836,New PowerShell Instance Created,informational
+4183,d88d0ab2-e696-4d40-a2ed-9790064e66b3,0.0,0,1,0.0,Modification of IE Registry Settings,low
+4183,f4bbd493-b796-416e-bbf2-121235348529,0.5777865052223206,0,1,0.0506683848798275,Non Interactive PowerShell Process Spawned,low
+4188,3037d961-21e9-4732-b27a-637bcc7bf539,-0.04513116553425789,0,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4479,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4480,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4480,3037d961-21e9-4732-b27a-637bcc7bf539,0.3438998758792877,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4481,3037d961-21e9-4732-b27a-637bcc7bf539,1.2255754470825195,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4482,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4482,3037d961-21e9-4732-b27a-637bcc7bf539,0.3598700761795044,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4483,3037d961-21e9-4732-b27a-637bcc7bf539,1.2255754470825195,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4484,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4484,3037d961-21e9-4732-b27a-637bcc7bf539,0.3810770511627197,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4485,3037d961-21e9-4732-b27a-637bcc7bf539,1.2255754470825195,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4486,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4486,3037d961-21e9-4732-b27a-637bcc7bf539,0.32166925072669983,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4487,3037d961-21e9-4732-b27a-637bcc7bf539,1.2255754470825195,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4488,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4488,3037d961-21e9-4732-b27a-637bcc7bf539,0.3410075008869171,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4489,3037d961-21e9-4732-b27a-637bcc7bf539,1.2255752086639404,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4490,0a13e132-651d-11eb-ae93-0242ac130002,0.0,1,1,0.0,Audit Policy Tampering Via Auditpol,high
+4490,3037d961-21e9-4732-b27a-637bcc7bf539,0.6934798359870911,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4497,db809f10-56ce-4420-8c86-d6a7d793c79c,-0.12276935577392578,0,1,-0.015075907111167908,Potential Defense Evasion Via Raw Disk Access By Uncommon Tools,low
+4511,3037d961-21e9-4732-b27a-637bcc7bf539,1.1818617582321167,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4700,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.9603344798088074,1,1,0.0335257351398468,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+4700,1027d292-dd87-4a1a-8701-2abe04d7783c,0.7118224501609802,1,1,0.02710331417620182,PSScriptPolicyTest Creation By Uncommon Process,medium
+4700,58cb02d5-78ce-4692-b3e1-dce850aae41a,0.8468659520149231,1,1,0.03497691825032234,Alternate PowerShell Hosts Pipe,medium
+4700,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.8841485977172852,1,1,0.03848882392048836,New PowerShell Instance Created,informational
+4700,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.7408073544502258,1,1,0.03546634316444397,Suspicious WSMAN Provider Image Loads,medium
+4726,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.36029210686683655,0,1,-0.025801263749599457,New Application in AppCompat,informational
+4763,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.360286146402359,0,1,-0.025801263749599457,New Application in AppCompat,informational
+4780,3037d961-21e9-4732-b27a-637bcc7bf539,-0.04802747443318367,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4802,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.36064139008522034,0,1,-0.025801263749599457,New Application in AppCompat,informational
+4807,3037d961-21e9-4732-b27a-637bcc7bf539,0.05668894574046135,1,1,0.02850504219532013,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+55,502b42de-4306-40b4-9596-6f590c81f073,1.6454445123672485,1,2,0.03820862993597984,Local Accounts Discovery,low
+64,502b42de-4306-40b4-9596-6f590c81f073,1.693226933479309,1,2,0.03820862993597984,Local Accounts Discovery,low
+620,bbb80e91-5746-4fbe-8898-122e2cafdbf4,0.22224850952625275,1,2,0.005798762198537588,Suspicious PowerShell Invocations - Generic - PowerShell Module,high
+640,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.5923075675964355,0,2,-0.0219995379447937,Password Policy Enumerated,medium
+717,178e615d-e666-498b-9630-9ed363038101,-0.7708684802055359,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+717,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.7189133763313293,0,2,0.021680103614926338,Potentially Suspicious AccessMask Requested From LSASS,medium
+722,178e615d-e666-498b-9630-9ed363038101,-1.0908197164535522,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+726,db809f10-56ce-4420-8c86-d6a7d793c79c,-0.24636368453502655,0,2,-0.009608847089111805,Potential Defense Evasion Via Raw Disk Access By Uncommon Tools,low
+767,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.357554167509079,0,2,0.014002296142280102,Potential Credential Dumping Activity Via LSASS,medium
+785,259a9cdf-c4dd-4fa2-b243-2269e5ab18a2,-0.14735625684261322,0,2,-0.011228710412979126,External Remote RDP Logon from Public IP,medium
+821,d29ada0f-af45-4f27-8f32-f7b77c3dbc4e,0.0,0,2,0.0,HackTool - SysmonEnte Execution,high
+822,d3c3861d-c504-4c77-ba55-224ba82d0118,-0.398702472448349,0,2,-0.018973402678966522,New Network Trace Capture Started Via Netsh.EXE,medium
+830,a982fc9c-6333-4ffb-a51d-addb04e8b529,0.0,0,2,0.0,Windows Defender Exclusions Added - Registry,medium
+831,178e615d-e666-498b-9630-9ed363038101,-0.5913974642753601,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+839,1027d292-dd87-4a1a-8701-2abe04d7783c,1.1287404298782349,0,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+839,58cb02d5-78ce-4692-b3e1-dce850aae41a,1.3589245080947876,0,2,0.02860695868730545,Alternate PowerShell Hosts Pipe,medium
+839,64e8e417-c19a-475a-8d19-98ea705394cc,-1.2086025476455688,0,2,-0.0342785120010376,Alternate PowerShell Hosts - PowerShell Module,medium
+839,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.0060473680496216,0,2,0.021793371066451073,New PowerShell Instance Created,informational
+839,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.7054522633552551,0,2,0.016786441206932068,Suspicious WSMAN Provider Image Loads,medium
+843,05936ce2-ee05-4dae-9d03-9a391cf2d2c6,0.0,1,2,0.0,WMI Persistence - Command Line Event Consumer,high
+843,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-0.3437398672103882,1,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+843,5af54681-df95-4c26-854f-2565e13cfab0,0.0,1,2,0.0,Successful Account Login Via WMI,low
+843,692f0bec-83ba-4d04-af7e-e884a96059b6,0.147221639752388,1,2,0.009485063143074512,Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium
+843,c86133ad-4725-4bd0-8170-210788e0a7ba,0.4861862361431122,1,2,0.022117406129837036,Net WebClient Casing Anomalies,high
+843,f4bbd493-b796-416e-bbf2-121235348529,0.08816494792699814,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+843,fb843269-508c-4b76-8b8d-88679db22ce7,0.4646192491054535,1,2,0.02384643442928791,Suspicious Execution of Powershell with Base64,medium
+847,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.3041079044342041,0,2,0.014002296142280102,Potential Credential Dumping Activity Via LSASS,medium
+860,d3c3861d-c504-4c77-ba55-224ba82d0118,-0.4897667169570923,0,2,-0.018973402678966522,New Network Trace Capture Started Via Netsh.EXE,medium
+899,178e615d-e666-498b-9630-9ed363038101,-0.7919044494628906,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+899,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.7309198379516602,0,2,0.021680103614926338,Potentially Suspicious AccessMask Requested From LSASS,medium
+940,178e615d-e666-498b-9630-9ed363038101,-1.12833571434021,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+942,178e615d-e666-498b-9630-9ed363038101,-1.1085115671157837,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+945,178e615d-e666-498b-9630-9ed363038101,-1.0715131759643555,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+951,d29ada0f-af45-4f27-8f32-f7b77c3dbc4e,0.0,0,2,0.0,HackTool - SysmonEnte Execution,high
+970,178e615d-e666-498b-9630-9ed363038101,-1.0917185544967651,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+981,85b88e05-dadc-430b-8a9e-53ff1cd30aae,-0.15796087682247162,0,2,-0.0060038180090487,Potentially Suspicious Desktop Background Change Via Registry,medium
+981,96f697b0-b499-4e5d-9908-a67bec11cdb6,-0.02032420039176941,0,2,-0.004500301089137793,Removal of Potential COM Hijacking Registry Keys,medium
+1001,178e615d-e666-498b-9630-9ed363038101,-0.7710364460945129,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+1001,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.7186117172241211,0,2,0.021680103614926338,Potentially Suspicious AccessMask Requested From LSASS,medium
+1004,178e615d-e666-498b-9630-9ed363038101,-1.0895088911056519,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+1007,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-1.229183316230774,1,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1007,502b42de-4306-40b4-9596-6f590c81f073,1.766763687133789,1,2,0.03820862993597984,Local Accounts Discovery,low
+1007,692f0bec-83ba-4d04-af7e-e884a96059b6,0.34551605582237244,1,2,0.009485063143074512,Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium
+1007,79ce34ca-af29-4d0e-b832-fc1b377020db,0.8274711966514587,1,2,0.02068357728421688,Whoami.EXE Execution From Privileged Process,high
+1007,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.2497110366821289,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+1007,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.47127318382263184,1,2,0.010748800821602345,Suspicious PowerShell Invocations - Specific,high
+1007,bbb80e91-5746-4fbe-8898-122e2cafdbf4,0.24438989162445068,1,2,0.005798762198537588,Suspicious PowerShell Invocations - Generic - PowerShell Module,high
+1007,c86133ad-4725-4bd0-8170-210788e0a7ba,0.9209304451942444,1,2,0.022117406129837036,Net WebClient Casing Anomalies,high
+1007,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.47127318382263184,1,2,0.010748800821602345,AMSI Bypass Pattern Assembly GetType,high
+1007,f4bbd493-b796-416e-bbf2-121235348529,0.3374987840652466,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+1007,fb843269-508c-4b76-8b8d-88679db22ce7,1.060583233833313,1,2,0.02384643442928791,Suspicious Execution of Powershell with Base64,medium
+1010,502b42de-4306-40b4-9596-6f590c81f073,1.7359522581100464,1,2,0.03820862993597984,Local Accounts Discovery,low
+1010,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7914283275604248,1,2,0.02068357728421688,Whoami.EXE Execution From Privileged Process,high
+1011,a1a144b7-5c9b-4853-a559-2172be8d4a03,0.6237561106681824,1,2,0.011055096052587032,Remote Thread Creation In Uncommon Target Image,medium
+1033,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.0836237668991089,1,2,0.024853495880961418,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+1033,1027d292-dd87-4a1a-8701-2abe04d7783c,1.0143617391586304,1,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+1033,58cb02d5-78ce-4692-b3e1-dce850aae41a,1.2329400777816772,1,2,0.02860695868730545,Alternate PowerShell Hosts Pipe,medium
+1033,64e8e417-c19a-475a-8d19-98ea705394cc,-1.136562705039978,1,2,-0.0342785120010376,Alternate PowerShell Hosts - PowerShell Module,medium
+1033,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.8529708981513977,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+1033,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.6928615570068359,1,2,0.016786441206932068,Suspicious WSMAN Provider Image Loads,medium
+1033,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.4022211730480194,1,2,0.010748800821602345,Suspicious PowerShell Invocations - Specific,high
+1033,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.4022211730480194,1,2,0.010748800821602345,AMSI Bypass Pattern Assembly GetType,high
+1033,e81528db-fc02-45e8-8e98-4e84aba1f10b,0.1834082156419754,1,2,0.005175191909074783,Network Connection Initiated Via Notepad.EXE,high
+1144,178e615d-e666-498b-9630-9ed363038101,-0.773476779460907,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+1144,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.7184281945228577,0,2,0.021680103614926338,Potentially Suspicious AccessMask Requested From LSASS,medium
+1146,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-0.311303973197937,0,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1146,4a5f5a5e-ac01-474b-9b4e-d61298c9df1d,0.0,0,2,0.0,PowerShell as a Service in Registry,high
+1146,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,0.13294976949691772,0,2,-0.016691720113158226,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1146,61a7697c-cb79-42a8-a2ff-5f0cdfae0130,0.0,0,2,0.0,Potential CobaltStrike Service Installations - Registry,high
+1146,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.5681117177009583,0,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1146,d522eca2-2973-4391-a3e0-ef0374321dae,0.0,0,2,0.0,Abused Debug Privilege by Arbitrary Parent Processes,high
+1148,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-1.2174981832504272,0,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1148,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.5705927014350891,0,2,-0.016691720113158226,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1148,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.4809314012527466,0,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1148,d522eca2-2973-4391-a3e0-ef0374321dae,0.0,0,2,0.0,Abused Debug Privilege by Arbitrary Parent Processes,high
+1152,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-1.240519404411316,1,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1152,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.9508224129676819,1,2,-0.016691720113158226,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1152,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.1791202574968338,1,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1152,c86133ad-4725-4bd0-8170-210788e0a7ba,0.8848831653594971,1,2,0.022117406129837036,Net WebClient Casing Anomalies,high
+1152,f4bbd493-b796-416e-bbf2-121235348529,0.3186216354370117,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+1152,fb843269-508c-4b76-8b8d-88679db22ce7,1.0208762884140015,1,2,0.02384643442928791,Suspicious Execution of Powershell with Base64,medium
+1154,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-1.1890254020690918,1,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1154,502b42de-4306-40b4-9596-6f590c81f073,1.742064118385315,1,2,0.03820862993597984,Local Accounts Discovery,low
+1154,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7898322939872742,1,2,0.02068357728421688,Whoami.EXE Execution From Privileged Process,high
+1154,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.18173111975193024,1,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1154,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.24905812740325928,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+1154,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.4759872257709503,1,2,0.010748800821602345,Suspicious PowerShell Invocations - Specific,high
+1154,c86133ad-4725-4bd0-8170-210788e0a7ba,0.9186298251152039,1,2,0.022117406129837036,Net WebClient Casing Anomalies,high
+1154,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.4759872257709503,1,2,0.010748800821602345,AMSI Bypass Pattern Assembly GetType,high
+1154,f4bbd493-b796-416e-bbf2-121235348529,0.3433871269226074,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+1154,fb843269-508c-4b76-8b8d-88679db22ce7,1.055161952972412,1,2,0.02384643442928791,Suspicious Execution of Powershell with Base64,medium
+1163,178e615d-e666-498b-9630-9ed363038101,-1.0714868307113647,0,2,-0.029631182551383972,Elevated System Shell Spawned From Uncommon Parent Location,medium
+1171,502b42de-4306-40b4-9596-6f590c81f073,1.7361668348312378,1,2,0.03820862993597984,Local Accounts Discovery,low
+1171,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7917410731315613,1,2,0.02068357728421688,Whoami.EXE Execution From Privileged Process,high
+1203,13addce7-47b2-4ca0-a98f-1de964d1d669,-0.179418683052063,0,2,-0.011526618152856827,SCM Database Handle Failure,medium
+1203,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-0.7341361045837402,0,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1203,4a5f5a5e-ac01-474b-9b4e-d61298c9df1d,0.0,0,2,0.0,PowerShell as a Service in Registry,high
+1203,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.1946931928396225,0,2,-0.016691720113158226,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1203,61a7697c-cb79-42a8-a2ff-5f0cdfae0130,0.0,0,2,0.0,Potential CobaltStrike Service Installations - Registry,high
+1203,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.5932683348655701,0,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1203,d522eca2-2973-4391-a3e0-ef0374321dae,0.0,0,2,0.0,Abused Debug Privilege by Arbitrary Parent Processes,high
+1204,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-1.2077974081039429,1,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1204,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,-0.8945056796073914,1,2,-0.016691720113158226,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+1204,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.2357189655303955,1,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1204,c86133ad-4725-4bd0-8170-210788e0a7ba,0.8978962898254395,1,2,0.022117406129837036,Net WebClient Casing Anomalies,high
+1204,d522eca2-2973-4391-a3e0-ef0374321dae,0.0,1,2,0.0,Abused Debug Privilege by Arbitrary Parent Processes,high
+1204,f4bbd493-b796-416e-bbf2-121235348529,0.31885361671447754,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+1204,fb843269-508c-4b76-8b8d-88679db22ce7,1.0267335176467896,1,2,0.02384643442928791,Suspicious Execution of Powershell with Base64,medium
+1206,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,-1.2260786294937134,1,2,-0.037475425750017166,Suspicious SYSTEM User Process Creation,high
+1206,502b42de-4306-40b4-9596-6f590c81f073,1.7393184900283813,1,2,0.03820862993597984,Local Accounts Discovery,low
+1206,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7997602820396423,1,2,0.02068357728421688,Whoami.EXE Execution From Privileged Process,high
+1206,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.14070843160152435,1,2,0.011750510893762112,HackTool - Empire PowerShell Launch Parameters,high
+1206,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.16573239862918854,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+1206,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.459738165140152,1,2,0.010748800821602345,Suspicious PowerShell Invocations - Specific,high
+1206,c86133ad-4725-4bd0-8170-210788e0a7ba,0.88923579454422,1,2,0.022117406129837036,Net WebClient Casing Anomalies,high
+1206,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.459738165140152,1,2,0.010748800821602345,AMSI Bypass Pattern Assembly GetType,high
+1206,f4bbd493-b796-416e-bbf2-121235348529,0.32868483662605286,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+1206,fb843269-508c-4b76-8b8d-88679db22ce7,1.0316187143325806,1,2,0.02384643442928791,Suspicious Execution of Powershell with Base64,medium
+1223,502b42de-4306-40b4-9596-6f590c81f073,1.7353709936141968,1,2,0.03820862993597984,Local Accounts Discovery,low
+1223,79ce34ca-af29-4d0e-b832-fc1b377020db,0.7908232808113098,1,2,0.02068357728421688,Whoami.EXE Execution From Privileged Process,high
+1979,20f0ee37-5942-4e45-b7d5-c5b5db9df5cd,0.4601479470729828,1,2,0.010807260870933533,CurrentVersion Autorun Keys Modification,medium
+1979,8d85cf08-bf97-4260-ba49-986a2a65129c,0.4601479470729828,1,2,0.010807260870933533,Suspicious PowerShell In Registry Run Keys,medium
+3008,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,0.5918660163879395,1,2,0.014620780944824219,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+3008,7a02e22e-b885-4404-b38b-1ddc7e65258a,0.5021578669548035,1,2,0.012329415418207645,Suspicious Schtasks Schedule Type With High Privileges,medium
+3008,89ca78fd-b37c-4310-b3d3-81a023f83936,0.5021578669548035,1,2,0.012329415418207645,Schtasks Creation Or Modification With SYSTEM Privileges,high
+3008,92626ddd-662c-49e3-ac59-f6535f12d189,0.6084098219871521,1,2,0.015043961815536022,Scheduled Task Creation Via Schtasks.EXE,low
+3008,e32d4572-9826-4738-b651-95fa63747e8a,0.2733443081378937,1,2,0.007882528007030487,Base64 Encoded PowerShell Command Detected,high
+3008,f2c64357-b1d2-41b7-849f-34d2682c0fad,0.6084098219871521,1,2,0.015043961815536022,Suspicious Command Patterns In Scheduled Task Creation,high
+3018,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,0.5871041417121887,1,2,0.014620780944824219,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+3018,7a02e22e-b885-4404-b38b-1ddc7e65258a,0.5031077265739441,1,2,0.012329415418207645,Suspicious Schtasks Schedule Type With High Privileges,medium
+3018,89ca78fd-b37c-4310-b3d3-81a023f83936,0.5031077265739441,1,2,0.012329415418207645,Schtasks Creation Or Modification With SYSTEM Privileges,high
+3018,92626ddd-662c-49e3-ac59-f6535f12d189,0.624528169631958,1,2,0.015043961815536022,Scheduled Task Creation Via Schtasks.EXE,low
+3018,e32d4572-9826-4738-b651-95fa63747e8a,0.28215643763542175,1,2,0.007882528007030487,Base64 Encoded PowerShell Command Detected,high
+3018,f2c64357-b1d2-41b7-849f-34d2682c0fad,0.624528169631958,1,2,0.015043961815536022,Suspicious Command Patterns In Scheduled Task Creation,high
+3065,db809f10-56ce-4420-8c86-d6a7d793c79c,-0.2537361681461334,0,2,-0.009608847089111805,Potential Defense Evasion Via Raw Disk Access By Uncommon Tools,low
+3216,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.34062933921813965,0,2,0.014002296142280102,Potential Credential Dumping Activity Via LSASS,medium
+3235,259a9cdf-c4dd-4fa2-b243-2269e5ab18a2,-0.14399290084838867,0,2,-0.011228710412979126,External Remote RDP Logon from Public IP,medium
+3271,d3c3861d-c504-4c77-ba55-224ba82d0118,-0.39676812291145325,0,2,-0.018973402678966522,New Network Trace Capture Started Via Netsh.EXE,medium
+3280,20f0ee37-5942-4e45-b7d5-c5b5db9df5cd,0.06508157402276993,0,2,0.010807260870933533,CurrentVersion Autorun Keys Modification,medium
+3289,1027d292-dd87-4a1a-8701-2abe04d7783c,1.1407757997512817,0,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+3289,64e8e417-c19a-475a-8d19-98ea705394cc,-1.2252795696258545,0,2,-0.0342785120010376,Alternate PowerShell Hosts - PowerShell Module,medium
+3292,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.30591097474098206,0,2,0.014002296142280102,Potential Credential Dumping Activity Via LSASS,medium
+3311,d3c3861d-c504-4c77-ba55-224ba82d0118,-0.4629576504230499,0,2,-0.018973402678966522,New Network Trace Capture Started Via Netsh.EXE,medium
+3352,7ec2c172-dceb-4c10-92c9-87c1881b7e18,0.6074017882347107,1,2,0.01509256660938263,HackTool - Rubeus Execution,critical
+3371,7ec2c172-dceb-4c10-92c9-87c1881b7e18,0.6622231602668762,1,2,0.01509256660938263,HackTool - Rubeus Execution,critical
+3371,d0d2f720-d14f-448d-8242-51ff396a334e,0.20945774018764496,1,2,0.00563455605879426,HackTool - Generic Process Access,high
+3371,eca91c7c-9214-47b9-b4c5-cb1d7e4f2350,0.3572234809398651,1,2,0.010403471998870373,Uncommon Outbound Kerberos Connection - Security,medium
+3374,192a0330-c20b-4356-90b6-7b7049ae0b87,-0.1033809557557106,0,2,-0.004053263925015926,Successful Overpass the Hash Attempt,high
+3374,8eef149c-bd26-49f2-9e5a-9b00e3af499b,-0.1033809557557106,0,2,-0.004053263925015926,Pass the Hash Activity 2,medium
+3374,def8b624-e08f-4ae1-8612-1ba21190da6b,-0.1033809557557106,0,2,-0.004053263925015926,Outgoing Logon with New Credentials,low
+3377,3037d961-21e9-4732-b27a-637bcc7bf539,0.39335763454437256,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3379,3037d961-21e9-4732-b27a-637bcc7bf539,0.4606837034225464,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3383,e54979bd-c5f9-4d6c-967b-a04b19ac4c74,0.27152183651924133,0,2,0.010403471998870373,Uncommon Outbound Kerberos Connection,medium
+3508,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,1.1248044967651367,0,2,0.02085855044424534,Windows Binaries Write Suspicious Extensions,high
+3514,50f852e6-af22-4c78-9ede-42ef36aa3453,0.0,0,2,0.0,Potential Azure Browser SSO Abuse,low
+3535,3a9b8c1e-5b2e-4f7a-9d1c-2a7f3b6e1c55,0.0,0,2,0.0,RunMRU Registry Key Deletion - Registry,high
+3552,d223b46b-5621-4037-88fe-fda32eead684,0.0,0,2,0.0,New Root or CA or AuthRoot Certificate to Store,medium
+3557,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.5609839558601379,0,2,-0.0219995379447937,Password Policy Enumerated,medium
+3614,85b88e05-dadc-430b-8a9e-53ff1cd30aae,-0.1654675155878067,0,2,-0.0060038180090487,Potentially Suspicious Desktop Background Change Via Registry,medium
+3614,96f697b0-b499-4e5d-9908-a67bec11cdb6,-0.0029845237731933594,0,2,-0.004500301089137793,Removal of Potential COM Hijacking Registry Keys,medium
+3616,2f7979ae-f82b-45af-ac1d-2b10e93b0baa,0.0,0,2,0.0,Potential DCOM InternetExplorer.Application DLL Hijack,critical
+3661,a24e5861-c6ca-4fde-a93c-ba9256feddf0,-0.12926650047302246,0,2,0.015874864533543587,Uncommon Process Access Rights For Target Image,low
+3669,4fc0deee-0057-4998-ab31-d24e46e0aba4,0.0,0,2,0.0,Potential System DLL Sideloading From Non System Locations,high
+3669,66d31e5f-52d6-40a4-9615-002d3789a119,0.0,0,2,0.0,Remote Thread Creation By Uncommon Source Image,medium
+3669,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.8740327954292297,0,2,0.015874864533543587,Uncommon Process Access Rights For Target Image,low
+3669,f354eba5-623b-450f-b073-0b5b2773b6aa,0.0,0,2,0.0,Potential DCOM InternetExplorer.Application DLL Hijack - Image Load,critical
+3672,e81528db-fc02-45e8-8e98-4e84aba1f10b,0.17808128893375397,0,2,0.005175191909074783,Network Connection Initiated Via Notepad.EXE,high
+3680,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.3310307264328003,0,2,-0.016692234203219414,New Application in AppCompat,informational
+3877,4f73421b-5a0b-4bbf-a892-5a7fb99bea66,0.0,1,2,0.0,Mavinject Inject DLL Into Running Process,high
+3877,7047d730-036f-4f40-b9d8-1c63e36d5e62,0.7059782147407532,1,2,0.014753617346286774,Potential Binary Or Script Dropper Via PowerShell,medium
+3877,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.9419830441474915,1,2,0.015874864533543587,Uncommon Process Access Rights For Target Image,low
+3877,e6474a1b-5390-49cd-ab41-8d88655f7394,0.0,1,2,0.0,Renamed Mavinject.EXE Execution,high
+3879,4f73421b-5a0b-4bbf-a892-5a7fb99bea66,0.0,1,2,0.0,Mavinject Inject DLL Into Running Process,high
+3879,a1a144b7-5c9b-4853-a559-2172be8d4a03,0.5807121396064758,1,2,0.011055096052587032,Remote Thread Creation In Uncommon Target Image,medium
+3879,e6474a1b-5390-49cd-ab41-8d88655f7394,0.0,1,2,0.0,Renamed Mavinject.EXE Execution,high
+3889,a24e5861-c6ca-4fde-a93c-ba9256feddf0,-0.10114506632089615,0,2,0.015874864533543587,Uncommon Process Access Rights For Target Image,low
+3932,138d3531-8793-4f50-a2cd-f291b2863d78,0.0,1,2,0.0,Suspicious Service Path Modification,high
+3932,38879043-7e1e-47a9-8d46-6bec88e201df,0.0,1,2,0.0,Potential Persistence Attempt Via Existing Service Tampering,medium
+3933,138d3531-8793-4f50-a2cd-f291b2863d78,0.0,1,2,0.0,Suspicious Service Path Modification,high
+3933,38879043-7e1e-47a9-8d46-6bec88e201df,0.0,1,2,0.0,Potential Persistence Attempt Via Existing Service Tampering,medium
+3934,4a5f5a5e-ac01-474b-9b4e-d61298c9df1d,0.0,1,2,0.0,PowerShell as a Service in Registry,high
+3934,754ed792-634f-40ae-b3bc-e0448d33f695,0.19436435401439667,1,2,0.01371372863650322,Suspicious PowerShell Parent Process,high
+3934,d522eca2-2973-4391-a3e0-ef0374321dae,0.0,1,2,0.0,Abused Debug Privilege by Arbitrary Parent Processes,high
+3934,f4bbd493-b796-416e-bbf2-121235348529,0.08607056736946106,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+3935,754ed792-634f-40ae-b3bc-e0448d33f695,0.6629664897918701,1,2,0.01371372863650322,Suspicious PowerShell Parent Process,high
+3935,d522eca2-2973-4391-a3e0-ef0374321dae,0.0,1,2,0.0,Abused Debug Privilege by Arbitrary Parent Processes,high
+3935,f4bbd493-b796-416e-bbf2-121235348529,0.3517257869243622,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+3937,38879043-7e1e-47a9-8d46-6bec88e201df,0.0,1,2,0.0,Potential Persistence Attempt Via Existing Service Tampering,medium
+4015,e66779cc-383e-4224-a3a4-267eeb585c40,0.0,1,2,0.0,Bypass UAC via CMSTP,high
+4018,e66779cc-383e-4224-a3a4-267eeb585c40,0.0,1,2,0.0,Bypass UAC via CMSTP,high
+4021,3b4b232a-af90-427c-a22f-30b0c0837b95,0.0,0,2,0.0,CMSTP Execution Process Access,high
+4021,49f2f17b-b4c8-4172-a68b-d5bf95d05130,0.0,0,2,0.0,UAC Bypass via ICMLuaUtil,high
+4021,4b60e6f2-bf39-47b4-b4ea-398e33cfe253,0.0,0,2,0.0,CMSTP UAC Bypass via COM Object Access,high
+4021,4b991083-3d0e-44ce-8fc4-b254025d8d4b,0.0,0,2,0.0,Unusual Parent Process For Cmd.EXE,medium
+4021,b6d235fc-1d38-4b12-adbe-325f06728f37,0.0,0,2,0.0,CMSTP App Paths Registry Key Modification,high
+4022,3037d961-21e9-4732-b27a-637bcc7bf539,0.5152876377105713,0,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4022,49f2f17b-b4c8-4172-a68b-d5bf95d05130,0.0,0,2,0.0,UAC Bypass via ICMLuaUtil,high
+4022,4b60e6f2-bf39-47b4-b4ea-398e33cfe253,0.0,0,2,0.0,CMSTP UAC Bypass via COM Object Access,high
+4022,4b991083-3d0e-44ce-8fc4-b254025d8d4b,0.0,0,2,0.0,Unusual Parent Process For Cmd.EXE,medium
+4022,502b42de-4306-40b4-9596-6f590c81f073,1.6803430318832397,0,2,0.03820862993597984,Local Accounts Discovery,low
+4023,3037d961-21e9-4732-b27a-637bcc7bf539,0.625813364982605,0,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4024,502b42de-4306-40b4-9596-6f590c81f073,1.7585793733596802,0,2,0.03820862993597984,Local Accounts Discovery,low
+4206,7047d730-036f-4f40-b9d8-1c63e36d5e62,0.7013437151908875,1,2,0.014753617346286774,Potential Binary Or Script Dropper Via PowerShell,medium
+4206,a2910908-e86f-4687-aeba-76a5f996e652,0.0,1,2,0.0,DLL Execution Via Register-cimprovider.exe,medium
+4207,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.9291419982910156,1,2,0.015874864533543587,Uncommon Process Access Rights For Target Image,low
+4207,a2910908-e86f-4687-aeba-76a5f996e652,0.0,1,2,0.0,DLL Execution Via Register-cimprovider.exe,medium
+4222,a24e5861-c6ca-4fde-a93c-ba9256feddf0,-0.10664263367652893,0,2,0.015874864533543587,Uncommon Process Access Rights For Target Image,low
+4339,38646daa-e78f-4ace-9de0-55547b2d30da,0.0,1,2,0.0,PUA - Seatbelt Execution,high
+4340,38646daa-e78f-4ace-9de0-55547b2d30da,0.0,1,2,0.0,PUA - Seatbelt Execution,high
+4588,cc36992a-4671-4f21-a91d-6c2b72a2edf5,0.0,1,2,0.0,Suspicious Eventlog Clearing or Configuration Change Activity,high
+4589,0cb8d736-995d-4ce7-a31e-1e8d452a1459,0.0,0,2,0.0,Potential EventLog File Location Tampering,high
+4589,65236ec7-ace0-4f0c-82fd-737b04fd4dcb,0.0,0,2,0.0,EVTX Created In Uncommon Location,medium
+4602,3037d961-21e9-4732-b27a-637bcc7bf539,0.6400779485702515,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4609,0248a7bc-8a9a-4cd8-a57e-3ae8e073a073,0.0,1,2,0.0,ISO Image Mounted,medium
+4661,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.3352409601211548,0,2,-0.016692234203219414,New Application in AppCompat,informational
+4665,3037d961-21e9-4732-b27a-637bcc7bf539,0.48108813166618347,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4821,3037d961-21e9-4732-b27a-637bcc7bf539,0.5633653998374939,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4821,f4bbd493-b796-416e-bbf2-121235348529,0.319665789604187,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+4822,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.07353121042251587,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+4822,f4bbd493-b796-416e-bbf2-121235348529,0.33560991287231445,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+4846,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.3380320966243744,0,2,-0.016692234203219414,New Application in AppCompat,informational
+4849,3037d961-21e9-4732-b27a-637bcc7bf539,0.48088356852531433,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4875,3037d961-21e9-4732-b27a-637bcc7bf539,0.5631473660469055,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4875,f4bbd493-b796-416e-bbf2-121235348529,0.31962236762046814,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+4876,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.0734790563583374,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+4876,f4bbd493-b796-416e-bbf2-121235348529,0.33556535840034485,1,2,0.009140186943113804,Non Interactive PowerShell Process Spawned,low
+4919,3037d961-21e9-4732-b27a-637bcc7bf539,0.4808914363384247,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4950,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.7300641536712646,1,2,0.024853495880961418,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+4950,1027d292-dd87-4a1a-8701-2abe04d7783c,0.6609048843383789,1,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+4950,58cb02d5-78ce-4692-b3e1-dce850aae41a,0.7935523986816406,1,2,0.02860695868730545,Alternate PowerShell Hosts Pipe,medium
+4950,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.37033355236053467,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+4950,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.5811869502067566,1,2,0.016786441206932068,Suspicious WSMAN Provider Image Loads,medium
+4951,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,1.069379448890686,0,2,0.02085855044424534,Windows Binaries Write Suspicious Extensions,high
+5000,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.33819469809532166,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5029,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.5645419955253601,1,2,0.024853495880961418,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+5029,1027d292-dd87-4a1a-8701-2abe04d7783c,0.4937002956867218,1,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+5029,58cb02d5-78ce-4692-b3e1-dce850aae41a,0.5808504223823547,1,2,0.02860695868730545,Alternate PowerShell Hosts Pipe,medium
+5029,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.1622416079044342,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+5029,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.5394495129585266,1,2,0.016786441206932068,Suspicious WSMAN Provider Image Loads,medium
+5079,919f2ef0-be2d-4a7a-b635-eb2b41fde044,0.0,1,2,0.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+5105,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.3381798565387726,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5127,919f2ef0-be2d-4a7a-b635-eb2b41fde044,0.0,1,2,0.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+5146,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.33821094036102295,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5165,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.6188995242118835,1,2,0.024853495880961418,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+5165,1027d292-dd87-4a1a-8701-2abe04d7783c,0.5482996106147766,1,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+5165,58cb02d5-78ce-4692-b3e1-dce850aae41a,0.6533058285713196,1,2,0.02860695868730545,Alternate PowerShell Hosts Pipe,medium
+5165,919f2ef0-be2d-4a7a-b635-eb2b41fde044,0.0,1,2,0.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+5165,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.22573484480381012,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+5165,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.5536200404167175,1,2,0.016786441206932068,Suspicious WSMAN Provider Image Loads,medium
+5192,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.3379729688167572,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5204,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,1.0207473039627075,0,2,0.02085855044424534,Windows Binaries Write Suspicious Extensions,high
+5214,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.6182504296302795,1,2,0.024853495880961418,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+5214,1027d292-dd87-4a1a-8701-2abe04d7783c,0.547662079334259,1,2,0.02330801635980606,PSScriptPolicyTest Creation By Uncommon Process,medium
+5214,58cb02d5-78ce-4692-b3e1-dce850aae41a,0.6526395082473755,1,2,0.02860695868730545,Alternate PowerShell Hosts Pipe,medium
+5214,919f2ef0-be2d-4a7a-b635-eb2b41fde044,0.0,1,2,0.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+5214,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.22537648677825928,1,2,0.021793371066451073,New PowerShell Instance Created,informational
+5214,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.5531712174415588,1,2,0.016786441206932068,Suspicious WSMAN Provider Image Loads,medium
+5243,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.33821749687194824,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5267,1a4bd6af-99ac-4466-b5b2-7b72b4a05462,0.0,1,2,0.0,Security Event Logging Disabled via MiniNt Registry Key - Process,high
+5267,3037d961-21e9-4732-b27a-637bcc7bf539,0.5578216314315796,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5270,1a4bd6af-99ac-4466-b5b2-7b72b4a05462,0.0,1,2,0.0,Security Event Logging Disabled via MiniNt Registry Key - Process,high
+5270,8839e550-52d7-4958-9f2f-e13c1e736838,0.0,1,2,0.0,Security Event Logging Disabled via MiniNt Registry Key - Registry Set,high
+5270,919f2ef0-be2d-4a7a-b635-eb2b41fde044,0.0,1,2,0.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+5290,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.3380946218967438,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5292,3037d961-21e9-4732-b27a-637bcc7bf539,0.4787813723087311,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5323,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,0.9995951652526855,0,2,0.02085855044424534,Windows Binaries Write Suspicious Extensions,high
+5339,3037d961-21e9-4732-b27a-637bcc7bf539,0.5677316784858704,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5343,8839e550-52d7-4958-9f2f-e13c1e736838,0.0,1,2,0.0,Security Event Logging Disabled via MiniNt Registry Key - Registry Set,high
+5343,919f2ef0-be2d-4a7a-b635-eb2b41fde044,0.0,1,2,0.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+5376,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.33804142475128174,0,2,-0.016692234203219414,New Application in AppCompat,informational
+5379,3037d961-21e9-4732-b27a-637bcc7bf539,0.4819711744785309,1,2,0.02181188203394413,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5546,cc36992a-4671-4f21-a91d-6c2b72a2edf5,0.0,1,2,0.0,Suspicious Eventlog Clearing or Configuration Change Activity,high
+1,7d0d0329-0ef1-4e84-a9f5-49500f9d7c6c,0.4817080497741699,1,3,0.011684725992381573,Malicious PowerShell Commandlets - PoshModule,high
+441,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.43660005927085876,1,3,0.011233619414269924,Potentially Suspicious AccessMask Requested From LSASS,medium
+441,502b42de-4306-40b4-9596-6f590c81f073,0.5921638607978821,1,3,0.03732668235898018,Local Accounts Discovery,low
+441,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.3023797571659088,1,3,0.013091576285660267,Potential Credential Dumping Activity Via LSASS,medium
+441,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.4794982373714447,1,3,0.02495265193283558,LSASS Access From Non System Account,medium
+458,502b42de-4306-40b4-9596-6f590c81f073,0.5988391041755676,1,3,0.03732668235898018,Local Accounts Discovery,low
+471,192a0330-c20b-4356-90b6-7b7049ae0b87,-0.007483717054128647,0,3,-0.007227891590446234,Successful Overpass the Hash Attempt,high
+471,8eef149c-bd26-49f2-9e5a-9b00e3af499b,-0.007483717054128647,0,3,-0.007227891590446234,Pass the Hash Activity 2,medium
+471,def8b624-e08f-4ae1-8612-1ba21190da6b,-0.007483717054128647,0,3,-0.007227891590446234,Outgoing Logon with New Credentials,low
+473,3037d961-21e9-4732-b27a-637bcc7bf539,-1.05474853515625,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+474,3037d961-21e9-4732-b27a-637bcc7bf539,-0.8931398987770081,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+483,7ec2c172-dceb-4c10-92c9-87c1881b7e18,0.5358991622924805,1,3,0.013083728961646557,HackTool - Rubeus Execution,critical
+492,7ec2c172-dceb-4c10-92c9-87c1881b7e18,0.5537357926368713,1,3,0.013083728961646557,HackTool - Rubeus Execution,critical
+492,e54979bd-c5f9-4d6c-967b-a04b19ac4c74,-0.007564021740108728,1,3,-0.005437834188342094,Uncommon Outbound Kerberos Connection,medium
+492,eca91c7c-9214-47b9-b4c5-cb1d7e4f2350,0.2619290351867676,1,3,0.008685226552188396,Uncommon Outbound Kerberos Connection - Security,medium
+1607,502b42de-4306-40b4-9596-6f590c81f073,0.5868673920631409,1,3,0.03732668235898018,Local Accounts Discovery,low
+1607,9e099d99-44c2-42b6-a6d8-54c3545cab29,0.0,1,3,0.0,HackTool - Mimikatz Kirbi File Creation,critical
+1626,502b42de-4306-40b4-9596-6f590c81f073,0.5987314581871033,1,3,0.03732668235898018,Local Accounts Discovery,low
+1765,fd877b94-9bb5-4191-bb25-d79cbd93c167,0.727687656879425,1,3,0.038965944200754166,Dumping of Sensitive Hives Via Reg.EXE,high
+1768,fd877b94-9bb5-4191-bb25-d79cbd93c167,0.7904399037361145,1,3,0.038965944200754166,Dumping of Sensitive Hives Via Reg.EXE,high
+2023,ec1d5e28-8f3b-4188-a6f8-6e8df81dc28e,0.0,1,3,0.0,WMI Persistence - Script Event Consumer,medium
+2040,493fb4ab-cdcc-4c4f-818c-0e363bd1e4bb,0.0,1,3,0.0,WMI Event Consumer Created Named Pipe,medium
+2040,b439f47d-ef52-4b29-9a2f-57d8a96cb6b8,0.0,1,3,0.0,WMI ActiveScriptEventConsumers Activity Via Scrcons.EXE DLL Load,medium
+2040,ec1d5e28-8f3b-4188-a6f8-6e8df81dc28e,0.0,1,3,0.0,WMI Persistence - Script Event Consumer,medium
+2460,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,-0.690433919429779,1,3,-0.04907485470175743,Remote PowerShell Session Host Process (WinRM),medium
+2475,13addce7-47b2-4ca0-a98f-1de964d1d669,-0.8406837582588196,0,3,-0.03464881703257561,SCM Database Handle Failure,medium
+2483,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,0.8269414901733398,1,3,0.05998348072171211,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+2483,1027d292-dd87-4a1a-8701-2abe04d7783c,0.46590399742126465,1,3,0.0474410243332386,PSScriptPolicyTest Creation By Uncommon Process,medium
+2483,58cb02d5-78ce-4692-b3e1-dce850aae41a,0.6039233207702637,1,3,0.05741734430193901,Alternate PowerShell Hosts Pipe,medium
+2483,ac7102b4-9e1e-4802-9b4f-17c5524c015c,-0.0467691533267498,1,3,0.03382952883839607,New PowerShell Instance Created,informational
+2483,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.8264539837837219,1,3,0.03641970083117485,Suspicious WSMAN Provider Image Loads,medium
+2483,c539afac-c12a-46ed-b1bd-5a5567c9f045,-1.0639714002609253,1,3,-0.015367182902991772,Potential Remote PowerShell Session Initiated,high
+2490,13acf386-b8c6-4fe0-9a6e-c4756b974698,-0.08346674591302872,0,3,-0.016807792708277702,Remote PowerShell Sessions Network Connections (WinRM),high
+2492,166e9c50-8cd9-44af-815d-d1f0c0e90dde,1.8545554876327515,1,3,0.03199828043580055,Suspicious Svchost Process Access,high
+2492,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.10008054971694946,1,3,0.011233619414269924,Potentially Suspicious AccessMask Requested From LSASS,medium
+2492,734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,-0.8439808487892151,1,3,-0.04907485470175743,Remote PowerShell Session Host Process (WinRM),medium
+2492,962fe167-e48d-4fd6-9974-11e5b9a5d6d1,0.8086631298065186,1,3,0.02495265193283558,LSASS Access From Non System Account,medium
+2492,aa35a627-33fb-4d04-a165-d33b4afca3e8,0.0,1,3,0.0,Remote LSASS Process Access Through Windows Remote Management,high
+2492,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.9774527549743652,1,3,0.03382952883839607,New PowerShell Instance Created,informational
+2492,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,1.3583630323410034,1,3,0.03641970083117485,Suspicious WSMAN Provider Image Loads,medium
+2854,75e33ce3-ae32-4dcc-9aa8-a2a3029d6f84,-0.05264734849333763,0,3,-0.021632783114910126,Office Application Initiated Network Connection To Non-Local IP,medium
+2854,baecf8fb-edbf-429f-9ade-31fc3f22b970,0.0,0,3,0.0,Office Autorun Keys Modification,medium
+2874,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.1055075153708458,0,3,-0.0265340656042099,New Application in AppCompat,informational
+3760,3037d961-21e9-4732-b27a-637bcc7bf539,-0.9952028393745422,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3760,af77cf95-c469-471c-b6a0-946c685c4798,0.0,1,3,0.0,Proxy Execution Via Wuauclt.EXE,high
+3761,3037d961-21e9-4732-b27a-637bcc7bf539,-0.9228805899620056,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3762,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.10198966413736343,0,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+3763,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.14152289927005768,0,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+3765,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.923799455165863,1,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+3765,af77cf95-c469-471c-b6a0-946c685c4798,0.0,1,3,0.0,Proxy Execution Via Wuauclt.EXE,high
+3766,e81528db-fc02-45e8-8e98-4e84aba1f10b,-0.532747209072113,1,3,-0.01281667035073042,Network Connection Initiated Via Notepad.EXE,high
+3816,24e3e58a-646b-4b50-adef-02ef935b9fc8,0.0,1,3,0.0,Hacktool Execution - Imphash,critical
+3816,2704ab9e-afe2-4854-a3b1-0c0706d03578,0.0,1,3,0.0,HackTool - Dumpert Process Dumper Execution,critical
+3816,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,0.4202040135860443,1,3,0.011233619414269924,Potentially Suspicious AccessMask Requested From LSASS,medium
+3816,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.3490126132965088,1,3,0.013091576285660267,Potential Credential Dumping Activity Via LSASS,medium
+3816,93d94efc-d7ad-4161-ad7d-1638c4f908d8,0.0,1,3,0.0,HackTool - Dumpert Process Dumper Default File,critical
+3816,9bd012ee-0dff-44d7-84a0-aa698cfd87a3,0.0,1,3,0.0,LSASS Memory Access by Tool With Dump Keyword In Name,high
+3816,9f5c1d59-33be-4e60-bcab-85d2f566effd,0.0,1,3,0.0,Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs,high
+3817,24e3e58a-646b-4b50-adef-02ef935b9fc8,0.0,1,3,0.0,Hacktool Execution - Imphash,critical
+3817,2704ab9e-afe2-4854-a3b1-0c0706d03578,0.0,1,3,0.0,HackTool - Dumpert Process Dumper Execution,critical
+3907,1a5fefe6-734f-452e-a07d-fc1c35bce4b2,0.0,1,3,0.0,Firewall Rule Deleted Via Netsh.EXE,medium
+3907,cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c,0.9297741055488586,1,3,0.025531301274895668,New Firewall Rule Added Via Netsh.EXE,medium
+3908,cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c,1.0043541193008423,1,3,0.025531301274895668,New Firewall Rule Added Via Netsh.EXE,medium
+3912,1a5fefe6-734f-452e-a07d-fc1c35bce4b2,0.0,1,3,0.0,Firewall Rule Deleted Via Netsh.EXE,medium
+3950,e13f668e-7f95-443d-98d2-1816a7648a7b,0.0,1,3,0.0,Detected Windows Software Discovery,medium
+3951,e13f668e-7f95-443d-98d2-1816a7648a7b,0.0,1,3,0.0,Detected Windows Software Discovery,medium
+4039,67f113fa-e23d-4271-befa-30113b3e08b1,0.0,1,3,0.0,Suspicious JavaScript Execution Via Mshta.EXE,high
+4039,b98d0db6-511d-45de-ad02-e82a98729620,0.0,1,3,0.0,Remotely Hosted HTA File Executed Via Mshta.EXE,high
+4040,1cf465a1-2609-4c15-9b66-c32dbe4bfd67,0.42228221893310547,1,3,0.016790686175227165,Legitimate Application Writing Files In Uncommon Location,high
+4040,67f113fa-e23d-4271-befa-30113b3e08b1,0.0,1,3,0.0,Suspicious JavaScript Execution Via Mshta.EXE,high
+4040,7f4c43f9-b1a5-4c7d-b24a-b41bf3a3ebf2,0.1671542078256607,1,3,0.009139664471149445,Registry Tampering by Potentially Suspicious Processes,medium
+4040,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.962314784526825,1,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+4040,b98d0db6-511d-45de-ad02-e82a98729620,0.0,1,3,0.0,Remotely Hosted HTA File Executed Via Mshta.EXE,high
+4050,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.145411416888237,0,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+4064,2c28c248-7f50-417a-9186-a85b223010ee,0.0,1,3,0.0,Wscript Shell Run In CommandLine,medium
+4064,cc7abbd0-762b-41e3-8a26-57ad50d2eea3,0.0,1,3,0.0,MSHTA Execution with Suspicious File Extensions,high
+4065,03cc0c25-389f-4bf8-b48d-11878079f1ca,0.4553569555282593,1,3,0.012409386225044727,Suspicious MSHTA Child Process,high
+4065,2c28c248-7f50-417a-9186-a85b223010ee,0.0,1,3,0.0,Wscript Shell Run In CommandLine,medium
+4065,754ed792-634f-40ae-b3bc-e0448d33f695,0.6865615844726562,1,3,0.045045047998428345,Suspicious PowerShell Parent Process,high
+4065,7f4c43f9-b1a5-4c7d-b24a-b41bf3a3ebf2,0.16695402562618256,1,3,0.009139664471149445,Registry Tampering by Potentially Suspicious Processes,medium
+4065,cc7abbd0-762b-41e3-8a26-57ad50d2eea3,0.0,1,3,0.0,MSHTA Execution with Suspicious File Extensions,high
+4065,f4bbd493-b796-416e-bbf2-121235348529,0.2912839949131012,1,3,0.053971290588378906,Non Interactive PowerShell Process Spawned,low
+4066,03cc0c25-389f-4bf8-b48d-11878079f1ca,0.4367363154888153,1,3,0.012409386225044727,Suspicious MSHTA Child Process,high
+4066,3037d961-21e9-4732-b27a-637bcc7bf539,0.15089501440525055,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4066,754ed792-634f-40ae-b3bc-e0448d33f695,1.7100625038146973,1,3,0.045045047998428345,Suspicious PowerShell Parent Process,high
+4066,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.656342089176178,1,3,0.03382952883839607,New PowerShell Instance Created,informational
+4066,f4bbd493-b796-416e-bbf2-121235348529,1.837558627128601,1,3,0.053971290588378906,Non Interactive PowerShell Process Spawned,low
+4067,3037d961-21e9-4732-b27a-637bcc7bf539,-1.0410833358764648,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4253,ff23ffbc-3378-435e-992f-0624dcf93ab4,0.789472758769989,1,3,0.025025738403201103,HackTool - PurpleSharp Execution,critical
+4254,a1a144b7-5c9b-4853-a559-2172be8d4a03,0.7830660939216614,1,3,0.018147321417927742,Remote Thread Creation In Uncommon Target Image,medium
+4254,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.9510083198547363,1,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+4254,d0d2f720-d14f-448d-8242-51ff396a334e,0.2624335289001465,1,3,0.008685226552188396,HackTool - Generic Process Access,high
+4254,ff23ffbc-3378-435e-992f-0624dcf93ab4,0.8347811102867126,1,3,0.025025738403201103,HackTool - PurpleSharp Execution,critical
+4255,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.9476444721221924,1,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+4255,cbec226f-63d9-4eca-9f52-dfb6652f24df,0.0,1,3,0.0,Suspicious Process Parents,high
+4256,3037d961-21e9-4732-b27a-637bcc7bf539,-0.7505574226379395,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4256,cbec226f-63d9-4eca-9f52-dfb6652f24df,0.0,1,3,0.0,Suspicious Process Parents,high
+4257,3037d961-21e9-4732-b27a-637bcc7bf539,-0.4977024495601654,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4257,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.9516561627388,1,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+4266,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.1670062392950058,0,3,0.02000855654478073,Uncommon Process Access Rights For Target Image,low
+4521,3037d961-21e9-4732-b27a-637bcc7bf539,-0.9357950091362,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4545,3037d961-21e9-4732-b27a-637bcc7bf539,-0.7944427132606506,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5494,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.16022910177707672,0,3,-0.02310158498585224,Password Policy Enumerated,medium
+5494,35ba1d85-724d-42a3-889f-2e2362bcaf23,0.0,0,3,0.0,AD Privileged Users or Groups Reconnaissance,high
+5497,79f4ede3-402e-41c8-bc3e-ebbf5f162581,-0.3538709878921509,1,3,0.018252065405249596,HackTool - Empire PowerShell Launch Parameters,high
+5497,f4bbd493-b796-416e-bbf2-121235348529,0.6962316632270813,1,3,0.053971290588378906,Non Interactive PowerShell Process Spawned,low
+5497,fb843269-508c-4b76-8b8d-88679db22ce7,1.292176365852356,1,3,0.06533915549516678,Suspicious Execution of Powershell with Base64,medium
+5497,fdb62a13-9a81-4e5c-a38f-ea93a16f6d7c,0.0,1,3,0.0,PowerShell Base64 Encoded FromBase64String Cmdlet,high
+5498,3037d961-21e9-4732-b27a-637bcc7bf539,-0.8456476330757141,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+5498,79f4ede3-402e-41c8-bc3e-ebbf5f162581,-0.5095426440238953,1,3,0.018252065405249596,HackTool - Empire PowerShell Launch Parameters,high
+5498,ac7102b4-9e1e-4802-9b4f-17c5524c015c,-0.35931989550590515,1,3,0.03382952883839607,New PowerShell Instance Created,informational
+5498,f4bbd493-b796-416e-bbf2-121235348529,0.45343926548957825,1,3,0.053971290588378906,Non Interactive PowerShell Process Spawned,low
+5498,fb843269-508c-4b76-8b8d-88679db22ce7,1.0979113578796387,1,3,0.06533915549516678,Suspicious Execution of Powershell with Base64,medium
+5498,fdb62a13-9a81-4e5c-a38f-ea93a16f6d7c,0.0,1,3,0.0,PowerShell Base64 Encoded FromBase64String Cmdlet,high
+5529,60936b49-fca0-4f32-993d-7415edcf9a5d,-0.10544177144765854,0,3,-0.0265340656042099,New Application in AppCompat,informational
+5531,3037d961-21e9-4732-b27a-637bcc7bf539,-1.0829823017120361,1,3,0.014054958708584309,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+105,502b42de-4306-40b4-9596-6f590c81f073,1.0256905555725098,1,4,0.03548065200448036,Local Accounts Discovery,low
+114,502b42de-4306-40b4-9596-6f590c81f073,1.272803783416748,1,4,0.03548065200448036,Local Accounts Discovery,low
+117,502b42de-4306-40b4-9596-6f590c81f073,1.3176902532577515,1,4,0.03548065200448036,Local Accounts Discovery,low
+160,20f0ee37-5942-4e45-b7d5-c5b5db9df5cd,0.42298826575279236,1,4,0.007390331476926804,CurrentVersion Autorun Keys Modification,medium
+160,8d85cf08-bf97-4260-ba49-986a2a65129c,0.5480820536613464,1,4,0.014149514026939869,Suspicious PowerShell In Registry Run Keys,medium
+167,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.578818917274475,0,4,0.03705263510346413,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+167,1027d292-dd87-4a1a-8701-2abe04d7783c,1.1862167119979858,0,4,0.027263320982456207,PSScriptPolicyTest Creation By Uncommon Process,medium
+167,64e8e417-c19a-475a-8d19-98ea705394cc,-1.0470528602600098,0,4,-0.018517307937145233,Alternate PowerShell Hosts - PowerShell Module,medium
+167,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.4261517524719238,0,4,0.02854344993829727,New PowerShell Instance Created,informational
+167,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.7254281044006348,0,4,0.02402283251285553,Suspicious WSMAN Provider Image Loads,medium
+167,b3ad3c0f-c949-47a1-a30e-b0491ccae876,-0.9497811198234558,0,4,-0.0309977438300848,Uncommon Connection to Active Directory Web Services,medium
+167,bbb9495b-58fc-4016-b9df-9a3a1b67ca82,-1.1605918407440186,0,4,-0.03254342079162598,Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy,low
+254,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.5312359929084778,0,4,0.015767831355333328,Potential Credential Dumping Activity Via LSASS,medium
+256,db809f10-56ce-4420-8c86-d6a7d793c79c,-0.18392278254032135,0,4,-0.014313623309135437,Potential Defense Evasion Via Raw Disk Access By Uncommon Tools,low
+302,259a9cdf-c4dd-4fa2-b243-2269e5ab18a2,-0.1906878501176834,0,4,-0.011767742224037647,External Remote RDP Logon from Public IP,medium
+346,d3c3861d-c504-4c77-ba55-224ba82d0118,-0.6266621947288513,0,4,-0.028856733813881874,New Network Trace Capture Started Via Netsh.EXE,medium
+363,5ef9853e-4d0e-4a70-846f-a9ca37d876da,0.42507895827293396,0,4,0.015767831355333328,Potential Credential Dumping Activity Via LSASS,medium
+367,64e8e417-c19a-475a-8d19-98ea705394cc,-1.1471319198608398,0,4,-0.018517307937145233,Alternate PowerShell Hosts - PowerShell Module,medium
+382,d3c3861d-c504-4c77-ba55-224ba82d0118,-0.580205500125885,0,4,-0.028856733813881874,New Network Trace Capture Started Via Netsh.EXE,medium
+409,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,0.587236225605011,1,4,0.014748863875865936,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+409,92626ddd-662c-49e3-ac59-f6535f12d189,0.5424202084541321,1,4,0.013166159391403198,Scheduled Task Creation Via Schtasks.EXE,low
+409,e32d4572-9826-4738-b651-95fa63747e8a,0.3631504774093628,1,4,0.010583672672510147,Base64 Encoded PowerShell Command Detected,high
+409,f2c64357-b1d2-41b7-849f-34d2682c0fad,0.5424202084541321,1,4,0.013166159391403198,Suspicious Command Patterns In Scheduled Task Creation,high
+413,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,0.5831120610237122,1,4,0.014748863875865936,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+413,92626ddd-662c-49e3-ac59-f6535f12d189,0.5364760756492615,1,4,0.013166159391403198,Scheduled Task Creation Via Schtasks.EXE,low
+413,e32d4572-9826-4738-b651-95fa63747e8a,0.3919759690761566,1,4,0.010583672672510147,Base64 Encoded PowerShell Command Detected,high
+413,f2c64357-b1d2-41b7-849f-34d2682c0fad,0.5364760756492615,1,4,0.013166159391403198,Suspicious Command Patterns In Scheduled Task Creation,high
+586,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.605949878692627,1,4,0.014374571852385998,HackTool - Empire PowerShell Launch Parameters,high
+586,95eadcb2-92e4-4ed1-9031-92547773a6db,0.0,1,4,0.0,Suspicious PowerShell Invocation From Script Engines,medium
+586,c86133ad-4725-4bd0-8170-210788e0a7ba,1.9436863660812378,1,4,0.042598526924848557,Net WebClient Casing Anomalies,high
+586,f4bbd493-b796-416e-bbf2-121235348529,1.5520849227905273,1,4,0.03727010264992714,Non Interactive PowerShell Process Spawned,low
+586,fb843269-508c-4b76-8b8d-88679db22ce7,1.9667707681655884,1,4,0.043948695063591,Suspicious Execution of Powershell with Base64,medium
+595,502b42de-4306-40b4-9596-6f590c81f073,1.3735507726669312,1,4,0.03548065200448036,Local Accounts Discovery,low
+595,79f4ede3-402e-41c8-bc3e-ebbf5f162581,0.05115923658013344,1,4,0.014374571852385998,HackTool - Empire PowerShell Launch Parameters,high
+595,95eadcb2-92e4-4ed1-9031-92547773a6db,0.0,1,4,0.0,Suspicious PowerShell Invocation From Script Engines,medium
+595,ac7102b4-9e1e-4802-9b4f-17c5524c015c,0.17913632094860077,1,4,0.02854344993829727,New PowerShell Instance Created,informational
+595,ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,0.6040723919868469,1,4,0.02100238762795925,Suspicious PowerShell Invocations - Specific,high
+595,c86133ad-4725-4bd0-8170-210788e0a7ba,0.9079413414001465,1,4,0.042598526924848557,Net WebClient Casing Anomalies,high
+595,e0d6c087-2d1c-47fd-8799-3904103c5a98,0.6040723919868469,1,4,0.02100238762795925,AMSI Bypass Pattern Assembly GetType,high
+595,f4bbd493-b796-416e-bbf2-121235348529,0.6421646475791931,1,4,0.03727010264992714,Non Interactive PowerShell Process Spawned,low
+595,fb843269-508c-4b76-8b8d-88679db22ce7,1.0066238641738892,1,4,0.043948695063591,Suspicious Execution of Powershell with Base64,medium
+616,502b42de-4306-40b4-9596-6f590c81f073,1.382729172706604,1,4,0.03548065200448036,Local Accounts Discovery,low
+1496,a1a144b7-5c9b-4853-a559-2172be8d4a03,0.7076451778411865,1,4,0.01627473719418049,Remote Thread Creation In Uncommon Target Image,medium
+1512,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.6715294122695923,1,4,0.03705263510346413,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+1512,1027d292-dd87-4a1a-8701-2abe04d7783c,1.1382228136062622,1,4,0.027263320982456207,PSScriptPolicyTest Creation By Uncommon Process,medium
+1512,58cb02d5-78ce-4692-b3e1-dce850aae41a,1.5033679008483887,1,4,0.03410628065466881,Alternate PowerShell Hosts Pipe,medium
+1512,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.2873055934906006,1,4,0.02854344993829727,New PowerShell Instance Created,informational
+1512,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.882371723651886,1,4,0.02402283251285553,Suspicious WSMAN Provider Image Loads,medium
+1517,12ba6a38-adb3-4d6b-91ba-a7fb248e3199,-0.6881279945373535,0,4,-0.02578534372150898,Password Policy Enumerated,medium
+1544,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.586255431175232,0,4,0.03705263510346413,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+1544,1027d292-dd87-4a1a-8701-2abe04d7783c,1.186936378479004,0,4,0.027263320982456207,PSScriptPolicyTest Creation By Uncommon Process,medium
+1544,64e8e417-c19a-475a-8d19-98ea705394cc,-1.049286961555481,0,4,-0.018517307937145233,Alternate PowerShell Hosts - PowerShell Module,medium
+1544,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.4183932542800903,0,4,0.02854344993829727,New PowerShell Instance Created,informational
+1544,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.7379209399223328,0,4,0.02402283251285553,Suspicious WSMAN Provider Image Loads,medium
+1544,b3ad3c0f-c949-47a1-a30e-b0491ccae876,-0.9445196986198425,0,4,-0.0309977438300848,Uncommon Connection to Active Directory Web Services,medium
+1544,bbb9495b-58fc-4016-b9df-9a3a1b67ca82,-1.1569948196411133,0,4,-0.03254342079162598,Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy,low
+1670,502b42de-4306-40b4-9596-6f590c81f073,1.0069745779037476,1,4,0.03548065200448036,Local Accounts Discovery,low
+1670,7892ec59-c5bb-496d-8968-e5d210ca3ac4,0.0,1,4,0.0,DPAPI Backup Keys And Certificate Export Activity IOC,high
+1683,502b42de-4306-40b4-9596-6f590c81f073,1.20268714427948,1,4,0.03548065200448036,Local Accounts Discovery,low
+1868,c260b6db-48ba-4b4a-a76f-2f67644e99d2,0.0,1,4,0.0,HackTool - Covenant PowerShell Launcher,high
+1880,c260b6db-48ba-4b4a-a76f-2f67644e99d2,0.0,1,4,0.0,HackTool - Covenant PowerShell Launcher,high
+1880,d042284c-a296-4988-9be5-f424fadcc28c,0.0,1,4,0.0,Suspicious Execution of InstallUtil Without Log,medium
+1884,b5de0c9a-6f19-43e0-af4e-55ad01f550af,0.0,1,4,0.0,Unsigned DLL Loaded by Windows Utility,medium
+1884,c260b6db-48ba-4b4a-a76f-2f67644e99d2,0.0,1,4,0.0,HackTool - Covenant PowerShell Launcher,high
+1884,d042284c-a296-4988-9be5-f424fadcc28c,0.0,1,4,0.0,Suspicious Execution of InstallUtil Without Log,medium
+2427,c260b6db-48ba-4b4a-a76f-2f67644e99d2,0.0,1,4,0.0,HackTool - Covenant PowerShell Launcher,high
+2427,d21374ff-f574-44a7-9998-4a8c8bf33d7d,-0.0905366912484169,1,4,-0.02366931550204754,WmiPrvSE Spawned A Process,medium
+2431,3037d961-21e9-4732-b27a-637bcc7bf539,0.2391800731420517,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2431,c260b6db-48ba-4b4a-a76f-2f67644e99d2,0.0,1,4,0.0,HackTool - Covenant PowerShell Launcher,high
+2431,d21374ff-f574-44a7-9998-4a8c8bf33d7d,-1.2146631479263306,1,4,-0.02366931550204754,WmiPrvSE Spawned A Process,medium
+2432,3037d961-21e9-4732-b27a-637bcc7bf539,0.3172507882118225,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2528,75bf09fa-1dd7-4d18-9af9-dd9e492562eb,0.3654170036315918,1,4,0.010562307201325893,ADSI-Cache File Creation By Uncommon Tool,medium
+2672,526be59f-a573-4eea-b5f7-f0973207634d,0.0,1,4,0.0,Process Creation Attempt via Wmic.EXE,medium
+2672,7773b877-5abb-4a3e-b9c9-fd0369b59b00,0.0,1,4,0.0,WMIC Remote Command Execution,medium
+2686,526be59f-a573-4eea-b5f7-f0973207634d,0.0,1,4,0.0,Process Creation Attempt via Wmic.EXE,medium
+2686,7773b877-5abb-4a3e-b9c9-fd0369b59b00,0.0,1,4,0.0,WMIC Remote Command Execution,medium
+2697,cd219ff3-fa99-45d4-8380-a7d15116c6dc,0.0,1,4,0.0,New User Created Via Net.EXE,medium
+2697,d21374ff-f574-44a7-9998-4a8c8bf33d7d,-0.0977819561958313,1,4,-0.02366931550204754,WmiPrvSE Spawned A Process,medium
+2700,3037d961-21e9-4732-b27a-637bcc7bf539,0.10553786903619766,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2700,cd219ff3-fa99-45d4-8380-a7d15116c6dc,0.0,1,4,0.0,New User Created Via Net.EXE,medium
+2700,d21374ff-f574-44a7-9998-4a8c8bf33d7d,-1.3506664037704468,1,4,-0.02366931550204754,WmiPrvSE Spawned A Process,medium
+2702,3037d961-21e9-4732-b27a-637bcc7bf539,0.22044283151626587,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+2705,cd219ff3-fa99-45d4-8380-a7d15116c6dc,0.0,1,4,0.0,New User Created Via Net.EXE,medium
+2789,4f154fb6-27d1-4813-a759-78b93e0b9c48,0.0,1,4,0.0,Operator Bloopers Cobalt Strike Modules,high
+2789,a642964e-bead-4bed-8910-1bb4d63e3b4d,0.0,1,4,0.0,HackTool - Mimikatz Execution,high
+2791,4f154fb6-27d1-4813-a759-78b93e0b9c48,0.0,1,4,0.0,Operator Bloopers Cobalt Strike Modules,high
+2791,a642964e-bead-4bed-8910-1bb4d63e3b4d,0.0,1,4,0.0,HackTool - Mimikatz Execution,high
+2795,a642964e-bead-4bed-8910-1bb4d63e3b4d,0.0,1,4,0.0,HackTool - Mimikatz Execution,high
+2935,75e33ce3-ae32-4dcc-9aa8-a2a3029d6f84,-0.10340946167707443,0,4,-0.009379920549690723,Office Application Initiated Network Connection To Non-Local IP,medium
+3463,614a7e17-5643-4d89-b6fe-f9df1a79641c,0.0,0,4,0.0,Wmiprvse Wbemcomn DLL Hijack - File,critical
+3463,df6ecb8b-7822-4f4b-b412-08f524b4576c,-0.08255364745855331,0,4,0.007394311483949423,Creation Of Non-Existent System DLL,medium
+3466,7773b877-5abb-4a3e-b9c9-fd0369b59b00,0.0,1,4,0.0,WMIC Remote Command Execution,medium
+3470,06ce37c2-61ab-4f05-9ff5-b1a96d18ae32,0.4046332538127899,1,4,0.008469185791909695,WMIC Loading Scripting Libraries,medium
+3470,7773b877-5abb-4a3e-b9c9-fd0369b59b00,0.0,1,4,0.0,WMIC Remote Command Execution,medium
+3475,6b98b92b-4f00-4f62-b4fe-4d1920215771,1.740224838256836,0,4,0.02878609485924244,Potential DLL Sideloading Of Non-Existent DLLs From System Folders,high
+3475,7707a579-e0d8-4886-a853-ce47e4575aaa,0.0,0,4,0.0,Wmiprvse Wbemcomn DLL Hijack,high
+3475,a1a144b7-5c9b-4853-a559-2172be8d4a03,0.17700167000293732,0,4,0.01627473719418049,Remote Thread Creation In Uncommon Target Image,medium
+3475,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.2812337875366211,0,4,0.021009916439652443,Uncommon Process Access Rights For Target Image,low
+3477,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.15245406329631805,0,4,0.021009916439652443,Uncommon Process Access Rights For Target Image,low
+3478,e81528db-fc02-45e8-8e98-4e84aba1f10b,0.6558285355567932,0,4,0.016248123720288277,Network Connection Initiated Via Notepad.EXE,high
+3481,178e615d-e666-498b-9630-9ed363038101,-1.4579734802246094,0,4,-0.05736641213297844,Elevated System Shell Spawned From Uncommon Parent Location,medium
+3481,4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,1.1756187677383423,0,4,0.027683062478899956,Potentially Suspicious AccessMask Requested From LSASS,medium
+3487,092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,1.5884405374526978,0,4,0.03705263510346413,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+3487,1027d292-dd87-4a1a-8701-2abe04d7783c,1.1907474994659424,0,4,0.027263320982456207,PSScriptPolicyTest Creation By Uncommon Process,medium
+3487,64e8e417-c19a-475a-8d19-98ea705394cc,-1.0531502962112427,0,4,-0.018517307937145233,Alternate PowerShell Hosts - PowerShell Module,medium
+3487,ac7102b4-9e1e-4802-9b4f-17c5524c015c,1.4284406900405884,0,4,0.02854344993829727,New PowerShell Instance Created,informational
+3487,ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,0.7344583868980408,0,4,0.02402283251285553,Suspicious WSMAN Provider Image Loads,medium
+3487,b3ad3c0f-c949-47a1-a30e-b0491ccae876,-0.9458593726158142,0,4,-0.0309977438300848,Uncommon Connection to Active Directory Web Services,medium
+3487,bbb9495b-58fc-4016-b9df-9a3a1b67ca82,-1.1556445360183716,0,4,-0.03254342079162598,Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy,low
+3491,178e615d-e666-498b-9630-9ed363038101,-1.8566519021987915,0,4,-0.05736641213297844,Elevated System Shell Spawned From Uncommon Parent Location,medium
+3861,21d856f9-9281-4ded-9377-51a1a6e2a432,0.0,1,4,0.0,Potential Persistence Via Logon Scripts - CommandLine,high
+3862,21d856f9-9281-4ded-9377-51a1a6e2a432,0.0,1,4,0.0,Potential Persistence Via Logon Scripts - CommandLine,high
+3862,966315ef-c5e1-4767-ba25-fce9c8de3660,0.0,1,4,0.0,Suspicious Environment Variable Has Been Registered,high
+3862,9ace0707-b560-49b8-b6ca-5148b42f39fb,0.0,1,4,0.0,Potential Persistence Via Logon Scripts - Registry,medium
+3862,f59c3faf-50f3-464b-9f4c-1b67ab512d99,0.0,1,4,0.0,Common Autorun Keys Modification,medium
+3988,0ba863e6-def5-4e50-9cea-4dd8c7dc46a4,0.0,1,4,0.0,Control Panel Items,high
+3989,0ba863e6-def5-4e50-9cea-4dd8c7dc46a4,0.0,1,4,0.0,Control Panel Items,high
+3989,b5de0c9a-6f19-43e0-af4e-55ad01f550af,0.0,1,4,0.0,Unsigned DLL Loaded by Windows Utility,medium
+3990,3037d961-21e9-4732-b27a-637bcc7bf539,-0.03817729651927948,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+3990,a24e5861-c6ca-4fde-a93c-ba9256feddf0,1.0135530233383179,1,4,0.021009916439652443,Uncommon Process Access Rights For Target Image,low
+3991,3037d961-21e9-4732-b27a-637bcc7bf539,0.08060705661773682,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4004,a24e5861-c6ca-4fde-a93c-ba9256feddf0,0.15876440703868866,0,4,0.021009916439652443,Uncommon Process Access Rights For Target Image,low
+4276,a642964e-bead-4bed-8910-1bb4d63e3b4d,0.0,1,4,0.0,HackTool - Mimikatz Execution,high
+4277,a642964e-bead-4bed-8910-1bb4d63e3b4d,0.0,1,4,0.0,HackTool - Mimikatz Execution,high
+4278,3037d961-21e9-4732-b27a-637bcc7bf539,0.3562120199203491,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4279,3037d961-21e9-4732-b27a-637bcc7bf539,0.2659212350845337,1,4,0.019600415602326393,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+4300,cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c,0.7674397826194763,1,4,0.018196454271674156,New Firewall Rule Added Via Netsh.EXE,medium
+4301,cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c,0.854301929473877,1,4,0.018196454271674156,New Firewall Rule Added Via Netsh.EXE,medium
+4304,cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c,0.8540518879890442,1,4,0.018196454271674156,New Firewall Rule Added Via Netsh.EXE,medium
+4322,b2317cfa-4a47-4ead-b3ff-297438c0bc2d,0.0,1,4,0.0,HackTool - SharpView Execution,high
+4323,6e90ae7a-7cd3-473f-a035-4ebb72d961da,0.0,1,4,0.0,PCRE.NET Package Temp Files,high
+4323,75bf09fa-1dd7-4d18-9af9-dd9e492562eb,0.2895546853542328,1,4,0.010562307201325893,ADSI-Cache File Creation By Uncommon Tool,medium
+4323,84b0a8f3-680b-4096-a45b-e9a89221727c,0.0,1,4,0.0,PCRE.NET Package Image Load,high
+4323,a21bcd7e-38ec-49ad-b69a-9ea17e69509e,0.2895546853542328,1,4,0.010562307201325893,DNS Server Discovery Via LDAP Query,low
+4323,b2317cfa-4a47-4ead-b3ff-297438c0bc2d,0.0,1,4,0.0,HackTool - SharpView Execution,high

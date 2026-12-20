@@ -1,0 +1,279 @@
+edr-04-windows windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+OTRF: windows 5713 -> 5547 kept (groups with >=1 malicious window), pos 342, recordings 106, groups 94
+edr-03-sigma rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']
+edr-04s-windows windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04s-windows/windows.parquet']
+Splunk: windows 19638 -> 19592 kept (groups with >=1 malicious window), pos 1289, recordings 49, groups 46
+edr-03s-sigma rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/rules.csv']
+event features in common space: 59 | dropped: ['F_n_ps_module', 'F_n_ps_script', 'F_n_security', 'F_ps_script_len', 'F_ps_script_maxent']
+rules: OTRF 208, Splunk 257, shared 91, union without Security rules 356
+
+  dataset  windows   pos  recordings  groups  windows_any_rule
+0    OTRF     5547   342         106      94               380
+1  Splunk    19592  1289          49      46              4534
+E1_within_Splunk rep42 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235
+E1_within_Splunk rep42 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278
+E1_within_Splunk rep42 B_event_model_LGBM       [Splunk] F1=0.725 PR-AUC=0.805
+E1_within_Splunk rep42 B_event_model_LR         [Splunk] F1=0.635 PR-AUC=0.557
+E1_within_Splunk rep42 R_rules_learned_LR       [Splunk] F1=0.470 PR-AUC=0.349
+E1_within_Splunk rep42 R_rules_learned_LGBM     [Splunk] F1=0.567 PR-AUC=0.442
+E1_within_Splunk rep42 D1_hybrid_LGBM           [Splunk] F1=0.722 PR-AUC=0.855
+E1_within_Splunk rep42 D1_hybrid_LR             [Splunk] F1=0.666 PR-AUC=0.589
+E1_within_Splunk rep42 B_no_names_LGBM          [Splunk] F1=0.684 PR-AUC=0.810
+E1_within_Splunk rep42 D1_no_names_LGBM         [Splunk] F1=0.723 PR-AUC=0.867
+E1_within_Splunk rep42 D1_predata_LGBM          [Splunk] F1=0.706 PR-AUC=0.833
+E1_within_Splunk rep43 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235
+E1_within_Splunk rep43 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278
+E1_within_Splunk rep43 B_event_model_LGBM       [Splunk] F1=0.710 PR-AUC=0.813
+E1_within_Splunk rep43 B_event_model_LR         [Splunk] F1=0.656 PR-AUC=0.547
+E1_within_Splunk rep43 R_rules_learned_LR       [Splunk] F1=0.481 PR-AUC=0.360
+E1_within_Splunk rep43 R_rules_learned_LGBM     [Splunk] F1=0.567 PR-AUC=0.457
+E1_within_Splunk rep43 D1_hybrid_LGBM           [Splunk] F1=0.727 PR-AUC=0.825
+E1_within_Splunk rep43 D1_hybrid_LR             [Splunk] F1=0.701 PR-AUC=0.563
+E1_within_Splunk rep43 B_no_names_LGBM          [Splunk] F1=0.717 PR-AUC=0.828
+E1_within_Splunk rep43 D1_no_names_LGBM         [Splunk] F1=0.800 PR-AUC=0.870
+E1_within_Splunk rep43 D1_predata_LGBM          [Splunk] F1=0.713 PR-AUC=0.843
+E1_within_Splunk rep44 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235
+E1_within_Splunk rep44 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278
+E1_within_Splunk rep44 B_event_model_LGBM       [Splunk] F1=0.701 PR-AUC=0.794
+E1_within_Splunk rep44 B_event_model_LR         [Splunk] F1=0.644 PR-AUC=0.575
+E1_within_Splunk rep44 R_rules_learned_LR       [Splunk] F1=0.456 PR-AUC=0.344
+E1_within_Splunk rep44 R_rules_learned_LGBM     [Splunk] F1=0.553 PR-AUC=0.453
+E1_within_Splunk rep44 D1_hybrid_LGBM           [Splunk] F1=0.725 PR-AUC=0.818
+E1_within_Splunk rep44 D1_hybrid_LR             [Splunk] F1=0.646 PR-AUC=0.576
+E1_within_Splunk rep44 B_no_names_LGBM          [Splunk] F1=0.729 PR-AUC=0.831
+E1_within_Splunk rep44 D1_no_names_LGBM         [Splunk] F1=0.742 PR-AUC=0.866
+E1_within_Splunk rep44 D1_predata_LGBM          [Splunk] F1=0.740 PR-AUC=0.812
+E1_within_Splunk rep45 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235
+E1_within_Splunk rep45 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278
+E1_within_Splunk rep45 B_event_model_LGBM       [Splunk] F1=0.728 PR-AUC=0.828
+E1_within_Splunk rep45 B_event_model_LR         [Splunk] F1=0.666 PR-AUC=0.595
+E1_within_Splunk rep45 R_rules_learned_LR       [Splunk] F1=0.486 PR-AUC=0.349
+E1_within_Splunk rep45 R_rules_learned_LGBM     [Splunk] F1=0.537 PR-AUC=0.445
+E1_within_Splunk rep45 D1_hybrid_LGBM           [Splunk] F1=0.740 PR-AUC=0.847
+E1_within_Splunk rep45 D1_hybrid_LR             [Splunk] F1=0.697 PR-AUC=0.584
+E1_within_Splunk rep45 B_no_names_LGBM          [Splunk] F1=0.670 PR-AUC=0.839
+E1_within_Splunk rep45 D1_no_names_LGBM         [Splunk] F1=0.753 PR-AUC=0.881
+E1_within_Splunk rep45 D1_predata_LGBM          [Splunk] F1=0.747 PR-AUC=0.841
+E1_within_Splunk rep46 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235
+E1_within_Splunk rep46 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278
+E1_within_Splunk rep46 B_event_model_LGBM       [Splunk] F1=0.705 PR-AUC=0.792
+E1_within_Splunk rep46 B_event_model_LR         [Splunk] F1=0.669 PR-AUC=0.539
+E1_within_Splunk rep46 R_rules_learned_LR       [Splunk] F1=0.438 PR-AUC=0.296
+E1_within_Splunk rep46 R_rules_learned_LGBM     [Splunk] F1=0.526 PR-AUC=0.412
+E1_within_Splunk rep46 D1_hybrid_LGBM           [Splunk] F1=0.727 PR-AUC=0.823
+E1_within_Splunk rep46 D1_hybrid_LR             [Splunk] F1=0.646 PR-AUC=0.526
+E1_within_Splunk rep46 B_no_names_LGBM          [Splunk] F1=0.694 PR-AUC=0.804
+E1_within_Splunk rep46 D1_no_names_LGBM         [Splunk] F1=0.720 PR-AUC=0.851
+E1_within_Splunk rep46 D1_predata_LGBM          [Splunk] F1=0.729 PR-AUC=0.804
+E3_pooled rep42 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261
+E3_pooled rep42 A_predata_rules          [all] F1=0.355 PR-AUC=0.286
+E3_pooled rep42 B_event_model_LGBM       [all] F1=0.725 PR-AUC=0.805
+E3_pooled rep42 B_event_model_LR         [all] F1=0.684 PR-AUC=0.602
+E3_pooled rep42 R_rules_learned_LR       [all] F1=0.554 PR-AUC=0.460
+E3_pooled rep42 R_rules_learned_LGBM     [all] F1=0.613 PR-AUC=0.540
+E3_pooled rep42 D1_hybrid_LGBM           [all] F1=0.767 PR-AUC=0.850
+E3_pooled rep42 D1_hybrid_LR             [all] F1=0.694 PR-AUC=0.684
+E3_pooled rep42 B_no_names_LGBM          [all] F1=0.704 PR-AUC=0.829
+E3_pooled rep42 D1_no_names_LGBM         [all] F1=0.790 PR-AUC=0.866
+E3_pooled rep42 D1_predata_LGBM          [all] F1=0.752 PR-AUC=0.845
+E3_pooled rep43 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261
+E3_pooled rep43 A_predata_rules          [all] F1=0.355 PR-AUC=0.286
+E3_pooled rep43 B_event_model_LGBM       [all] F1=0.748 PR-AUC=0.841
+E3_pooled rep43 B_event_model_LR         [all] F1=0.691 PR-AUC=0.613
+E3_pooled rep43 R_rules_learned_LR       [all] F1=0.533 PR-AUC=0.445
+E3_pooled rep43 R_rules_learned_LGBM     [all] F1=0.612 PR-AUC=0.521
+E3_pooled rep43 D1_hybrid_LGBM           [all] F1=0.782 PR-AUC=0.871
+E3_pooled rep43 D1_hybrid_LR             [all] F1=0.716 PR-AUC=0.676
+E3_pooled rep43 B_no_names_LGBM          [all] F1=0.794 PR-AUC=0.844
+E3_pooled rep43 D1_no_names_LGBM         [all] F1=0.822 PR-AUC=0.871
+E3_pooled rep43 D1_predata_LGBM          [all] F1=0.754 PR-AUC=0.861
+E3_pooled rep44 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261
+E3_pooled rep44 A_predata_rules          [all] F1=0.355 PR-AUC=0.286
+E3_pooled rep44 B_event_model_LGBM       [all] F1=0.743 PR-AUC=0.822
+E3_pooled rep44 B_event_model_LR         [all] F1=0.687 PR-AUC=0.596
+E3_pooled rep44 R_rules_learned_LR       [all] F1=0.546 PR-AUC=0.451
+E3_pooled rep44 R_rules_learned_LGBM     [all] F1=0.607 PR-AUC=0.528
+E3_pooled rep44 D1_hybrid_LGBM           [all] F1=0.756 PR-AUC=0.860
+E3_pooled rep44 D1_hybrid_LR             [all] F1=0.717 PR-AUC=0.656
+E3_pooled rep44 B_no_names_LGBM          [all] F1=0.771 PR-AUC=0.848
+E3_pooled rep44 D1_no_names_LGBM         [all] F1=0.833 PR-AUC=0.871
+E3_pooled rep44 D1_predata_LGBM          [all] F1=0.762 PR-AUC=0.861
+E3_pooled rep45 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261
+E3_pooled rep45 A_predata_rules          [all] F1=0.355 PR-AUC=0.286
+E3_pooled rep45 B_event_model_LGBM       [all] F1=0.735 PR-AUC=0.788
+E3_pooled rep45 B_event_model_LR         [all] F1=0.685 PR-AUC=0.609
+E3_pooled rep45 R_rules_learned_LR       [all] F1=0.543 PR-AUC=0.440
+E3_pooled rep45 R_rules_learned_LGBM     [all] F1=0.608 PR-AUC=0.552
+E3_pooled rep45 D1_hybrid_LGBM           [all] F1=0.771 PR-AUC=0.851
+E3_pooled rep45 D1_hybrid_LR             [all] F1=0.694 PR-AUC=0.660
+E3_pooled rep45 B_no_names_LGBM          [all] F1=0.716 PR-AUC=0.836
+E3_pooled rep45 D1_no_names_LGBM         [all] F1=0.773 PR-AUC=0.875
+E3_pooled rep45 D1_predata_LGBM          [all] F1=0.747 PR-AUC=0.832
+E3_pooled rep46 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261
+E3_pooled rep46 A_predata_rules          [all] F1=0.355 PR-AUC=0.286
+E3_pooled rep46 B_event_model_LGBM       [all] F1=0.711 PR-AUC=0.823
+E3_pooled rep46 B_event_model_LR         [all] F1=0.682 PR-AUC=0.618
+E3_pooled rep46 R_rules_learned_LR       [all] F1=0.553 PR-AUC=0.458
+E3_pooled rep46 R_rules_learned_LGBM     [all] F1=0.611 PR-AUC=0.530
+E3_pooled rep46 D1_hybrid_LGBM           [all] F1=0.769 PR-AUC=0.854
+E3_pooled rep46 D1_hybrid_LR             [all] F1=0.713 PR-AUC=0.680
+E3_pooled rep46 B_no_names_LGBM          [all] F1=0.718 PR-AUC=0.824
+E3_pooled rep46 D1_no_names_LGBM         [all] F1=0.805 PR-AUC=0.859
+E3_pooled rep46 D1_predata_LGBM          [all] F1=0.734 PR-AUC=0.856
+E0_within_OTRF_common_space rep42 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569
+E0_within_OTRF_common_space rep42 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414
+E0_within_OTRF_common_space rep42 B_event_model_LGBM       [OTRF] F1=0.862 PR-AUC=0.896
+E0_within_OTRF_common_space rep42 B_event_model_LR         [OTRF] F1=0.798 PR-AUC=0.776
+E0_within_OTRF_common_space rep42 R_rules_learned_LR       [OTRF] F1=0.723 PR-AUC=0.584
+E0_within_OTRF_common_space rep42 R_rules_learned_LGBM     [OTRF] F1=0.724 PR-AUC=0.603
+E0_within_OTRF_common_space rep42 D1_hybrid_LGBM           [OTRF] F1=0.876 PR-AUC=0.897
+E0_within_OTRF_common_space rep42 D1_hybrid_LR             [OTRF] F1=0.846 PR-AUC=0.809
+E0_within_OTRF_common_space rep42 B_no_names_LGBM          [OTRF] F1=0.791 PR-AUC=0.855
+E0_within_OTRF_common_space rep42 D1_no_names_LGBM         [OTRF] F1=0.850 PR-AUC=0.883
+E0_within_OTRF_common_space rep42 D1_predata_LGBM          [OTRF] F1=0.881 PR-AUC=0.907
+E0_within_OTRF_common_space rep43 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569
+E0_within_OTRF_common_space rep43 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414
+E0_within_OTRF_common_space rep43 B_event_model_LGBM       [OTRF] F1=0.873 PR-AUC=0.899
+E0_within_OTRF_common_space rep43 B_event_model_LR         [OTRF] F1=0.842 PR-AUC=0.781
+E0_within_OTRF_common_space rep43 R_rules_learned_LR       [OTRF] F1=0.733 PR-AUC=0.593
+E0_within_OTRF_common_space rep43 R_rules_learned_LGBM     [OTRF] F1=0.720 PR-AUC=0.592
+E0_within_OTRF_common_space rep43 D1_hybrid_LGBM           [OTRF] F1=0.871 PR-AUC=0.895
+E0_within_OTRF_common_space rep43 D1_hybrid_LR             [OTRF] F1=0.836 PR-AUC=0.805
+E0_within_OTRF_common_space rep43 B_no_names_LGBM          [OTRF] F1=0.814 PR-AUC=0.876
+E0_within_OTRF_common_space rep43 D1_no_names_LGBM         [OTRF] F1=0.863 PR-AUC=0.885
+E0_within_OTRF_common_space rep43 D1_predata_LGBM          [OTRF] F1=0.878 PR-AUC=0.906
+E0_within_OTRF_common_space rep44 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569
+E0_within_OTRF_common_space rep44 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414
+E0_within_OTRF_common_space rep44 B_event_model_LGBM       [OTRF] F1=0.865 PR-AUC=0.911
+E0_within_OTRF_common_space rep44 B_event_model_LR         [OTRF] F1=0.847 PR-AUC=0.822
+E0_within_OTRF_common_space rep44 R_rules_learned_LR       [OTRF] F1=0.745 PR-AUC=0.630
+E0_within_OTRF_common_space rep44 R_rules_learned_LGBM     [OTRF] F1=0.705 PR-AUC=0.597
+E0_within_OTRF_common_space rep44 D1_hybrid_LGBM           [OTRF] F1=0.877 PR-AUC=0.913
+E0_within_OTRF_common_space rep44 D1_hybrid_LR             [OTRF] F1=0.853 PR-AUC=0.839
+E0_within_OTRF_common_space rep44 B_no_names_LGBM          [OTRF] F1=0.847 PR-AUC=0.891
+E0_within_OTRF_common_space rep44 D1_no_names_LGBM         [OTRF] F1=0.862 PR-AUC=0.910
+E0_within_OTRF_common_space rep44 D1_predata_LGBM          [OTRF] F1=0.886 PR-AUC=0.920
+E0_within_OTRF_common_space rep45 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569
+E0_within_OTRF_common_space rep45 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414
+E0_within_OTRF_common_space rep45 B_event_model_LGBM       [OTRF] F1=0.861 PR-AUC=0.888
+E0_within_OTRF_common_space rep45 B_event_model_LR         [OTRF] F1=0.787 PR-AUC=0.793
+E0_within_OTRF_common_space rep45 R_rules_learned_LR       [OTRF] F1=0.743 PR-AUC=0.609
+E0_within_OTRF_common_space rep45 R_rules_learned_LGBM     [OTRF] F1=0.707 PR-AUC=0.607
+E0_within_OTRF_common_space rep45 D1_hybrid_LGBM           [OTRF] F1=0.882 PR-AUC=0.890
+E0_within_OTRF_common_space rep45 D1_hybrid_LR             [OTRF] F1=0.828 PR-AUC=0.836
+E0_within_OTRF_common_space rep45 B_no_names_LGBM          [OTRF] F1=0.817 PR-AUC=0.858
+E0_within_OTRF_common_space rep45 D1_no_names_LGBM         [OTRF] F1=0.852 PR-AUC=0.883
+E0_within_OTRF_common_space rep45 D1_predata_LGBM          [OTRF] F1=0.872 PR-AUC=0.895
+E0_within_OTRF_common_space rep46 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569
+E0_within_OTRF_common_space rep46 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414
+E0_within_OTRF_common_space rep46 B_event_model_LGBM       [OTRF] F1=0.880 PR-AUC=0.897
+E0_within_OTRF_common_space rep46 B_event_model_LR         [OTRF] F1=0.791 PR-AUC=0.796
+E0_within_OTRF_common_space rep46 R_rules_learned_LR       [OTRF] F1=0.753 PR-AUC=0.635
+E0_within_OTRF_common_space rep46 R_rules_learned_LGBM     [OTRF] F1=0.723 PR-AUC=0.630
+E0_within_OTRF_common_space rep46 D1_hybrid_LGBM           [OTRF] F1=0.877 PR-AUC=0.902
+E0_within_OTRF_common_space rep46 D1_hybrid_LR             [OTRF] F1=0.833 PR-AUC=0.841
+E0_within_OTRF_common_space rep46 B_no_names_LGBM          [OTRF] F1=0.832 PR-AUC=0.871
+E0_within_OTRF_common_space rep46 D1_no_names_LGBM         [OTRF] F1=0.868 PR-AUC=0.891
+E0_within_OTRF_common_space rep46 D1_predata_LGBM          [OTRF] F1=0.894 PR-AUC=0.895
+E2_train_OTRF_test_Splunk A_rules_fixed_severity   P=0.184 R=0.555 F1=0.277 PR-AUC=0.235
+E2_train_OTRF_test_Splunk A_predata_rules          P=0.275 R=0.400 F1=0.326 PR-AUC=0.278
+E2_train_OTRF_test_Splunk B_event_model_LGBM       P=0.139 R=0.607 F1=0.226 PR-AUC=0.150
+E2_train_OTRF_test_Splunk B_event_model_LR         P=0.168 R=0.905 F1=0.283 PR-AUC=0.133
+E2_train_OTRF_test_Splunk R_rules_learned_LR       P=0.188 R=0.631 F1=0.290 PR-AUC=0.174
+E2_train_OTRF_test_Splunk R_rules_learned_LGBM     P=0.193 R=0.605 F1=0.293 PR-AUC=0.259
+E2_train_OTRF_test_Splunk D1_hybrid_LGBM           P=0.234 R=0.694 F1=0.350 PR-AUC=0.185
+E2_train_OTRF_test_Splunk D1_hybrid_LR             P=0.178 R=0.938 F1=0.299 PR-AUC=0.171
+E2_train_OTRF_test_Splunk B_no_names_LGBM          P=0.062 R=0.180 F1=0.093 PR-AUC=0.115
+E2_train_OTRF_test_Splunk D1_no_names_LGBM         P=0.185 R=0.583 F1=0.281 PR-AUC=0.169
+E2_train_OTRF_test_Splunk D1_predata_LGBM          P=0.258 R=0.605 F1=0.362 PR-AUC=0.197
+E2_train_Splunk_test_OTRF A_rules_fixed_severity   P=0.663 R=0.541 F1=0.596 PR-AUC=0.569
+E2_train_Splunk_test_OTRF A_predata_rules          P=0.791 R=0.398 F1=0.529 PR-AUC=0.414
+E2_train_Splunk_test_OTRF B_event_model_LGBM       P=0.864 R=0.260 F1=0.400 PR-AUC=0.543
+E2_train_Splunk_test_OTRF B_event_model_LR         P=0.763 R=0.462 F1=0.576 PR-AUC=0.535
+E2_train_Splunk_test_OTRF R_rules_learned_LR       P=0.894 R=0.520 F1=0.658 PR-AUC=0.514
+E2_train_Splunk_test_OTRF R_rules_learned_LGBM     P=0.763 R=0.696 F1=0.728 PR-AUC=0.639
+E2_train_Splunk_test_OTRF D1_hybrid_LGBM           P=0.847 R=0.436 F1=0.575 PR-AUC=0.685
+E2_train_Splunk_test_OTRF D1_hybrid_LR             P=0.704 R=0.424 F1=0.529 PR-AUC=0.491
+E2_train_Splunk_test_OTRF B_no_names_LGBM          P=0.658 R=0.292 F1=0.405 PR-AUC=0.457
+E2_train_Splunk_test_OTRF D1_no_names_LGBM         P=0.816 R=0.468 F1=0.595 PR-AUC=0.661
+E2_train_Splunk_test_OTRF D1_predata_LGBM          P=0.887 R=0.345 F1=0.497 PR-AUC=0.636
+
+                     experiment test_on                  system  precision  recall     f1  pr_auc      tp      fp      fn        n   n_pos  f1_rep_std  pr_auc_rep_std  n_repeats
+0              E1_within_Splunk  Splunk  A_rules_fixed_severity      0.184   0.555  0.277   0.235   715.0  3167.0   574.0  19592.0  1289.0       0.000           0.000          5
+1              E1_within_Splunk  Splunk         A_predata_rules      0.275   0.400  0.326   0.278   516.0  1357.0   773.0  19592.0  1289.0       0.000           0.000          5
+2              E1_within_Splunk  Splunk      B_event_model_LGBM      0.628   0.826  0.714   0.807  1065.2   631.2   223.8  19592.0  1289.0       0.012           0.015          5
+3              E1_within_Splunk  Splunk        B_event_model_LR      0.561   0.783  0.654   0.562  1009.8   788.8   279.2  19592.0  1289.0       0.014           0.022          5
+4              E1_within_Splunk  Splunk      R_rules_learned_LR      0.548   0.408  0.466   0.339   526.0   439.8   763.0  19592.0  1289.0       0.019           0.025          5
+5              E1_within_Splunk  Splunk    R_rules_learned_LGBM      0.546   0.555  0.550   0.442   715.4   596.6   573.6  19592.0  1289.0       0.018           0.018          5
+6              E1_within_Splunk  Splunk          D1_hybrid_LGBM      0.653   0.825  0.728   0.833  1063.4   568.0   225.6  19592.0  1289.0       0.007           0.016          5
+7              E1_within_Splunk  Splunk            D1_hybrid_LR      0.599   0.764  0.671   0.568   985.2   663.4   303.8  19592.0  1289.0       0.027           0.025          5
+8              E1_within_Splunk  Splunk         B_no_names_LGBM      0.626   0.794  0.699   0.822  1023.4   615.0   265.6  19592.0  1289.0       0.024           0.015          5
+9              E1_within_Splunk  Splunk        D1_no_names_LGBM      0.676   0.840  0.748   0.867  1082.6   529.2   206.4  19592.0  1289.0       0.032           0.011          5
+10             E1_within_Splunk  Splunk         D1_predata_LGBM      0.648   0.829  0.727   0.826  1069.2   583.6   219.8  19592.0  1289.0       0.017           0.017          5
+11                    E3_pooled    OTRF  A_rules_fixed_severity      0.663   0.541  0.596   0.569   185.0    94.0   157.0   5547.0   342.0       0.000           0.000          5
+12                    E3_pooled  Splunk  A_rules_fixed_severity      0.184   0.555  0.277   0.235   715.0  3167.0   574.0  19592.0  1289.0       0.000           0.000          5
+13                    E3_pooled     all  A_rules_fixed_severity      0.216   0.552  0.311   0.261   900.0  3261.0   731.0  25139.0  1631.0       0.000           0.000          5
+14                    E3_pooled    OTRF         A_predata_rules      0.791   0.398  0.529   0.414   136.0    36.0   206.0   5547.0   342.0       0.000           0.000          5
+15                    E3_pooled  Splunk         A_predata_rules      0.275   0.400  0.326   0.278   516.0  1357.0   773.0  19592.0  1289.0       0.000           0.000          5
+16                    E3_pooled     all         A_predata_rules      0.319   0.400  0.355   0.286   652.0  1393.0   979.0  25139.0  1631.0       0.000           0.000          5
+17                    E3_pooled    OTRF      B_event_model_LGBM      0.783   0.870  0.824   0.879   297.6    82.4    44.4   5547.0   342.0       0.009           0.009          5
+18                    E3_pooled  Splunk      B_event_model_LGBM      0.623   0.827  0.710   0.807  1065.6   645.4   223.4  19592.0  1289.0       0.018           0.022          5
+19                    E3_pooled     all      B_event_model_LGBM      0.652   0.836  0.732   0.816  1363.2   727.8   267.8  25139.0  1631.0       0.015           0.020          5
+20                    E3_pooled    OTRF        B_event_model_LR      0.663   0.792  0.722   0.702   271.0   137.6    71.0   5547.0   342.0       0.010           0.016          5
+21                    E3_pooled  Splunk        B_event_model_LR      0.577   0.819  0.677   0.572  1056.0   775.2   233.0  19592.0  1289.0       0.003           0.007          5
+22                    E3_pooled     all        B_event_model_LR      0.593   0.814  0.686   0.607  1327.0   912.8   304.0  25139.0  1631.0       0.003           0.009          5
+23                    E3_pooled    OTRF      R_rules_learned_LR      0.885   0.590  0.708   0.603   201.8    26.2   140.2   5547.0   342.0       0.011           0.025          5
+24                    E3_pooled  Splunk      R_rules_learned_LR      0.554   0.467  0.507   0.410   602.6   485.6   686.4  19592.0  1289.0       0.010           0.013          5
+25                    E3_pooled     all      R_rules_learned_LR      0.611   0.493  0.546   0.451   804.4   511.8   826.6  25139.0  1631.0       0.009           0.008          5
+26                    E3_pooled    OTRF    R_rules_learned_LGBM      0.757   0.684  0.718   0.643   234.0    75.6   108.0   5547.0   342.0       0.009           0.014          5
+27                    E3_pooled  Splunk    R_rules_learned_LGBM      0.549   0.625  0.584   0.506   805.4   662.6   483.6  19592.0  1289.0       0.005           0.014          5
+28                    E3_pooled     all    R_rules_learned_LGBM      0.585   0.637  0.610   0.534  1039.4   738.2   591.6  25139.0  1631.0       0.003           0.012          5
+29                    E3_pooled    OTRF          D1_hybrid_LGBM      0.843   0.887  0.864   0.904   303.4    56.8    38.6   5547.0   342.0       0.016           0.006          5
+30                    E3_pooled  Splunk          D1_hybrid_LGBM      0.656   0.867  0.747   0.847  1117.6   587.8   171.4  19592.0  1289.0       0.010           0.009          5
+31                    E3_pooled     all          D1_hybrid_LGBM      0.688   0.871  0.769   0.857  1421.0   644.6   210.0  25139.0  1631.0       0.009           0.009          5
+32                    E3_pooled    OTRF            D1_hybrid_LR      0.751   0.794  0.770   0.783   271.4    91.4    70.6   5547.0   342.0       0.016           0.013          5
+33                    E3_pooled  Splunk            D1_hybrid_LR      0.605   0.809  0.692   0.638  1042.4   682.2   246.6  19592.0  1289.0       0.014           0.020          5
+34                    E3_pooled     all            D1_hybrid_LR      0.630   0.806  0.707   0.671  1313.8   773.6   317.2  25139.0  1631.0       0.012           0.013          5
+35                    E3_pooled    OTRF         B_no_names_LGBM      0.818   0.800  0.809   0.845   273.6    61.4    68.4   5547.0   342.0       0.016           0.011          5
+36                    E3_pooled  Splunk         B_no_names_LGBM      0.654   0.817  0.725   0.837  1053.4   572.2   235.6  19592.0  1289.0       0.048           0.014          5
+37                    E3_pooled     all         B_no_names_LGBM      0.682   0.814  0.740   0.836  1327.0   633.6   304.0  25139.0  1631.0       0.040           0.010          5
+38                    E3_pooled    OTRF        D1_no_names_LGBM      0.833   0.884  0.858   0.889   302.2    60.6    39.8   5547.0   342.0       0.010           0.008          5
+39                    E3_pooled  Splunk        D1_no_names_LGBM      0.720   0.881  0.792   0.863  1136.0   447.4   153.0  19592.0  1289.0       0.028           0.008          5
+40                    E3_pooled     all        D1_no_names_LGBM      0.741   0.882  0.805   0.868  1438.2   508.0   192.8  25139.0  1631.0       0.024           0.006          5
+41                    E3_pooled    OTRF         D1_predata_LGBM      0.833   0.881  0.856   0.907   301.4    60.8    40.6   5547.0   342.0       0.011           0.009          5
+42                    E3_pooled  Splunk         D1_predata_LGBM      0.631   0.855  0.725   0.839  1102.0   649.4   187.0  19592.0  1289.0       0.013           0.015          5
+43                    E3_pooled     all         D1_predata_LGBM      0.665   0.860  0.750   0.851  1403.4   710.2   227.6  25139.0  1631.0       0.010           0.013          5
+44  E0_within_OTRF_common_space    OTRF  A_rules_fixed_severity      0.663   0.541  0.596   0.569   185.0    94.0   157.0   5547.0   342.0       0.000           0.000          5
+45  E0_within_OTRF_common_space    OTRF         A_predata_rules      0.791   0.398  0.529   0.414   136.0    36.0   206.0   5547.0   342.0       0.000           0.000          5
+46  E0_within_OTRF_common_space    OTRF      B_event_model_LGBM      0.861   0.876  0.868   0.898   299.6    48.6    42.4   5547.0   342.0       0.008           0.008          5
+47  E0_within_OTRF_common_space    OTRF        B_event_model_LR      0.760   0.874  0.813   0.794   298.8    94.6    43.2   5547.0   342.0       0.029           0.018          5
+48  E0_within_OTRF_common_space    OTRF      R_rules_learned_LR      0.849   0.655  0.739   0.610   224.0    39.8   118.0   5547.0   342.0       0.012           0.022          5
+49  E0_within_OTRF_common_space    OTRF    R_rules_learned_LGBM      0.746   0.688  0.716   0.606   235.4    80.2   106.6   5547.0   342.0       0.009           0.015          5
+50  E0_within_OTRF_common_space    OTRF          D1_hybrid_LGBM      0.850   0.906  0.876   0.899   309.8    55.2    32.2   5547.0   342.0       0.004           0.009          5
+51  E0_within_OTRF_common_space    OTRF            D1_hybrid_LR      0.798   0.885  0.839   0.826   302.6    76.6    39.4   5547.0   342.0       0.010           0.018          5
+52  E0_within_OTRF_common_space    OTRF         B_no_names_LGBM      0.820   0.821  0.820   0.870   280.8    62.0    61.2   5547.0   342.0       0.021           0.015          5
+53  E0_within_OTRF_common_space    OTRF        D1_no_names_LGBM      0.849   0.870  0.859   0.890   297.6    53.2    44.4   5547.0   342.0       0.008           0.011          5
+54  E0_within_OTRF_common_space    OTRF         D1_predata_LGBM      0.861   0.905  0.882   0.905   309.4    50.0    32.6   5547.0   342.0       0.008           0.010          5
+55    E2_train_OTRF_test_Splunk  Splunk  A_rules_fixed_severity      0.184   0.555  0.277   0.235   715.0  3167.0   574.0  19592.0  1289.0         NaN             NaN          1
+56    E2_train_OTRF_test_Splunk  Splunk         A_predata_rules      0.275   0.400  0.326   0.278   516.0  1357.0   773.0  19592.0  1289.0         NaN             NaN          1
+57    E2_train_OTRF_test_Splunk  Splunk      B_event_model_LGBM      0.139   0.607  0.226   0.150   782.0  4840.0   507.0  19592.0  1289.0         NaN             NaN          1
+58    E2_train_OTRF_test_Splunk  Splunk        B_event_model_LR      0.168   0.905  0.283   0.133  1167.0  5788.0   122.0  19592.0  1289.0         NaN             NaN          1
+59    E2_train_OTRF_test_Splunk  Splunk      R_rules_learned_LR      0.188   0.631  0.290   0.174   814.0  3519.0   475.0  19592.0  1289.0         NaN             NaN          1
+60    E2_train_OTRF_test_Splunk  Splunk    R_rules_learned_LGBM      0.193   0.605  0.293   0.259   780.0  3259.0   509.0  19592.0  1289.0         NaN             NaN          1
+61    E2_train_OTRF_test_Splunk  Splunk          D1_hybrid_LGBM      0.234   0.694  0.350   0.185   895.0  2934.0   394.0  19592.0  1289.0         NaN             NaN          1
+62    E2_train_OTRF_test_Splunk  Splunk            D1_hybrid_LR      0.178   0.938  0.299   0.171  1209.0  5593.0    80.0  19592.0  1289.0         NaN             NaN          1
+63    E2_train_OTRF_test_Splunk  Splunk         B_no_names_LGBM      0.062   0.180  0.093   0.115   232.0  3495.0  1057.0  19592.0  1289.0         NaN             NaN          1
+64    E2_train_OTRF_test_Splunk  Splunk        D1_no_names_LGBM      0.185   0.583  0.281   0.169   751.0  3298.0   538.0  19592.0  1289.0         NaN             NaN          1
+65    E2_train_OTRF_test_Splunk  Splunk         D1_predata_LGBM      0.258   0.605  0.362   0.197   780.0  2242.0   509.0  19592.0  1289.0         NaN             NaN          1
+66    E2_train_Splunk_test_OTRF    OTRF  A_rules_fixed_severity      0.663   0.541  0.596   0.569   185.0    94.0   157.0   5547.0   342.0         NaN             NaN          1
+67    E2_train_Splunk_test_OTRF    OTRF         A_predata_rules      0.791   0.398  0.529   0.414   136.0    36.0   206.0   5547.0   342.0         NaN             NaN          1
+68    E2_train_Splunk_test_OTRF    OTRF      B_event_model_LGBM      0.864   0.260  0.400   0.543    89.0    14.0   253.0   5547.0   342.0         NaN             NaN          1
+69    E2_train_Splunk_test_OTRF    OTRF        B_event_model_LR      0.763   0.462  0.576   0.535   158.0    49.0   184.0   5547.0   342.0         NaN             NaN          1
+70    E2_train_Splunk_test_OTRF    OTRF      R_rules_learned_LR      0.894   0.520  0.658   0.514   178.0    21.0   164.0   5547.0   342.0         NaN             NaN          1
+71    E2_train_Splunk_test_OTRF    OTRF    R_rules_learned_LGBM      0.763   0.696  0.728   0.639   238.0    74.0   104.0   5547.0   342.0         NaN             NaN          1
+72    E2_train_Splunk_test_OTRF    OTRF          D1_hybrid_LGBM      0.847   0.436  0.575   0.685   149.0    27.0   193.0   5547.0   342.0         NaN             NaN          1
+73    E2_train_Splunk_test_OTRF    OTRF            D1_hybrid_LR      0.704   0.424  0.529   0.491   145.0    61.0   197.0   5547.0   342.0         NaN             NaN          1
+74    E2_train_Splunk_test_OTRF    OTRF         B_no_names_LGBM      0.658   0.292  0.405   0.457   100.0    52.0   242.0   5547.0   342.0         NaN             NaN          1
+75    E2_train_Splunk_test_OTRF    OTRF        D1_no_names_LGBM      0.816   0.468  0.595   0.661   160.0    36.0   182.0   5547.0   342.0         NaN             NaN          1
+76    E2_train_Splunk_test_OTRF    OTRF         D1_predata_LGBM      0.887   0.345  0.497   0.636   118.0    15.0   224.0   5547.0   342.0         NaN             NaN          1
+DONE

@@ -1,0 +1,16 @@
+title,level,techniques,lr_std_coef,lgbm_gain,mal_hit,ben_hit
+HackTool - Covenant PowerShell Launcher,high,T1059.001;T1564.003,0.5323683738178077,0.0,5,0
+Whoami.EXE Execution From Privileged Process,high,T1033,0.38996360095693144,7.065154939889908,10,0
+New User Created Via Net.EXE,medium,T1136.001,0.2886862390567252,0.0,3,0
+Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium,T1047;T1059.001,0.28072934895421336,0.0,4,0
+Alternate PowerShell Hosts Pipe,medium,T1059.001,0.27286031031759894,7.069419860839844,10,1
+Net WebClient Casing Anomalies,high,T1059.001,0.26352768120624537,19.198424756526947,20,0
+Suspicious Execution of Powershell with Base64,medium,T1059.001,0.26130115168988155,23.69857895374298,23,0
+PowerShell Core DLL Loaded By Non PowerShell Process,medium,T1059.001,0.258041557621065,0.0,11,5
+Potential CobaltStrike Process Patterns,high,T1059,0.21877523293011697,0.0,4,0
+PSScriptPolicyTest Creation By Uncommon Process,medium,,0.19893245044405053,0.0,10,7
+Remote PowerShell Session Host Process (WinRM),medium,T1021.006;T1059.001,0.15348972380820924,4.777929782867432,4,10
+Suspicious Process By Web Server Process,high,T1190;T1505.003,0.14946264867235784,0.0,3,0
+WMI Persistence - Script Event Consumer,medium,T1546.003,0.13873553248096315,0.0,2,0
+Suspicious PowerShell Parent Process,high,T1059.001,0.13106148334301987,0.0,6,0
+Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium,T1087.001;T1087.002,0.12664423829575924,0.0,6,0

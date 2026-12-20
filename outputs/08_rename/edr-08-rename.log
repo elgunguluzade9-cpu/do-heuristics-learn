@@ -1,0 +1,49 @@
+[{"stream_name":"stdout","time":3.911041251,"data":"events.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/events.parquet']\n"}
+,{"stream_name":"stdout","time":9.534118027,"data":"malicious_processes.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/malicious_processes.csv']\n"}
+,{"stream_name":"stdout","time":9.693737546,"data":"recordings.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/recordings.csv']\n"}
+,{"stream_name":"stdout","time":9.831897087,"data":"attack processes: 277 | renamed: 229 | not renamed: 48\n"}
+,{"stream_name":"stdout","time":9.838972948,"data":"img\n"}
+,{"stream_name":"stdout","time":9.839122928,"data":"powershell.exe     52\n"}
+,{"stream_name":"stdout","time":9.839141225,"data":"cmd.exe            22\n"}
+,{"stream_name":"stdout","time":9.839147277,"data":"whoami.exe         20\n"}
+,{"stream_name":"stdout","time":9.839152286000001,"data":"grunthttp.exe      18\n"}
+,{"stream_name":"stdout","time":9.839157357,"data":"payload.exe        17\n"}
+,{"stream_name":"stdout","time":9.839162186,"data":"reg.exe             9\n"}
+,{"stream_name":"stdout","time":9.839166711,"data":"calc.exe            7\n"}
+,{"stream_name":"stdout","time":9.839290688,"data":"sc.exe              7\n"}
+,{"stream_name":"stdout","time":9.839299207,"data":"auditpol.exe        6\n"}
+,{"stream_name":"stdout","time":9.83930427,"data":"net1.exe            5\n"}
+,{"stream_name":"stdout","time":9.839308863,"data":"net.exe             5\n"}
+,{"stream_name":"stdout","time":9.839313507,"data":"netsh.exe           4\n"}
+,{"stream_name":"stdout","time":9.83931789,"data":"schtasks.exe        3\n"}
+,{"stream_name":"stdout","time":9.839321928,"data":"notepad.exe         3\n"}
+,{"stream_name":"stdout","time":9.839325884,"data":"wmic.exe            3\n"}
+,{"stream_name":"stdout","time":9.839329922,"data":"rundll32.exe        3\n"}
+,{"stream_name":"stdout","time":9.839333773,"data":"cvtres.exe          3\n"}
+,{"stream_name":"stdout","time":9.839337577,"data":"csc.exe             3\n"}
+,{"stream_name":"stdout","time":9.839341418,"data":"wevtutil.exe        3\n"}
+,{"stream_name":"stdout","time":9.839345208,"data":"mshta.exe           3\n"}
+,{"stream_name":"stdout","time":9.839358251,"data":"rubeus.exe          2\n"}
+,{"stream_name":"stdout","time":9.839361936,"data":"purplesharp.exe     2\n"}
+,{"stream_name":"stdout","time":9.839365717,"data":"python.exe          2\n"}
+,{"stream_name":"stdout","time":9.839369358,"data":"fodhelper.exe       2\n"}
+,{"stream_name":"stdout","time":9.839373682,"data":"regsvr32.exe        1\n"}
+,{"stream_name":"stdout","time":10.816184325,"data":"events touched: 63984\n"}
+,{"stream_name":"stdout","time":20.182106262,"data":"variant: name-only | PE OriginalFileName changed too: False\n"}
+,{"stream_name":"stdout","time":20.182160809,"data":"events whose raw fields changed: 63138\n"}
+,{"stream_name":"stdout","time":20.405147546,"data":"   C:\\Windows\\System32\\c0299e3a.exe | \"C:\\windows\\system32\\c0299e3a.exe\" /user\n"}
+,{"stream_name":"stdout","time":20.405189414,"data":"   C:\\Windows\\System32\\c64187cf.exe | \"C:\\windows\\system32\\c64187cf.exe\" localgroup Administrators\n"}
+,{"stream_name":"stdout","time":20.405198057,"data":"   C:\\Windows\\System32\\a1f067ac.exe | C:\\windows\\system32\\a1f067ac.exe localgroup Administrators\n"}
+,{"stream_name":"stdout","time":20.405203098,"data":"   C:\\Windows\\System32\\c64187cf.exe | \"C:\\windows\\system32\\c64187cf.exe\" user\n"}
+,{"stream_name":"stdout","time":20.405208049,"data":"   C:\\Windows\\System32\\a1f067ac.exe | C:\\windows\\system32\\a1f067ac.exe user\n"}
+,{"stream_name":"stdout","time":20.405239839,"data":"   C:\\Windows\\System32\\c64187cf.exe | \"C:\\windows\\system32\\c64187cf.exe\" user /domain\n"}
+,{"stream_name":"stdout","time":20.405244789,"data":"   C:\\Windows\\System32\\a1f067ac.exe | C:\\windows\\system32\\a1f067ac.exe user /domain\n"}
+,{"stream_name":"stdout","time":20.405248699,"data":"   C:\\Windows\\System32\\47070bf5.exe | \"C:\\windows\\system32\\47070bf5.exe\" /Create /F /SC DAILY /ST 09:00 /TN MordorSchtask /TR \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershe\n"}
+,{"stream_name":"stdout","time":25.029752497,"data":"DONE\n"}
+,{"stream_name":"stderr","time":28.783115538,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.783171806,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":29.277495899,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":29.277544328,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31.707369401,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33.214707764,"data":"[NbConvertApp] Writing 303404 bytes to __results__.html\n"}
+]

@@ -1,0 +1,14 @@
+{
+  "id": "altuntarverdiyev/edr-10-learning-curve",
+  "title": "edr-10-learning-curve",
+  "code_file": "s10_learning_curve.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["altuntarverdiyev/edr-03-sigma", "altuntarverdiyev/edr-04-windows"]
+}

@@ -1,0 +1,18 @@
+{
+ "n_windows_total": 5713,
+ "n_recordings_total": 109,
+ "n_windows_eval": 5547,
+ "n_meta_ids_eval": 94,
+ "n_recordings_eval": 106,
+ "n_pos": 342,
+ "n_neg": 5205,
+ "excluded_meta_ids": [
+  "SDWIN-200609225055",
+  "SDWIN-201219075059",
+  "SDWIN-210427020247"
+ ],
+ "n_event_features": 64,
+ "n_rule_columns": 208,
+ "n_technique_columns": 105,
+ "seed": 42
+}

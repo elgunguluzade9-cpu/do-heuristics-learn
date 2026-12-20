@@ -1,0 +1,120 @@
+[{"stream_name":"stderr","time":10.432968137,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":10.433016835,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":11.176591711,"data":"events.parquet candidates: ['/kaggle/input/notebooks/altuntarverdiyev/edr-12-splunk-parse/events.parquet']\n"}
+,{"stream_name":"stdout","time":14.118064561,"data":"events: 381603\n"}
+,{"stream_name":"stdout","time":14.159583019,"data":"category\n"}
+,{"stream_name":"stdout","time":14.159611933,"data":"process_access          307861\n"}
+,{"stream_name":"stdout","time":14.159616096,"data":"process_creation         15374\n"}
+,{"stream_name":"stdout","time":14.159619184,"data":"file_delete              15269\n"}
+,{"stream_name":"stdout","time":14.159642202,"data":"file_event               12681\n"}
+,{"stream_name":"stdout","time":14.159647521,"data":"image_load                9565\n"}
+,{"stream_name":"stdout","time":14.15965223,"data":"registry_add              7141\n"}
+,{"stream_name":"stdout","time":14.159656897,"data":"network_connection        4487\n"}
+,{"stream_name":"stdout","time":14.159661154,"data":"registry_set              4162\n"}
+,{"stream_name":"stdout","time":14.159665634,"data":"dns_query                 2980\n"}
+,{"stream_name":"stdout","time":14.159670066,"data":"pipe_created              1319\n"}
+,{"stream_name":"stdout","time":14.159674762,"data":"process_termination        262\n"}
+,{"stream_name":"stdout","time":14.159679358,"data":"driver_load                256\n"}
+,{"stream_name":"stdout","time":14.159683293,"data":"create_stream_hash          74\n"}
+,{"stream_name":"stdout","time":14.159687282,"data":"sysmon_4                    64\n"}
+,{"stream_name":"stdout","time":14.159691314,"data":"create_remote_thread        37\n"}
+,{"stream_name":"stdout","time":14.159697344,"data":"sysmon_16                   32\n"}
+,{"stream_name":"stdout","time":14.159705603,"data":"file_change                 25\n"}
+,{"stream_name":"stdout","time":14.159708239,"data":"wmi_event                    9\n"}
+,{"stream_name":"stdout","time":14.159710961,"data":"clipboard                    4\n"}
+,{"stream_name":"stdout","time":14.159713687,"data":"raw_access_thread            1\n"}
+,{"stream_name":"stdout","time":14.246021409,"data":"table t_clipboard: 4 rows, 12 cols\n"}
+,{"stream_name":"stdout","time":14.247483603,"data":"table t_create_remote_thread: 37 rows, 13 cols\n"}
+,{"stream_name":"stdout","time":14.249564746,"data":"table t_create_stream_hash: 74 rows, 13 cols\n"}
+,{"stream_name":"stdout","time":14.308925904,"data":"table t_dns_query: 2980 rows, 12 cols\n"}
+,{"stream_name":"stdout","time":14.315199554,"data":"table t_driver_load: 256 rows, 10 cols\n"}
+,{"stream_name":"stdout","time":14.316534396,"data":"table t_file_change: 25 rows, 13 cols\n"}
+,{"stream_name":"stdout","time":14.68278638,"data":"table t_file_delete: 15269 rows, 13 cols\n"}
+,{"stream_name":"stdout","time":14.948825353,"data":"table t_file_event: 12681 rows, 12 cols\n"}
+,{"stream_name":"stdout","time":15.295668721,"data":"table t_image_load: 9565 rows, 19 cols\n"}
+,{"stream_name":"stdout","time":15.451642365,"data":"table t_network_connection: 4487 rows, 22 cols\n"}
+,{"stream_name":"stdout","time":15.484858557,"data":"table t_pipe_created: 1319 rows, 11 cols\n"}
+,{"stream_name":"stdout","time":25.526542063,"data":"table t_process_access: 307861 rows, 16 cols\n"}
+,{"stream_name":"stdout","time":26.477862557,"data":"table t_process_creation: 15374 rows, 26 cols\n"}
+,{"stream_name":"stdout","time":26.518535973,"data":"table t_process_termination: 262 rows, 9 cols\n"}
+,{"stream_name":"stdout","time":26.519937749,"data":"table t_raw_access_thread: 1 rows, 9 cols\n"}
+,{"stream_name":"stdout","time":26.657983925,"data":"table t_registry_add: 7141 rows, 12 cols\n"}
+,{"stream_name":"stdout","time":26.752771215,"data":"table t_registry_set: 4162 rows, 13 cols\n"}
+,{"stream_name":"stdout","time":26.756169134,"data":"table t_sysmon_16: 32 rows, 7 cols\n"}
+,{"stream_name":"stdout","time":26.757812785,"data":"table t_sysmon_4: 64 rows, 8 cols\n"}
+,{"stream_name":"stdout","time":26.758598597,"data":"table t_wmi_event: 9 rows, 15 cols\n"}
+,{"stream_name":"stdout","time":32.792199056,"data":"rule files under rules/windows: 2426\n"}
+,{"stream_name":"stdout","time":153.565305109,"data":"rules processed in 121s; skipped files: {}\n"}
+,{"stream_name":"stdout","time":153.672683994,"data":"conv\n"}
+,{"stream_name":"stdout","time":153.672719441,"data":"ok               2216\n"}
+,{"stream_name":"stdout","time":153.672724331,"data":"skip_category     210\n"}
+,{"stream_name":"stdout","time":153.677222381,"data":"event-rule hits: 22754 | distinct rules hit: 258 | events with \u003e=1 hit: 18677\n"}
+,{"stream_name":"stdout","time":153.696008446,"data":"                                                                                                 title          level            category  n_hits\n"}
+,{"stream_name":"stdout","time":153.69605471,"data":"952                                                                  HackTool - Generic Process Access           high      process_access  9638.0\n"}
+,{"stream_name":"stdout","time":153.696063422,"data":"480                                                  Potential Binary Or Script Dropper Via PowerShell         medium          file_event  1881.0\n"}
+,{"stream_name":"stdout","time":153.696069839,"data":"1554                                                        Non Interactive PowerShell Process Spawned            low    process_creation  1626.0\n"}
+,{"stream_name":"stdout","time":153.696076578,"data":"481                                                       PowerShell Script Dropped Via PowerShell.EXE            low          file_event  1286.0\n"}
+,{"stream_name":"stdout","time":153.696082158,"data":"1533                                                    Suspicious Execution of Powershell with Base64         medium    process_creation  1223.0\n"}
+,{"stream_name":"stdout","time":153.69608803,"data":"1568                                                   Change PowerShell Policies to an Insecure Level         medium    process_creation  1030.0\n"}
+,{"stream_name":"stdout","time":153.696093503,"data":"965                                                    Uncommon Process Access Rights For Target Image            low      process_access   850.0\n"}
+,{"stream_name":"stdout","time":153.696098981,"data":"420                                                                    Dynamic CSharp Compile Artefact            low          file_event   577.0\n"}
+,{"stream_name":"stdout","time":153.696104529,"data":"2113                                               Potential Lateral Movement via Windows Remote Shell         medium    process_creation   570.0\n"}
+,{"stream_name":"stdout","time":153.69611429,"data":"1090                                                              Dynamic .NET Compilation Via Csc.EXE         medium    process_creation   500.0\n"}
+,{"stream_name":"stdout","time":153.696118576,"data":"438                                                                HackTool - Powerup Write Hijack DLL           high          file_event   379.0\n"}
+,{"stream_name":"stdout","time":153.696133346,"data":"732                                                                    New PowerShell Instance Created  informational        pipe_created   260.0\n"}
+,{"stream_name":"stdout","time":153.696141587,"data":"958                                                    Potential Credential Dumping Activity Via LSASS         medium      process_access   221.0\n"}
+,{"stream_name":"stdout","time":153.696163206,"data":"962                                                Potentially Suspicious GrantedAccess Flags On LSASS         medium      process_access   203.0\n"}
+,{"stream_name":"stdout","time":153.69616838,"data":"1930                                                                          Local Accounts Discovery            low    process_creation   176.0\n"}
+,{"stream_name":"stdout","time":153.69617314,"data":"483                                                                     PowerShell Module File Created            low          file_event   155.0\n"}
+,{"stream_name":"stdout","time":153.696178493,"data":"1286                                                                  Suspicious Execution of Hostname            low    process_creation   129.0\n"}
+,{"stream_name":"stdout","time":153.696183449,"data":"1499                                                          PowerShell Base64 Encoded Invoke Keyword           high    process_creation   128.0\n"}
+,{"stream_name":"stdout","time":153.696187931,"data":"2145                                                                        WmiPrvSE Spawned A Process         medium    process_creation   118.0\n"}
+,{"stream_name":"stdout","time":153.696192245,"data":"498                                Windows Shell/Scripting Application File Write to Suspicious Folder           high          file_event    63.0\n"}
+,{"stream_name":"stdout","time":153.696196463,"data":"522                                                   Suspicious Binaries and Scripts in Public Folder           high          file_event    63.0\n"}
+,{"stream_name":"stdout","time":153.696200875,"data":"2146                                        Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell         medium    process_creation    57.0\n"}
+,{"stream_name":"stdout","time":153.696205201,"data":"1574                                                         Suspicious PowerShell Parameter Substring           high    process_creation    54.0\n"}
+,{"stream_name":"stdout","time":153.696209472,"data":"1906                                       Elevated System Shell Spawned From Uncommon Parent Location         medium    process_creation    45.0\n"}
+,{"stream_name":"stdout","time":153.696214013,"data":"710   Network Connection Initiated From Process Located In Potentially Suspicious Or Uncommon Location           high  network_connection    42.0\n"}
+,{"stream_name":"stdout","time":153.696218358,"data":"1575                                                              Suspicious PowerShell Parent Process           high    process_creation    38.0\n"}
+,{"stream_name":"stdout","time":153.696222645,"data":"1968                                    Windows Shell/Scripting Processes Spawning Suspicious Programs           high    process_creation    38.0\n"}
+,{"stream_name":"stdout","time":153.696227413,"data":"955                                                                    HackTool - SysmonEnte Execution           high      process_access    36.0\n"}
+,{"stream_name":"stdout","time":153.69623189,"data":"487                                                    PSScriptPolicyTest Creation By Uncommon Process         medium          file_event    36.0\n"}
+,{"stream_name":"stdout","time":153.69623995,"data":"465                                                                         Office Macro File Creation            low          file_event    35.0\n"}
+,{"stream_name":"stdout","time":153.696263456,"data":"2147                                                                 Suspicious WmiPrvSE Child Process           high    process_creation    35.0\n"}
+,{"stream_name":"stdout","time":153.696269284,"data":"482                                                        Malicious PowerShell Scripts - FileCreation           high          file_event    33.0\n"}
+,{"stream_name":"stdout","time":153.696274246,"data":"1394                                                                    Suspicious MSHTA Child Process           high    process_creation    33.0\n"}
+,{"stream_name":"stdout","time":153.696278794,"data":"1493                                                        Suspicious Encoded PowerShell Command Line           high    process_creation    32.0\n"}
+,{"stream_name":"stdout","time":153.69628419,"data":"1852                                                                  Suspicious Execution of Shutdown         medium    process_creation    32.0\n"}
+,{"stream_name":"stdout","time":153.696288517,"data":"1916                             Potentially Suspicious Execution From Parent Process In Public Folder           high    process_creation    30.0\n"}
+,{"stream_name":"stdout","time":153.696292803,"data":"1599                                                                       PUA - AdvancedRun Execution         medium    process_creation    30.0\n"}
+,{"stream_name":"stdout","time":153.696297081,"data":"2204                                                         Sticky Key Like Backdoor Usage - Registry       critical      registry_event    28.0\n"}
+,{"stream_name":"stdout","time":153.696301449,"data":"340                                       Creation Of a Suspicious ADS File Outside a Browser Download         medium  create_stream_hash    25.0\n"}
+,{"stream_name":"stdout","time":153.696305724,"data":"723                                                                            CobaltStrike Named Pipe       critical        pipe_created    24.0\n"}
+,{"stream_name":"stdout","time":153.696309964,"data":"2222                                                       CurrentVersion NT Autorun Keys Modification         medium        registry_set    24.0\n"}
+,{"stream_name":"stdout","time":153.696314438,"data":"1741                                  Potential Defense Evasion Via Rename Of Highly Relevant Binaries           high    process_creation    19.0\n"}
+,{"stream_name":"stdout","time":153.696318732,"data":"1527                                                         PowerShell Download and Execution Cradles           high    process_creation    19.0\n"}
+,{"stream_name":"stdout","time":153.696322987,"data":"1573                                                Suspicious PowerShell Download and Execute Pattern           high    process_creation    18.0\n"}
+,{"stream_name":"stdout","time":153.696327242,"data":"1547                                    Suspicious PowerShell Invocations - Specific - ProcessCreation         medium    process_creation    18.0\n"}
+,{"stream_name":"stdout","time":153.69633155,"data":"1953                                                                          Suspicious Program Names           high    process_creation    18.0\n"}
+,{"stream_name":"stdout","time":153.696335791,"data":"1932                                                                 LSASS Dump Keyword In CommandLine           high    process_creation    17.0\n"}
+,{"stream_name":"stdout","time":153.696340067,"data":"1849                                                          Potential SPN Enumeration Via Setspn.EXE         medium    process_creation    16.0\n"}
+,{"stream_name":"stdout","time":153.696344524,"data":"1187                                                                                  HH.EXE Execution            low    process_creation    16.0\n"}
+,{"stream_name":"stdout","time":153.696372901,"data":"1686                                                                  Imports Registry Key From a File         medium    process_creation    15.0\n"}
+,{"stream_name":"stdout","time":153.69637884,"data":"1246                                                                     HackTool - Mimikatz Execution           high    process_creation    13.0\n"}
+,{"stream_name":"stdout","time":153.696383673,"data":"1528                                                                       PowerShell Download Pattern         medium    process_creation    13.0\n"}
+,{"stream_name":"stdout","time":153.696388658,"data":"1552                                                Malicious PowerShell Commandlets - ProcessCreation           high    process_creation    13.0\n"}
+,{"stream_name":"stdout","time":153.696393,"data":"1391                                                                  Wscript Shell Run In CommandLine         medium    process_creation    13.0\n"}
+,{"stream_name":"stdout","time":153.696397223,"data":"339                                                    Hidden Executable In NTFS Alternate Data Stream         medium  create_stream_hash    12.0\n"}
+,{"stream_name":"stdout","time":153.696402201,"data":"1675                                                                          Reg Add Suspicious Paths           high    process_creation    12.0\n"}
+,{"stream_name":"stdout","time":153.69640656,"data":"2365                                                       PUA - Sysinternal Tool Execution - Registry            low        registry_set    11.0\n"}
+,{"stream_name":"stdout","time":153.696410899,"data":"1081                                              Suspicious High IntegrityLevel Conhost Legacy Option  informational    process_creation    11.0\n"}
+,{"stream_name":"stdout","time":153.696415213,"data":"2367                                                     PUA - Sysinternals Tools Execution - Registry         medium        registry_set    11.0\n"}
+,{"stream_name":"stdout","time":153.696419503,"data":"1189                                                         HTML Help HH.EXE Suspicious Child Process           high    process_creation    11.0\n"}
+,{"stream_name":"stdout","time":153.696423862,"data":"DONE\n"}
+,{"stream_name":"stderr","time":156.794285124,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":156.794320937,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":157.13444282,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":157.134471045,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":158.270995669,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":159.541120055,"data":"[NbConvertApp] Writing 312678 bytes to __results__.html\n"}
+]

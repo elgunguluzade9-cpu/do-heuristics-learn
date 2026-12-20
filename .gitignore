@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.pyc
+# raw normalised event tables (~100 MB, re-created by stages 02 / 08 / 12 from the pinned public datasets)
+outputs/**/events.parquet
+# local working copies / backups of earlier runs
+out1*/
+logs_chain/
+logs_full/
+logs_splunk/
+*.zip
+# LaTeX build by-products
+paper/*.aux
+paper/*.log
+paper/*.out
+# working notes of the authors (not part of the project deliverable)
+CLAUDE.md
+PROGRESS.md
+# earlier Sysmon-only run: only the two tables the report compares against are kept
+outputs_sysmon_only_backup/*
+!outputs_sysmon_only_backup/05_models/
+!outputs_sysmon_only_backup/07_neural/
+outputs_sysmon_only_backup/05_models/*
+outputs_sysmon_only_backup/07_neural/*
+!outputs_sysmon_only_backup/05_models/results_table.csv
+!outputs_sysmon_only_backup/07_neural/neural_results.csv
+outputs_pre_crtfix_backup/
+# paper and poster are handed in separately (kept outside the code repository)
+paper/
+poster/
+src/make_paper_tables.py
+src/make_paper_figures.py
+src/make_poster_figures.py
+src/check_paper_numbers.py

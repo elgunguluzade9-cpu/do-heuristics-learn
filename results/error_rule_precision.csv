@@ -1,0 +1,208 @@
+rule,mal,n,ben,precision,title,level
+178e615d-e666-498b-9630-9ed363038101,0,18,18,0.0,Elevated System Shell Spawned From Uncommon Parent Location,medium
+60936b49-fca0-4f32-993d-7415edcf9a5d,0,15,15,0.0,New Application in AppCompat,informational
+a24e5861-c6ca-4fde-a93c-ba9256feddf0,11,25,14,0.44,Uncommon Process Access Rights For Target Image,low
+ac7102b4-9e1e-4802-9b4f-17c5524c015c,27,39,12,0.6923076923076923,New PowerShell Instance Created,informational
+3037d961-21e9-4732-b27a-637bcc7bf539,60,72,12,0.8333333333333334,Suspicious High IntegrityLevel Conhost Legacy Option,informational
+734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8,4,14,10,0.2857142857142857,Remote PowerShell Session Host Process (WinRM),medium
+2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,6,15,9,0.4,Suspicious SYSTEM User Process Creation,high
+ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94,12,21,9,0.5714285714285714,Suspicious WSMAN Provider Image Loads,medium
+64e8e417-c19a-475a-8d19-98ea705394cc,1,9,8,0.1111111111111111,Alternate PowerShell Hosts - PowerShell Module,medium
+12ba6a38-adb3-4d6b-91ba-a7fb248e3199,0,7,7,0.0,Password Policy Enumerated,medium
+1027d292-dd87-4a1a-8701-2abe04d7783c,10,17,7,0.5882352941176471,PSScriptPolicyTest Creation By Uncommon Process,medium
+d3c3861d-c504-4c77-ba55-224ba82d0118,0,6,6,0.0,New Network Trace Capture Started Via Netsh.EXE,medium
+5cc2cda8-f261-4d88-a2de-e9e193c86716,2,8,6,0.25,Suspicious Processes Spawned by WinRM,high
+5ef9853e-4d0e-4a70-846f-a9ca37d876da,5,11,6,0.45454545454545453,Potential Credential Dumping Activity Via LSASS,medium
+4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76,7,13,6,0.5384615384615384,Potentially Suspicious AccessMask Requested From LSASS,medium
+f4bbd493-b796-416e-bbf2-121235348529,31,37,6,0.8378378378378378,Non Interactive PowerShell Process Spawned,low
+5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,3,8,5,0.375,Cmd Launched with Hidden Start Flags to Suspicious Targets,medium
+092bc4b9-3d1d-43b4-a6b4-8c8acd83522f,11,16,5,0.6875,PowerShell Core DLL Loaded By Non PowerShell Process,medium
+79f4ede3-402e-41c8-bc3e-ebbf5f162581,21,26,5,0.8076923076923077,HackTool - Empire PowerShell Launch Parameters,high
+13acf386-b8c6-4fe0-9a6e-c4756b974698,0,4,4,0.0,Remote PowerShell Sessions Network Connections (WinRM),high
+b3ad3c0f-c949-47a1-a30e-b0491ccae876,0,4,4,0.0,Uncommon Connection to Active Directory Web Services,medium
+bbb9495b-58fc-4016-b9df-9a3a1b67ca82,0,4,4,0.0,Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy,low
+db809f10-56ce-4420-8c86-d6a7d793c79c,0,4,4,0.0,Potential Defense Evasion Via Raw Disk Access By Uncommon Tools,low
+96f697b0-b499-4e5d-9908-a67bec11cdb6,1,5,4,0.2,Removal of Potential COM Hijacking Registry Keys,medium
+b8fd0e93-ff58-4cbd-8f48-1c114e342e62,1,5,4,0.2,Windows Binaries Write Suspicious Extensions,high
+259a9cdf-c4dd-4fa2-b243-2269e5ab18a2,0,3,3,0.0,External Remote RDP Logon from Public IP,medium
+85b88e05-dadc-430b-8a9e-53ff1cd30aae,0,3,3,0.0,Potentially Suspicious Desktop Background Change Via Registry,medium
+d88d0ab2-e696-4d40-a2ed-9790064e66b3,0,3,3,0.0,Modification of IE Registry Settings,low
+e9faba72-4974-4ab2-a4c5-46e25ad59e9b,0,3,3,0.0,VSSAudit Security Event Source Registration,informational
+d522eca2-2973-4391-a3e0-ef0374321dae,3,6,3,0.5,Abused Debug Privilege by Arbitrary Parent Processes,high
+13addce7-47b2-4ca0-a98f-1de964d1d669,0,2,2,0.0,SCM Database Handle Failure,medium
+192a0330-c20b-4356-90b6-7b7049ae0b87,0,2,2,0.0,Successful Overpass the Hash Attempt,high
+49f2f17b-b4c8-4172-a68b-d5bf95d05130,0,2,2,0.0,UAC Bypass via ICMLuaUtil,high
+4b60e6f2-bf39-47b4-b4ea-398e33cfe253,0,2,2,0.0,CMSTP UAC Bypass via COM Object Access,high
+4b991083-3d0e-44ce-8fc4-b254025d8d4b,0,2,2,0.0,Unusual Parent Process For Cmd.EXE,medium
+61a7697c-cb79-42a8-a2ff-5f0cdfae0130,0,2,2,0.0,Potential CobaltStrike Service Installations - Registry,high
+75e33ce3-ae32-4dcc-9aa8-a2a3029d6f84,0,2,2,0.0,Office Application Initiated Network Connection To Non-Local IP,medium
+8eef149c-bd26-49f2-9e5a-9b00e3af499b,0,2,2,0.0,Pass the Hash Activity 2,medium
+d29ada0f-af45-4f27-8f32-f7b77c3dbc4e,0,2,2,0.0,HackTool - SysmonEnte Execution,high
+def8b624-e08f-4ae1-8612-1ba21190da6b,0,2,2,0.0,Outgoing Logon with New Credentials,low
+4a5f5a5e-ac01-474b-9b4e-d61298c9df1d,1,3,2,0.3333333333333333,PowerShell as a Service in Registry,high
+df6ecb8b-7822-4f4b-b412-08f524b4576c,1,3,2,0.3333333333333333,Creation Of Non-Existent System DLL,medium
+333cdbe8-27bb-4246-bf82-b41a0dca4b70,2,4,2,0.5,Suspicious Volume Shadow Copy VSS_PS.dll Load,high
+e81528db-fc02-45e8-8e98-4e84aba1f10b,2,4,2,0.5,Network Connection Initiated Via Notepad.EXE,high
+dcaa3f04-70c3-427a-80b4-b870d73c94c4,5,7,2,0.7142857142857143,Dynamic .NET Compilation Via Csc.EXE,medium
+d21374ff-f574-44a7-9998-4a8c8bf33d7d,6,8,2,0.75,WmiPrvSE Spawned A Process,medium
+502b42de-4306-40b4-9596-6f590c81f073,42,44,2,0.9545454545454546,Local Accounts Discovery,low
+0cb8d736-995d-4ce7-a31e-1e8d452a1459,0,1,1,0.0,Potential EventLog File Location Tampering,high
+2f7979ae-f82b-45af-ac1d-2b10e93b0baa,0,1,1,0.0,Potential DCOM InternetExplorer.Application DLL Hijack,critical
+35ba1d85-724d-42a3-889f-2e2362bcaf23,0,1,1,0.0,AD Privileged Users or Groups Reconnaissance,high
+3a9b8c1e-5b2e-4f7a-9d1c-2a7f3b6e1c55,0,1,1,0.0,RunMRU Registry Key Deletion - Registry,high
+3b4b232a-af90-427c-a22f-30b0c0837b95,0,1,1,0.0,CMSTP Execution Process Access,high
+4fc0deee-0057-4998-ab31-d24e46e0aba4,0,1,1,0.0,Potential System DLL Sideloading From Non System Locations,high
+50f852e6-af22-4c78-9ede-42ef36aa3453,0,1,1,0.0,Potential Azure Browser SSO Abuse,low
+614a7e17-5643-4d89-b6fe-f9df1a79641c,0,1,1,0.0,Wmiprvse Wbemcomn DLL Hijack - File,critical
+65236ec7-ace0-4f0c-82fd-737b04fd4dcb,0,1,1,0.0,EVTX Created In Uncommon Location,medium
+66d31e5f-52d6-40a4-9615-002d3789a119,0,1,1,0.0,Remote Thread Creation By Uncommon Source Image,medium
+7707a579-e0d8-4886-a853-ce47e4575aaa,0,1,1,0.0,Wmiprvse Wbemcomn DLL Hijack,high
+a982fc9c-6333-4ffb-a51d-addb04e8b529,0,1,1,0.0,Windows Defender Exclusions Added - Registry,medium
+aa1697b7-d611-4f9a-9cb2-5125b4ccfd5c,0,1,1,0.0,Password Dumper Activity on LSASS,high
+b6d235fc-1d38-4b12-adbe-325f06728f37,0,1,1,0.0,CMSTP App Paths Registry Key Modification,high
+baecf8fb-edbf-429f-9ade-31fc3f22b970,0,1,1,0.0,Office Autorun Keys Modification,medium
+d223b46b-5621-4037-88fe-fda32eead684,0,1,1,0.0,New Root or CA or AuthRoot Certificate to Store,medium
+f354eba5-623b-450f-b073-0b5b2773b6aa,0,1,1,0.0,Potential DCOM InternetExplorer.Application DLL Hijack - Image Load,critical
+6b98b92b-4f00-4f62-b4fe-4d1920215771,1,2,1,0.5,Potential DLL Sideloading Of Non-Existent DLLs From System Folders,high
+e54979bd-c5f9-4d6c-967b-a04b19ac4c74,1,2,1,0.5,Uncommon Outbound Kerberos Connection,medium
+fdfcbd78-48f1-4a4b-90ac-d82241e368c5,1,2,1,0.5,PsExec Service Execution,medium
+20f0ee37-5942-4e45-b7d5-c5b5db9df5cd,2,3,1,0.6666666666666666,CurrentVersion Autorun Keys Modification,medium
+c539afac-c12a-46ed-b1bd-5a5567c9f045,2,3,1,0.6666666666666666,Potential Remote PowerShell Session Initiated,high
+a1a144b7-5c9b-4853-a559-2172be8d4a03,4,5,1,0.8,Remote Thread Creation In Uncommon Target Image,medium
+58cb02d5-78ce-4692-b3e1-dce850aae41a,10,11,1,0.9090909090909091,Alternate PowerShell Hosts Pipe,medium
+0248a7bc-8a9a-4cd8-a57e-3ae8e073a073,1,1,0,1.0,ISO Image Mounted,medium
+03cc0c25-389f-4bf8-b48d-11878079f1ca,4,4,0,1.0,Suspicious MSHTA Child Process,high
+05936ce2-ee05-4dae-9d03-9a391cf2d2c6,1,1,0,1.0,WMI Persistence - Command Line Event Consumer,high
+06ce37c2-61ab-4f05-9ff5-b1a96d18ae32,2,2,0,1.0,WMIC Loading Scripting Libraries,medium
+0a13e132-651d-11eb-ae93-0242ac130002,7,7,0,1.0,Audit Policy Tampering Via Auditpol,high
+0b8baa3f-575c-46ee-8715-d6f28cc7d33c,2,2,0,1.0,NTDS.DIT Created,low
+0ba863e6-def5-4e50-9cea-4dd8c7dc46a4,2,2,0,1.0,Control Panel Items,high
+11b1ed55-154d-4e82-8ad7-83739298f720,1,1,0,1.0,NTDS.DIT Creation By Uncommon Process,high
+1228c958-e64e-4e71-92ad-7d429f4138ba,2,2,0,1.0,Script Interpreter Execution From Suspicious Folder,high
+138d3531-8793-4f50-a2cd-f291b2863d78,2,2,0,1.0,Suspicious Service Path Modification,high
+152f3630-77c1-4284-bcc0-4cc68ab2f6e7,1,1,0,1.0,Shell Open Registry Keys Manipulation,high
+166e9c50-8cd9-44af-815d-d1f0c0e90dde,2,2,0,1.0,Suspicious Svchost Process Access,high
+1a4bd6af-99ac-4466-b5b2-7b72b4a05462,2,2,0,1.0,Security Event Logging Disabled via MiniNt Registry Key - Process,high
+1a5fefe6-734f-452e-a07d-fc1c35bce4b2,2,2,0,1.0,Firewall Rule Deleted Via Netsh.EXE,medium
+1cf465a1-2609-4c15-9b66-c32dbe4bfd67,3,3,0,1.0,Legitimate Application Writing Files In Uncommon Location,high
+21d856f9-9281-4ded-9377-51a1a6e2a432,2,2,0,1.0,Potential Persistence Via Logon Scripts - CommandLine,high
+221b251a-357a-49a9-920a-271802777cc0,2,2,0,1.0,Potential Process Reconnaissance via Wmic.EXE,medium
+24e3e58a-646b-4b50-adef-02ef935b9fc8,2,2,0,1.0,Hacktool Execution - Imphash,critical
+259e5a6a-b8d2-4c38-86e2-26c5e651361d,1,1,0,1.0,PsExec Service File Creation,low
+25ffa65d-76d8-4da5-a832-3f2b0136e133,1,1,0,1.0,PUA - Sysinternal Tool Execution - Registry,low
+2704ab9e-afe2-4854-a3b1-0c0706d03578,2,2,0,1.0,HackTool - Dumpert Process Dumper Execution,critical
+28208707-fe31-437f-9a7f-4b1108b94d2e,1,1,0,1.0,Suspicious Startup Folder Persistence,high
+2aa0a6b4-a865-495b-ab51-c28249537b75,1,1,0,1.0,Startup Folder File Write,medium
+2afafd61-6aae-4df4-baed-139fa1f4c345,2,2,0,1.0,Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium
+2c28c248-7f50-417a-9186-a85b223010ee,2,2,0,1.0,Wscript Shell Run In CommandLine,medium
+2dd2c217-bf68-437a-b57c-fe9fd01d5de8,2,2,0,1.0,Potentially Suspicious Regsvr32 HTTP IP Pattern,high
+2ddef153-167b-4e89-86b6-757a9e65dcac,2,2,0,1.0,File Download Via Bitsadmin To A Suspicious Target Folder,high
+3268b746-88d8-4cd3-bffc-30077d02c787,2,2,0,1.0,HackTool - Empire PowerShell UAC Bypass,critical
+38646daa-e78f-4ace-9de0-55547b2d30da,2,2,0,1.0,PUA - Seatbelt Execution,high
+38879043-7e1e-47a9-8d46-6bec88e201df,3,3,0,1.0,Potential Persistence Attempt Via Existing Service Tampering,medium
+3a6586ad-127a-4d3b-a677-1e6eacdf8fde,6,6,0,1.0,Windows Shell/Scripting Processes Spawning Suspicious Programs,high
+46dd5308-4572-4d12-aa43-8938f0184d4f,1,1,0,1.0,Bypass UAC Using DelegateExecute,high
+493fb4ab-cdcc-4c4f-818c-0e363bd1e4bb,1,1,0,1.0,WMI Event Consumer Created Named Pipe,medium
+4e87b8e2-2ee9-4b2a-a715-4727d297ece0,1,1,0,1.0,Potential SAM Database Dump,high
+4f154fb6-27d1-4813-a759-78b93e0b9c48,2,2,0,1.0,Operator Bloopers Cobalt Strike Modules,high
+4f73421b-5a0b-4bbf-a892-5a7fb99bea66,2,2,0,1.0,Mavinject Inject DLL Into Running Process,high
+526be59f-a573-4eea-b5f7-f0973207634d,2,2,0,1.0,Process Creation Attempt via Wmic.EXE,medium
+52cad028-0ff0-4854-8f67-d25dfcbc78b4,2,2,0,1.0,HTML Help HH.EXE Suspicious Child Process,high
+5aad0995-46ab-41bd-a9ff-724f41114971,1,1,0,1.0,Esentutl Volume Shadow Copy Service Keys,high
+5af54681-df95-4c26-854f-2565e13cfab0,1,1,0,1.0,Successful Account Login Via WMI,low
+5b80a791-ad9b-4b75-bcc1-ad4e1e89c200,2,2,0,1.0,File With Suspicious Extension Downloaded Via Bitsadmin,high
+646ea171-dded-4578-8a4d-65e9822892e3,2,2,0,1.0,Process Memory Dump Via Comsvcs.DLL,high
+67f113fa-e23d-4271-befa-30113b3e08b1,2,2,0,1.0,Suspicious JavaScript Execution Via Mshta.EXE,high
+68c8acb4-1b60-4890-8e82-3ddf7a6dba84,2,2,0,1.0,HH.EXE Execution,low
+692f0bec-83ba-4d04-af7e-e884a96059b6,4,4,0,1.0,Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium
+69ca12af-119d-44ed-b50f-a47af0ebc364,1,1,0,1.0,LSASS Process Memory Dump Creation Via Taskmgr.EXE,high
+6e90ae7a-7cd3-473f-a035-4ebb72d961da,1,1,0,1.0,PCRE.NET Package Temp Files,high
+6f0947a4-1c5e-4e0d-8ac7-53159b8f23ca,2,2,0,1.0,Potentially Suspicious Child Process Of Regsvr32,high
+7047d730-036f-4f40-b9d8-1c63e36d5e62,5,5,0,1.0,Potential Binary Or Script Dropper Via PowerShell,medium
+730fc21b-eaff-474b-ad23-90fd265d4988,2,2,0,1.0,Psexec Execution,medium
+754ed792-634f-40ae-b3bc-e0448d33f695,6,6,0,1.0,Suspicious PowerShell Parent Process,high
+75bf09fa-1dd7-4d18-9af9-dd9e492562eb,3,3,0,1.0,ADSI-Cache File Creation By Uncommon Tool,medium
+7773b877-5abb-4a3e-b9c9-fd0369b59b00,4,4,0,1.0,WMIC Remote Command Execution,medium
+7892ec59-c5bb-496d-8968-e5d210ca3ac4,1,1,0,1.0,DPAPI Backup Keys And Certificate Export Activity IOC,high
+79ce34ca-af29-4d0e-b832-fc1b377020db,10,10,0,1.0,Whoami.EXE Execution From Privileged Process,high
+7a02e22e-b885-4404-b38b-1ddc7e65258a,4,4,0,1.0,Suspicious Schtasks Schedule Type With High Privileges,medium
+7c0dcd3d-acf8-4f71-9570-f448b0034f94,2,2,0,1.0,PsExec Service Child Process Execution as LOCAL SYSTEM,high
+7cccd811-7ae9-4ebe-9afd-cb5c406b824b,2,2,0,1.0,Potential Execution of Sysinternals Tools,low
+7d0d0329-0ef1-4e84-a9f5-49500f9d7c6c,2,2,0,1.0,Malicious PowerShell Commandlets - PoshModule,high
+7ec2c172-dceb-4c10-92c9-87c1881b7e18,4,4,0,1.0,HackTool - Rubeus Execution,critical
+7f4c43f9-b1a5-4c7d-b24a-b41bf3a3ebf2,3,3,0,1.0,Registry Tampering by Potentially Suspicious Processes,medium
+7f741dcf-fc22-4759-87b4-9ae8376676a2,2,2,0,1.0,Bypass UAC via Fodhelper.exe,high
+81bcb81b-5b1f-474b-b373-52c871aaa7b1,2,2,0,1.0,Stop Windows Service Via Sc.EXE,low
+8202070f-edeb-4d31-a010-a26c72ac5600,3,3,0,1.0,Suspicious Process By Web Server Process,high
+84b0a8f3-680b-4096-a45b-e9a89221727c,1,1,0,1.0,PCRE.NET Package Image Load,high
+8518ed3d-f7c9-4601-a26c-f361a4256a0c,2,2,0,1.0,Suspicious Download From File-Sharing Website Via Bitsadmin,high
+867356ee-9352-41c9-a8f2-1be690d78216,2,2,0,1.0,Potentially Suspicious Regsvr32 HTTP/FTP Pattern,medium
+8839e550-52d7-4958-9f2f-e13c1e736838,2,2,0,1.0,Security Event Logging Disabled via MiniNt Registry Key - Registry Set,high
+89ca78fd-b37c-4310-b3d3-81a023f83936,4,4,0,1.0,Schtasks Creation Or Modification With SYSTEM Privileges,high
+8bc64091-6875-4881-aaf9-7bd25b5dda08,2,2,0,1.0,Suspicious Process Patterns NTDS.DIT Exfil,high
+8d63dadf-b91b-4187-87b6-34a1114577ea,2,2,0,1.0,Potential Remote SquiblyTwo Technique Execution,high
+8d85cf08-bf97-4260-ba49-986a2a65129c,2,2,0,1.0,Suspicious PowerShell In Registry Run Keys,medium
+919f2ef0-be2d-4a7a-b635-eb2b41fde044,6,6,0,1.0,Disable Security Events Logging Adding Reg Key MiniNt,high
+92626ddd-662c-49e3-ac59-f6535f12d189,6,6,0,1.0,Scheduled Task Creation Via Schtasks.EXE,low
+93d94efc-d7ad-4161-ad7d-1638c4f908d8,1,1,0,1.0,HackTool - Dumpert Process Dumper Default File,critical
+95eadcb2-92e4-4ed1-9031-92547773a6db,2,2,0,1.0,Suspicious PowerShell Invocation From Script Engines,medium
+962fe167-e48d-4fd6-9974-11e5b9a5d6d1,7,7,0,1.0,LSASS Access From Non System Account,medium
+966315ef-c5e1-4767-ba25-fce9c8de3660,1,1,0,1.0,Suspicious Environment Variable Has Been Registered,high
+9a4ff3b8-6187-4fd2-8e8b-e0eae1129495,2,2,0,1.0,SysKey Registry Keys Access,high
+9ace0707-b560-49b8-b6ca-5148b42f39fb,1,1,0,1.0,Potential Persistence Via Logon Scripts - Registry,medium
+9bd012ee-0dff-44d7-84a0-aa698cfd87a3,1,1,0,1.0,LSASS Memory Access by Tool With Dump Keyword In Name,high
+9e099d99-44c2-42b6-a6d8-54c3545cab29,1,1,0,1.0,HackTool - Mimikatz Kirbi File Creation,critical
+9f5c1d59-33be-4e60-bcab-85d2f566effd,1,1,0,1.0,Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs,high
+a21bcd7e-38ec-49ad-b69a-9ea17e69509e,2,2,0,1.0,DNS Server Discovery Via LDAP Query,low
+a2910908-e86f-4687-aeba-76a5f996e652,2,2,0,1.0,DLL Execution Via Register-cimprovider.exe,medium
+a49fa4d5-11db-418c-8473-1e014a8dd462,1,1,0,1.0,Lsass Memory Dump via Comsvcs DLL,high
+a58353df-af43-4753-bad0-cd83ef35eef5,2,2,0,1.0,Suspicious Usage Of Active Directory Diagnostic Tool (ntdsutil.exe),medium
+a5a2d357-1ab8-4675-a967-ef9990a59391,2,2,0,1.0,LSASS Process Memory Dump Files,high
+a642964e-bead-4bed-8910-1bb4d63e3b4d,5,5,0,1.0,HackTool - Mimikatz Execution,high
+aa35a627-33fb-4d04-a165-d33b4afca3e8,1,1,0,1.0,Remote LSASS Process Access Through Windows Remote Management,high
+ab37a6ec-6068-432b-a64e-2c7bf95b1d22,2,2,0,1.0,Scripting/CommandLine Process Spawned Regsvr32,medium
+ae7fbf8e-f3cb-49fd-8db4-5f3bed522c71,11,11,0,1.0,Suspicious PowerShell Invocations - Specific,high
+af77cf95-c469-471c-b6a0-946c685c4798,2,2,0,1.0,Proxy Execution Via Wuauclt.EXE,high
+b17ea6f7-6e90-447e-a799-e6c0a493d6ce,2,2,0,1.0,Shadow Copies Creation Using Operating Systems Utilities,medium
+b2317cfa-4a47-4ead-b3ff-297438c0bc2d,2,2,0,1.0,HackTool - SharpView Execution,high
+b439f47d-ef52-4b29-9a2f-57d8a96cb6b8,1,1,0,1.0,WMI ActiveScriptEventConsumers Activity Via Scrcons.EXE DLL Load,medium
+b5de0c9a-6f19-43e0-af4e-55ad01f550af,2,2,0,1.0,Unsigned DLL Loaded by Windows Utility,medium
+b98d0db6-511d-45de-ad02-e82a98729620,2,2,0,1.0,Remotely Hosted HTA File Executed Via Mshta.EXE,high
+bbb80e91-5746-4fbe-8898-122e2cafdbf4,4,4,0,1.0,Suspicious PowerShell Invocations - Generic - PowerShell Module,high
+bd8b828d-0dca-48e1-8a63-8a58ecf2644f,3,3,0,1.0,Group Membership Reconnaissance Via Whoami.EXE,medium
+bef0bc5a-b9ae-425d-85c6-7b2d705980c6,1,1,0,1.0,Python Initiated Connection,medium
+c260b6db-48ba-4b4a-a76f-2f67644e99d2,5,5,0,1.0,HackTool - Covenant PowerShell Launcher,high
+c7da8edc-49ae-45a2-9e61-9fd860e4e73d,1,1,0,1.0,PUA - Sysinternals Tools Execution - Registry,medium
+c7e91a02-d771-4a6d-a700-42587e0b1095,1,1,0,1.0,Network Connection Initiated By Regsvr32.EXE,medium
+c86133ad-4725-4bd0-8170-210788e0a7ba,20,20,0,1.0,Net WebClient Casing Anomalies,high
+cbec226f-63d9-4eca-9f52-dfb6652f24df,2,2,0,1.0,Suspicious Process Parents,high
+cc36992a-4671-4f21-a91d-6c2b72a2edf5,2,2,0,1.0,Suspicious Eventlog Clearing or Configuration Change Activity,high
+cc7abbd0-762b-41e3-8a26-57ad50d2eea3,2,2,0,1.0,MSHTA Execution with Suspicious File Extensions,high
+cd219ff3-fa99-45d4-8380-a7d15116c6dc,3,3,0,1.0,New User Created Via Net.EXE,medium
+cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c,5,5,0,1.0,New Firewall Rule Added Via Netsh.EXE,medium
+cea72823-df4d-4567-950c-0b579eaf0846,2,2,0,1.0,Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium
+d042284c-a296-4988-9be5-f424fadcc28c,2,2,0,1.0,Suspicious Execution of InstallUtil Without Log,medium
+d059842b-6b9d-4ed1-b5c3-5b89143c6ede,2,2,0,1.0,File Download Via Bitsadmin,medium
+d0d2f720-d14f-448d-8242-51ff396a334e,2,2,0,1.0,HackTool - Generic Process Access,high
+d67572a0-e2ec-45d6-b8db-c100d14b8ef2,1,1,0,1.0,NetNTLM Downgrade Attack - Registry,high
+d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,6,6,0,1.0,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium
+e0d6c087-2d1c-47fd-8799-3904103c5a98,11,11,0,1.0,AMSI Bypass Pattern Assembly GetType,high
+e13f668e-7f95-443d-98d2-1816a7648a7b,2,2,0,1.0,Detected Windows Software Discovery,medium
+e32d4572-9826-4738-b651-95fa63747e8a,4,4,0,1.0,Base64 Encoded PowerShell Command Detected,high
+e4a74e34-ecde-4aab-b2fb-9112dd01aed0,2,2,0,1.0,Dynamic CSharp Compile Artefact,low
+e593cf51-88db-4ee1-b920-37e89012a3c9,2,2,0,1.0,Potentially Suspicious Rundll32 Activity,medium
+e6474a1b-5390-49cd-ab41-8d88655f7394,2,2,0,1.0,Renamed Mavinject.EXE Execution,high
+e66779cc-383e-4224-a3a4-267eeb585c40,2,2,0,1.0,Bypass UAC via CMSTP,high
+e7be6119-fc37-43f0-ad4f-1f3f99be2f9f,2,2,0,1.0,Copying Sensitive Files with Credential Data,high
+ec1d5e28-8f3b-4188-a6f8-6e8df81dc28e,2,2,0,1.0,WMI Persistence - Script Event Consumer,medium
+eca91c7c-9214-47b9-b4c5-cb1d7e4f2350,2,2,0,1.0,Uncommon Outbound Kerberos Connection - Security,medium
+ed965133-513f-41d9-a441-e38076a0798f,1,1,0,1.0,Suspicious PowerShell Invocations - Generic,high
+f2c64357-b1d2-41b7-849f-34d2682c0fad,6,6,0,1.0,Suspicious Command Patterns In Scheduled Task Creation,high
+f35c5d71-b489-4e22-a115-f003df287317,4,4,0,1.0,Potential CobaltStrike Process Patterns,high
+f59c3faf-50f3-464b-9f4c-1b67ab512d99,1,1,0,1.0,Common Autorun Keys Modification,medium
+f88e112a-21aa-44bd-9b01-6ee2a2bbbed1,1,1,0,1.0,Failed Logon From Public IP,medium
+fb843269-508c-4b76-8b8d-88679db22ce7,23,23,0,1.0,Suspicious Execution of Powershell with Base64,medium
+fd877b94-9bb5-4191-bb25-d79cbd93c167,6,6,0,1.0,Dumping of Sensitive Hives Via Reg.EXE,high
+fdb62a13-9a81-4e5c-a38f-ea93a16f6d7c,2,2,0,1.0,PowerShell Base64 Encoded FromBase64String Cmdlet,high
+ff23ffbc-3378-435e-992f-0624dcf93ab4,4,4,0,1.0,HackTool - PurpleSharp Execution,critical
+ffa6861c-4461-4f59-8a41-578c39f3f23e,2,2,0,1.0,LSASS Dump Keyword In CommandLine,high

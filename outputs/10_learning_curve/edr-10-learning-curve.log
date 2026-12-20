@@ -1,0 +1,161 @@
+[{"stream_name":"stdout","time":12.848939407,"data":"[      0s] versions: sklearn 1.6.1 lightgbm 4.6.0 pandas 2.3.3\n"}
+,{"stream_name":"stdout","time":13.197663237,"data":"[      0s] windows.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']\n"}
+,{"stream_name":"stdout","time":13.46702379,"data":"[      1s] windows 5547 pos 342 metadata ids 94\n"}
+,{"stream_name":"stdout","time":13.80249373,"data":"[      1s] jobs: 480 (each = 6 systems x 4 fits)\n"}
+,{"stream_name":"stdout","time":1935.1854353,"data":"[   1922s] all jobs done\n"}
+,{"stream_name":"stdout","time":1940.912550084,"data":"[   1928s] \n"}
+,{"stream_name":"stdout","time":1940.912581304,"data":"        protocol                  system  frac     f1  pr_auc  precision  recall  mean_train_windows  mean_train_pos  mean_train_recordings  f1_sd  pr_auc_sd  n_runs\n"}
+,{"stream_name":"stdout","time":1940.912585809,"data":"0   by_recording  A_rules_fixed_severity   0.1  0.587   0.556      0.629   0.550             443.911          26.867                  7.733  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.91258949,"data":"1   by_recording  A_rules_fixed_severity   0.2  0.587   0.556      0.629   0.550             913.667          56.022                 15.067  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.91259302,"data":"2   by_recording  A_rules_fixed_severity   0.4  0.587   0.556      0.629   0.550            1776.556         111.356                 30.067  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.91259628,"data":"3   by_recording  A_rules_fixed_severity   0.6  0.587   0.556      0.629   0.550            2592.222         161.533                 45.133  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912599504,"data":"4   by_recording  A_rules_fixed_severity   0.8  0.587   0.556      0.629   0.550            3589.600         219.444                 60.133  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912602652,"data":"5   by_recording  A_rules_fixed_severity   1.0  0.587   0.556      0.629   0.550            4437.600         273.600                 75.200  0.000      0.000       3\n"}
+,{"stream_name":"stdout","time":1940.912605856,"data":"6   by_recording      B_event_model_LGBM   0.1  0.551   0.609      0.514   0.630             443.911          26.867                  7.733  0.049      0.088       9\n"}
+,{"stream_name":"stdout","time":1940.912608993,"data":"7   by_recording      B_event_model_LGBM   0.2  0.718   0.780      0.687   0.757             913.667          56.022                 15.067  0.035      0.054       9\n"}
+,{"stream_name":"stdout","time":1940.912612263,"data":"8   by_recording      B_event_model_LGBM   0.4  0.820   0.863      0.809   0.835            1776.556         111.356                 30.067  0.030      0.019       9\n"}
+,{"stream_name":"stdout","time":1940.912615671,"data":"9   by_recording      B_event_model_LGBM   0.6  0.848   0.888      0.847   0.850            2592.222         161.533                 45.133  0.014      0.012       9\n"}
+,{"stream_name":"stdout","time":1940.912618837,"data":"10  by_recording      B_event_model_LGBM   0.8  0.866   0.899      0.866   0.868            3589.600         219.444                 60.133  0.009      0.011       9\n"}
+,{"stream_name":"stdout","time":1940.912623013,"data":"11  by_recording      B_event_model_LGBM   1.0  0.874   0.904      0.873   0.875            4437.600         273.600                 75.200  0.017      0.015       3\n"}
+,{"stream_name":"stdout","time":1940.912626217,"data":"12  by_recording        B_event_model_LR   0.1  0.580   0.531      0.504   0.709             443.911          26.867                  7.733  0.048      0.068       9\n"}
+,{"stream_name":"stdout","time":1940.912629425,"data":"13  by_recording        B_event_model_LR   0.2  0.694   0.623      0.666   0.738             913.667          56.022                 15.067  0.053      0.058       9\n"}
+,{"stream_name":"stdout","time":1940.912644507,"data":"14  by_recording        B_event_model_LR   0.4  0.769   0.728      0.719   0.830            1776.556         111.356                 30.067  0.043      0.060       9\n"}
+,{"stream_name":"stdout","time":1940.912647367,"data":"15  by_recording        B_event_model_LR   0.6  0.802   0.780      0.753   0.858            2592.222         161.533                 45.133  0.033      0.013       9\n"}
+,{"stream_name":"stdout","time":1940.912649963,"data":"16  by_recording        B_event_model_LR   0.8  0.818   0.799      0.788   0.852            3589.600         219.444                 60.133  0.024      0.028       9\n"}
+,{"stream_name":"stdout","time":1940.912652763,"data":"17  by_recording        B_event_model_LR   1.0  0.818   0.803      0.766   0.877            4437.600         273.600                 75.200  0.021      0.022       3\n"}
+,{"stream_name":"stdout","time":1940.912655674,"data":"18  by_recording          D1_hybrid_LGBM   0.1  0.649   0.716      0.628   0.703             443.911          26.867                  7.733  0.070      0.058       9\n"}
+,{"stream_name":"stdout","time":1940.912658288,"data":"19  by_recording          D1_hybrid_LGBM   0.2  0.757   0.818      0.737   0.784             913.667          56.022                 15.067  0.026      0.039       9\n"}
+,{"stream_name":"stdout","time":1940.91266088,"data":"20  by_recording          D1_hybrid_LGBM   0.4  0.846   0.877      0.828   0.867            1776.556         111.356                 30.067  0.025      0.014       9\n"}
+,{"stream_name":"stdout","time":1940.912663529,"data":"21  by_recording          D1_hybrid_LGBM   0.6  0.871   0.899      0.854   0.889            2592.222         161.533                 45.133  0.006      0.013       9\n"}
+,{"stream_name":"stdout","time":1940.912666097,"data":"22  by_recording          D1_hybrid_LGBM   0.8  0.881   0.903      0.864   0.899            3589.600         219.444                 60.133  0.008      0.009       9\n"}
+,{"stream_name":"stdout","time":1940.912669015,"data":"23  by_recording          D1_hybrid_LGBM   1.0  0.874   0.903      0.848   0.903            4437.600         273.600                 75.200  0.005      0.013       3\n"}
+,{"stream_name":"stdout","time":1940.912671619,"data":"24  by_recording            D1_hybrid_LR   0.1  0.594   0.583      0.522   0.711             443.911          26.867                  7.733  0.059      0.070       9\n"}
+,{"stream_name":"stdout","time":1940.912674469,"data":"25  by_recording            D1_hybrid_LR   0.2  0.687   0.649      0.636   0.765             913.667          56.022                 15.067  0.089      0.060       9\n"}
+,{"stream_name":"stdout","time":1940.912677089,"data":"26  by_recording            D1_hybrid_LR   0.4  0.778   0.757      0.726   0.841            1776.556         111.356                 30.067  0.032      0.041       9\n"}
+,{"stream_name":"stdout","time":1940.912679783,"data":"27  by_recording            D1_hybrid_LR   0.6  0.812   0.799      0.782   0.846            2592.222         161.533                 45.133  0.018      0.025       9\n"}
+,{"stream_name":"stdout","time":1940.91268239,"data":"28  by_recording            D1_hybrid_LR   0.8  0.829   0.807      0.795   0.866            3589.600         219.444                 60.133  0.013      0.021       9\n"}
+,{"stream_name":"stdout","time":1940.912684957,"data":"29  by_recording            D1_hybrid_LR   1.0  0.838   0.822      0.806   0.872            4437.600         273.600                 75.200  0.012      0.016       3\n"}
+,{"stream_name":"stdout","time":1940.912687741,"data":"30  by_recording    R_rules_learned_LGBM   0.1  0.593   0.516      0.580   0.636             443.911          26.867                  7.733  0.087      0.041       9\n"}
+,{"stream_name":"stdout","time":1940.912692989,"data":"31  by_recording    R_rules_learned_LGBM   0.2  0.663   0.555      0.639   0.690             913.667          56.022                 15.067  0.013      0.033       9\n"}
+,{"stream_name":"stdout","time":1940.912695742,"data":"32  by_recording    R_rules_learned_LGBM   0.4  0.680   0.591      0.690   0.673            1776.556         111.356                 30.067  0.017      0.022       9\n"}
+,{"stream_name":"stdout","time":1940.912698492,"data":"33  by_recording    R_rules_learned_LGBM   0.6  0.686   0.595      0.694   0.680            2592.222         161.533                 45.133  0.019      0.010       9\n"}
+,{"stream_name":"stdout","time":1940.912701078,"data":"34  by_recording    R_rules_learned_LGBM   0.8  0.696   0.592      0.713   0.680            3589.600         219.444                 60.133  0.010      0.015       9\n"}
+,{"stream_name":"stdout","time":1940.912704077,"data":"35  by_recording    R_rules_learned_LGBM   1.0  0.697   0.598      0.703   0.692            4437.600         273.600                 75.200  0.006      0.001       3\n"}
+,{"stream_name":"stdout","time":1940.91270675,"data":"36  by_recording      R_rules_learned_LR   0.1  0.655   0.564      0.693   0.623             443.911          26.867                  7.733  0.020      0.023       9\n"}
+,{"stream_name":"stdout","time":1940.912709329,"data":"37  by_recording      R_rules_learned_LR   0.2  0.680   0.600      0.726   0.640             913.667          56.022                 15.067  0.026      0.024       9\n"}
+,{"stream_name":"stdout","time":1940.912711917,"data":"38  by_recording      R_rules_learned_LR   0.4  0.705   0.606      0.771   0.649            1776.556         111.356                 30.067  0.022      0.026       9\n"}
+,{"stream_name":"stdout","time":1940.912714494,"data":"39  by_recording      R_rules_learned_LR   0.6  0.720   0.617      0.798   0.656            2592.222         161.533                 45.133  0.017      0.016       9\n"}
+,{"stream_name":"stdout","time":1940.912717071,"data":"40  by_recording      R_rules_learned_LR   0.8  0.730   0.612      0.827   0.653            3589.600         219.444                 60.133  0.014      0.013       9\n"}
+,{"stream_name":"stdout","time":1940.912719852,"data":"41  by_recording      R_rules_learned_LR   1.0  0.738   0.610      0.834   0.662            4437.600         273.600                 75.200  0.018      0.022       3\n"}
+,{"stream_name":"stdout","time":1940.912722452,"data":"42  by_technique  A_rules_fixed_severity   0.1  0.587   0.556      0.629   0.550             440.778          27.111                  7.667  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912725049,"data":"43  by_technique  A_rules_fixed_severity   0.2  0.587   0.556      0.629   0.550             868.644          52.756                 15.067  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912727634,"data":"44  by_technique  A_rules_fixed_severity   0.4  0.587   0.556      0.629   0.550            1896.178         110.467                 30.067  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912730209,"data":"45  by_technique  A_rules_fixed_severity   0.6  0.587   0.556      0.629   0.550            2679.844         163.111                 45.133  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912732784,"data":"46  by_technique  A_rules_fixed_severity   0.8  0.587   0.556      0.629   0.550            3595.000         221.156                 60.133  0.000      0.000       9\n"}
+,{"stream_name":"stdout","time":1940.912735358,"data":"47  by_technique  A_rules_fixed_severity   1.0  0.587   0.556      0.629   0.550            4437.600         273.600                 75.200  0.000      0.000       3\n"}
+,{"stream_name":"stdout","time":1940.912738193,"data":"48  by_technique      B_event_model_LGBM   0.1  0.503   0.557      0.444   0.616             440.778          27.111                  7.667  0.073      0.092       9\n"}
+,{"stream_name":"stdout","time":1940.912743489,"data":"49  by_technique      B_event_model_LGBM   0.2  0.663   0.742      0.691   0.664             868.644          52.756                 15.067  0.061      0.060       9\n"}
+,{"stream_name":"stdout","time":1940.91274619,"data":"50  by_technique      B_event_model_LGBM   0.4  0.785   0.826      0.817   0.755            1896.178         110.467                 30.067  0.023      0.009       9\n"}
+,{"stream_name":"stdout","time":1940.912748787,"data":"51  by_technique      B_event_model_LGBM   0.6  0.789   0.815      0.816   0.766            2679.844         163.111                 45.133  0.024      0.020       9\n"}
+,{"stream_name":"stdout","time":1940.912751758,"data":"52  by_technique      B_event_model_LGBM   0.8  0.804   0.825      0.824   0.787            3595.000         221.156                 60.133  0.017      0.017       9\n"}
+,{"stream_name":"stdout","time":1940.912754545,"data":"53  by_technique      B_event_model_LGBM   1.0  0.790   0.832      0.832   0.751            4437.600         273.600                 75.200  0.020      0.008       3\n"}
+,{"stream_name":"stdout","time":1940.912757109,"data":"54  by_technique        B_event_model_LR   0.1  0.536   0.458      0.453   0.701             440.778          27.111                  7.667  0.057      0.122       9\n"}
+,{"stream_name":"stdout","time":1940.912759764,"data":"55  by_technique        B_event_model_LR   0.2  0.665   0.604      0.592   0.771             868.644          52.756                 15.067  0.041      0.083       9\n"}
+,{"stream_name":"stdout","time":1940.912762331,"data":"56  by_technique        B_event_model_LR   0.4  0.731   0.726      0.720   0.755            1896.178         110.467                 30.067  0.050      0.042       9\n"}
+,{"stream_name":"stdout","time":1940.91276507,"data":"57  by_technique        B_event_model_LR   0.6  0.740   0.743      0.726   0.761            2679.844         163.111                 45.133  0.043      0.032       9\n"}
+,{"stream_name":"stdout","time":1940.912767637,"data":"58  by_technique        B_event_model_LR   0.8  0.758   0.731      0.749   0.769            3595.000         221.156                 60.133  0.028      0.039       9\n"}
+,{"stream_name":"stdout","time":1940.912770285,"data":"59  by_technique        B_event_model_LR   1.0  0.793   0.781      0.788   0.798            4437.600         273.600                 75.200  0.008      0.008       3\n"}
+,{"stream_name":"stdout","time":1940.912773128,"data":"60  by_technique          D1_hybrid_LGBM   0.1  0.620   0.698      0.595   0.681             440.778          27.111                  7.667  0.068      0.061       9\n"}
+,{"stream_name":"stdout","time":1940.912775748,"data":"61  by_technique          D1_hybrid_LGBM   0.2  0.716   0.786      0.722   0.731             868.644          52.756                 15.067  0.029      0.029       9\n"}
+,{"stream_name":"stdout","time":1940.912778361,"data":"62  by_technique          D1_hybrid_LGBM   0.4  0.805   0.845      0.827   0.787            1896.178         110.467                 30.067  0.018      0.012       9\n"}
+,{"stream_name":"stdout","time":1940.912781249,"data":"63  by_technique          D1_hybrid_LGBM   0.6  0.800   0.841      0.821   0.782            2679.844         163.111                 45.133  0.030      0.019       9\n"}
+,{"stream_name":"stdout","time":1940.912783814,"data":"64  by_technique          D1_hybrid_LGBM   0.8  0.810   0.841      0.818   0.805            3595.000         221.156                 60.133  0.026      0.020       9\n"}
+,{"stream_name":"stdout","time":1940.912786574,"data":"65  by_technique          D1_hybrid_LGBM   1.0  0.812   0.845      0.822   0.803            4437.600         273.600                 75.200  0.025      0.013       3\n"}
+,{"stream_name":"stdout","time":1940.912791231,"data":"66  by_technique            D1_hybrid_LR   0.1  0.619   0.564      0.578   0.697             440.778          27.111                  7.667  0.066      0.089       9\n"}
+,{"stream_name":"stdout","time":1940.91279403,"data":"67  by_technique            D1_hybrid_LR   0.2  0.659   0.631      0.597   0.750             868.644          52.756                 15.067  0.034      0.074       9\n"}
+,{"stream_name":"stdout","time":1940.91279664,"data":"68  by_technique            D1_hybrid_LR   0.4  0.750   0.750      0.756   0.748            1896.178         110.467                 30.067  0.031      0.035       9\n"}
+,{"stream_name":"stdout","time":1940.912799281,"data":"69  by_technique            D1_hybrid_LR   0.6  0.768   0.766      0.763   0.778            2679.844         163.111                 45.133  0.037      0.041       9\n"}
+,{"stream_name":"stdout","time":1940.912801855,"data":"70  by_technique            D1_hybrid_LR   0.8  0.759   0.761      0.756   0.765            3595.000         221.156                 60.133  0.038      0.034       9\n"}
+,{"stream_name":"stdout","time":1940.912804444,"data":"71  by_technique            D1_hybrid_LR   1.0  0.797   0.808      0.797   0.797            4437.600         273.600                 75.200  0.019      0.016       3\n"}
+,{"stream_name":"stdout","time":1940.912807293,"data":"72  by_technique    R_rules_learned_LGBM   0.1  0.527   0.504      0.542   0.592             440.778          27.111                  7.667  0.172      0.035       9\n"}
+,{"stream_name":"stdout","time":1940.912810096,"data":"73  by_technique    R_rules_learned_LGBM   0.2  0.645   0.545      0.642   0.651             868.644          52.756                 15.067  0.020      0.035       9\n"}
+,{"stream_name":"stdout","time":1940.912812691,"data":"74  by_technique    R_rules_learned_LGBM   0.4  0.669   0.597      0.671   0.670            1896.178         110.467                 30.067  0.013      0.018       9\n"}
+,{"stream_name":"stdout","time":1940.91281532,"data":"75  by_technique    R_rules_learned_LGBM   0.6  0.692   0.607      0.687   0.699            2679.844         163.111                 45.133  0.012      0.019       9\n"}
+,{"stream_name":"stdout","time":1940.912817936,"data":"76  by_technique    R_rules_learned_LGBM   0.8  0.689   0.602      0.701   0.679            3595.000         221.156                 60.133  0.011      0.025       9\n"}
+,{"stream_name":"stdout","time":1940.91282052,"data":"77  by_technique    R_rules_learned_LGBM   1.0  0.708   0.610      0.722   0.695            4437.600         273.600                 75.200  0.004      0.019       3\n"}
+,{"stream_name":"stdout","time":1940.912823095,"data":"78  by_technique      R_rules_learned_LR   0.1  0.641   0.568      0.728   0.578             440.778          27.111                  7.667  0.054      0.047       9\n"}
+,{"stream_name":"stdout","time":1940.912825769,"data":"79  by_technique      R_rules_learned_LR   0.2  0.662   0.591      0.712   0.623             868.644          52.756                 15.067  0.034      0.031       9\n"}
+,{"stream_name":"stdout","time":1940.912828417,"data":"80  by_technique      R_rules_learned_LR   0.4  0.696   0.598      0.763   0.640            1896.178         110.467                 30.067  0.017      0.021       9\n"}
+,{"stream_name":"stdout","time":1940.912831197,"data":"81  by_technique      R_rules_learned_LR   0.6  0.720   0.606      0.806   0.651            2679.844         163.111                 45.133  0.017      0.021       9\n"}
+,{"stream_name":"stdout","time":1940.912833794,"data":"82  by_technique      R_rules_learned_LR   0.8  0.732   0.616      0.814   0.665            3595.000         221.156                 60.133  0.011      0.014       9\n"}
+,{"stream_name":"stdout","time":1940.912838511,"data":"83  by_technique      R_rules_learned_LR   1.0  0.742   0.615      0.836   0.667            4437.600         273.600                 75.200  0.008      0.006       3\n"}
+,{"stream_name":"stdout","time":1941.266212456,"data":"[   1928s] \n"}
+,{"stream_name":"stdout","time":1941.266242227,"data":"                       a                       b      protocol  frac  n_runs  mean_d_f1  f1_wins  mean_d_pr_auc  pr_auc_wins\n"}
+,{"stream_name":"stdout","time":1941.266246926,"data":"0         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.1       9      0.098        9          0.107            9\n"}
+,{"stream_name":"stdout","time":1941.266249943,"data":"1         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.2       9      0.039        9          0.038            9\n"}
+,{"stream_name":"stdout","time":1941.266252871,"data":"2         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.4       9      0.026        8          0.014            7\n"}
+,{"stream_name":"stdout","time":1941.266255727,"data":"3         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.6       9      0.023        9          0.012            9\n"}
+,{"stream_name":"stdout","time":1941.266258243,"data":"4         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   0.8       9      0.015        9          0.004            6\n"}
+,{"stream_name":"stdout","time":1941.266260812,"data":"5         D1_hybrid_LGBM      B_event_model_LGBM  by_recording   1.0       3      0.000        2         -0.002            1\n"}
+,{"stream_name":"stdout","time":1941.266263402,"data":"6         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.1       9      0.118        9          0.141            9\n"}
+,{"stream_name":"stdout","time":1941.266265975,"data":"7         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.2       9      0.054        8          0.045            9\n"}
+,{"stream_name":"stdout","time":1941.26626888,"data":"8         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.4       9      0.020        8          0.019            9\n"}
+,{"stream_name":"stdout","time":1941.266272814,"data":"9         D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.6       9      0.011        6          0.026            9\n"}
+,{"stream_name":"stdout","time":1941.26627675,"data":"10        D1_hybrid_LGBM      B_event_model_LGBM  by_technique   0.8       9      0.006        7          0.016            9\n"}
+,{"stream_name":"stdout","time":1941.266280837,"data":"11        D1_hybrid_LGBM      B_event_model_LGBM  by_technique   1.0       3      0.022        3          0.013            3\n"}
+,{"stream_name":"stdout","time":1941.266285107,"data":"12          D1_hybrid_LR        B_event_model_LR  by_recording   0.1       9      0.014        6          0.052            8\n"}
+,{"stream_name":"stdout","time":1941.266289453,"data":"13          D1_hybrid_LR        B_event_model_LR  by_recording   0.2       9     -0.007        5          0.025            7\n"}
+,{"stream_name":"stdout","time":1941.266293993,"data":"14          D1_hybrid_LR        B_event_model_LR  by_recording   0.4       9      0.008        5          0.029            8\n"}
+,{"stream_name":"stdout","time":1941.266299835,"data":"15          D1_hybrid_LR        B_event_model_LR  by_recording   0.6       9      0.011        5          0.019            8\n"}
+,{"stream_name":"stdout","time":1941.266304398,"data":"16          D1_hybrid_LR        B_event_model_LR  by_recording   0.8       9      0.011        5          0.008            6\n"}
+,{"stream_name":"stdout","time":1941.266308098,"data":"17          D1_hybrid_LR        B_event_model_LR  by_recording   1.0       3      0.020        2          0.018            3\n"}
+,{"stream_name":"stdout","time":1941.266312073,"data":"18          D1_hybrid_LR        B_event_model_LR  by_technique   0.1       9      0.082        8          0.107            8\n"}
+,{"stream_name":"stdout","time":1941.266330831,"data":"19          D1_hybrid_LR        B_event_model_LR  by_technique   0.2       9     -0.006        4          0.027            6\n"}
+,{"stream_name":"stdout","time":1941.266334305,"data":"20          D1_hybrid_LR        B_event_model_LR  by_technique   0.4       9      0.020        6          0.024            8\n"}
+,{"stream_name":"stdout","time":1941.266336892,"data":"21          D1_hybrid_LR        B_event_model_LR  by_technique   0.6       9      0.028        6          0.023            7\n"}
+,{"stream_name":"stdout","time":1941.266339382,"data":"22          D1_hybrid_LR        B_event_model_LR  by_technique   0.8       9      0.001        6          0.030            7\n"}
+,{"stream_name":"stdout","time":1941.266341855,"data":"23          D1_hybrid_LR        B_event_model_LR  by_technique   1.0       3      0.004        2          0.027            3\n"}
+,{"stream_name":"stdout","time":1941.266344546,"data":"24    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.1       9      0.068        9          0.008            5\n"}
+,{"stream_name":"stdout","time":1941.266347402,"data":"25    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.2       9      0.093        9          0.044            8\n"}
+,{"stream_name":"stdout","time":1941.266349904,"data":"26    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.4       9      0.118        9          0.050            9\n"}
+,{"stream_name":"stdout","time":1941.266352647,"data":"27    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.6       9      0.133        9          0.061            9\n"}
+,{"stream_name":"stdout","time":1941.266355191,"data":"28    R_rules_learned_LR  A_rules_fixed_severity  by_recording   0.8       9      0.143        9          0.055            9\n"}
+,{"stream_name":"stdout","time":1941.266357721,"data":"29    R_rules_learned_LR  A_rules_fixed_severity  by_recording   1.0       3      0.151        3          0.054            3\n"}
+,{"stream_name":"stdout","time":1941.26636067,"data":"30    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.1       9      0.054        8          0.011            6\n"}
+,{"stream_name":"stdout","time":1941.266363542,"data":"31    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.2       9      0.076        9          0.035            7\n"}
+,{"stream_name":"stdout","time":1941.266366531,"data":"32    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.4       9      0.109        9          0.042            9\n"}
+,{"stream_name":"stdout","time":1941.266370258,"data":"33    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.6       9      0.133        9          0.049            9\n"}
+,{"stream_name":"stdout","time":1941.266374341,"data":"34    R_rules_learned_LR  A_rules_fixed_severity  by_technique   0.8       9      0.145        9          0.060            9\n"}
+,{"stream_name":"stdout","time":1941.266378254,"data":"35    R_rules_learned_LR  A_rules_fixed_severity  by_technique   1.0       3      0.155        3          0.058            3\n"}
+,{"stream_name":"stdout","time":1941.266382379,"data":"36  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.1       9      0.006        7         -0.040            1\n"}
+,{"stream_name":"stdout","time":1941.266386579,"data":"37  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.2       9      0.076        9         -0.001            4\n"}
+,{"stream_name":"stdout","time":1941.266390831,"data":"38  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.4       9      0.093        9          0.035            8\n"}
+,{"stream_name":"stdout","time":1941.266394897,"data":"39  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.6       9      0.099        9          0.038            9\n"}
+,{"stream_name":"stdout","time":1941.266404297,"data":"40  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   0.8       9      0.109        9          0.036            9\n"}
+,{"stream_name":"stdout","time":1941.266408937,"data":"41  R_rules_learned_LGBM  A_rules_fixed_severity  by_recording   1.0       3      0.111        3          0.042            3\n"}
+,{"stream_name":"stdout","time":1941.26641353,"data":"42  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.1       9     -0.060        6         -0.052            1\n"}
+,{"stream_name":"stdout","time":1941.266417534,"data":"43  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.2       9      0.059        9         -0.011            3\n"}
+,{"stream_name":"stdout","time":1941.266421459,"data":"44  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.4       9      0.082        9          0.041            9\n"}
+,{"stream_name":"stdout","time":1941.266425406,"data":"45  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.6       9      0.106        9          0.050            9\n"}
+,{"stream_name":"stdout","time":1941.266429348,"data":"46  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   0.8       9      0.103        9          0.046            9\n"}
+,{"stream_name":"stdout","time":1941.266433391,"data":"47  R_rules_learned_LGBM  A_rules_fixed_severity  by_technique   1.0       3      0.121        3          0.053            3\n"}
+,{"stream_name":"stdout","time":1941.266438411,"data":"48        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.1       9      0.056        6          0.200            9\n"}
+,{"stream_name":"stdout","time":1941.266442519,"data":"49        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.2       9      0.094        9          0.263            9\n"}
+,{"stream_name":"stdout","time":1941.266447549,"data":"50        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.4       9      0.167        9          0.286            9\n"}
+,{"stream_name":"stdout","time":1941.266450274,"data":"51        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.6       9      0.185        9          0.305            9\n"}
+,{"stream_name":"stdout","time":1941.266452753,"data":"52        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   0.8       9      0.185        9          0.311            9\n"}
+,{"stream_name":"stdout","time":1941.266455247,"data":"53        D1_hybrid_LGBM    R_rules_learned_LGBM  by_recording   1.0       3      0.177        3          0.305            3\n"}
+,{"stream_name":"stdout","time":1941.266457881,"data":"54        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.1       9      0.094        6          0.194            9\n"}
+,{"stream_name":"stdout","time":1941.266460399,"data":"55        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.2       9      0.071        9          0.241            9\n"}
+,{"stream_name":"stdout","time":1941.266463324,"data":"56        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.4       9      0.136        9          0.248            9\n"}
+,{"stream_name":"stdout","time":1941.266467301,"data":"57        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.6       9      0.107        9          0.234            9\n"}
+,{"stream_name":"stdout","time":1941.266471398,"data":"58        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   0.8       9      0.121        9          0.239            9\n"}
+,{"stream_name":"stdout","time":1941.266475741,"data":"59        D1_hybrid_LGBM    R_rules_learned_LGBM  by_technique   1.0       3      0.104        3          0.235            3\n"}
+,{"stream_name":"stdout","time":1942.492886639,"data":"[   1930s] DONE\n"}
+,{"stream_name":"stderr","time":1946.447157493,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1946.447198259,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1946.821832684,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1946.821868849,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1947.962687969,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1949.610455538,"data":"[NbConvertApp] Writing 342782 bytes to __results__.html\n"}
+]

@@ -1,0 +1,95 @@
+edr-04-windows windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+OTRF: windows 5713 -> 5547 kept (groups with >=1 malicious window), pos 342, recordings 106, groups 94
+edr-03-sigma rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']
+edr-04s-windows windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04s-windows/windows.parquet']
+Splunk: windows 19638 -> 19592 kept (groups with >=1 malicious window), pos 1289, recordings 49, groups 46
+edr-03s-sigma rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/rules.csv']
+event features in common space: 59 | dropped: ['F_n_ps_module', 'F_n_ps_script', 'F_n_security', 'F_ps_script_len', 'F_ps_script_maxent']
+rules: OTRF 208, Splunk 257, shared 91, union without Security rules 356
+
+  dataset  windows   pos  recordings  groups  windows_any_rule
+0    OTRF     5547   342         106      94               380
+1  Splunk    19592  1289          49      46              4534
+E2_train_OTRF_test_Splunk A_rules_fixed_severity   F1=0.277 PR-AUC=0.235
+E2_train_OTRF_test_Splunk B_event_model_LGBM       F1=0.226 PR-AUC=0.150
+E2_train_OTRF_test_Splunk B_event_model_LR         F1=0.283 PR-AUC=0.133
+E2_train_OTRF_test_Splunk R_rules_learned_LR       F1=0.290 PR-AUC=0.174
+E2_train_OTRF_test_Splunk R_rules_learned_LGBM     F1=0.293 PR-AUC=0.259
+E2_train_OTRF_test_Splunk D1_hybrid_LGBM           F1=0.350 PR-AUC=0.185
+E2_train_OTRF_test_Splunk D1_hybrid_LR             F1=0.299 PR-AUC=0.171
+E2_train_Splunk_test_OTRF A_rules_fixed_severity   F1=0.596 PR-AUC=0.569
+E2_train_Splunk_test_OTRF B_event_model_LGBM       F1=0.400 PR-AUC=0.543
+E2_train_Splunk_test_OTRF B_event_model_LR         F1=0.576 PR-AUC=0.535
+E2_train_Splunk_test_OTRF R_rules_learned_LR       F1=0.658 PR-AUC=0.514
+E2_train_Splunk_test_OTRF R_rules_learned_LGBM     F1=0.728 PR-AUC=0.639
+E2_train_Splunk_test_OTRF D1_hybrid_LGBM           F1=0.575 PR-AUC=0.685
+E2_train_Splunk_test_OTRF D1_hybrid_LR             F1=0.529 PR-AUC=0.491
+E2_train_OTRF_test_Splunk B_event_model_LGBM       F1 over 5 inner seeds: 0.224-0.232 (PR-AUC 0.150)
+E2_train_OTRF_test_Splunk B_event_model_LR         F1 over 5 inner seeds: 0.277-0.283 (PR-AUC 0.133)
+E2_train_OTRF_test_Splunk R_rules_learned_LR       F1 over 5 inner seeds: 0.288-0.309 (PR-AUC 0.174)
+E2_train_OTRF_test_Splunk R_rules_learned_LGBM     F1 over 5 inner seeds: 0.292-0.325 (PR-AUC 0.259)
+E2_train_OTRF_test_Splunk D1_hybrid_LGBM           F1 over 5 inner seeds: 0.303-0.337 (PR-AUC 0.185)
+E2_train_OTRF_test_Splunk D1_hybrid_LR             F1 over 5 inner seeds: 0.295-0.313 (PR-AUC 0.171)
+E2_train_Splunk_test_OTRF B_event_model_LGBM       F1 over 5 inner seeds: 0.433-0.473 (PR-AUC 0.543)
+E2_train_Splunk_test_OTRF B_event_model_LR         F1 over 5 inner seeds: 0.568-0.597 (PR-AUC 0.535)
+E2_train_Splunk_test_OTRF R_rules_learned_LR       F1 over 5 inner seeds: 0.562-0.658 (PR-AUC 0.514)
+E2_train_Splunk_test_OTRF R_rules_learned_LGBM     F1 over 5 inner seeds: 0.662-0.728 (PR-AUC 0.639)
+E2_train_Splunk_test_OTRF D1_hybrid_LGBM           F1 over 5 inner seeds: 0.379-0.626 (PR-AUC 0.685)
+E2_train_Splunk_test_OTRF D1_hybrid_LR             F1 over 5 inner seeds: 0.527-0.531 (PR-AUC 0.491)
+
+                   experiment                system  f1_min  f1_max  f1_mean  pr_auc
+0   E2_train_OTRF_test_Splunk    B_event_model_LGBM   0.224   0.232    0.229   0.150
+1   E2_train_OTRF_test_Splunk      B_event_model_LR   0.277   0.283    0.281   0.133
+2   E2_train_OTRF_test_Splunk        D1_hybrid_LGBM   0.303   0.337    0.313   0.185
+3   E2_train_OTRF_test_Splunk          D1_hybrid_LR   0.295   0.313    0.309   0.171
+4   E2_train_OTRF_test_Splunk  R_rules_learned_LGBM   0.292   0.325    0.311   0.259
+5   E2_train_OTRF_test_Splunk    R_rules_learned_LR   0.288   0.309    0.293   0.174
+6   E2_train_Splunk_test_OTRF    B_event_model_LGBM   0.433   0.473    0.456   0.543
+7   E2_train_Splunk_test_OTRF      B_event_model_LR   0.568   0.597    0.583   0.535
+8   E2_train_Splunk_test_OTRF        D1_hybrid_LGBM   0.379   0.626    0.525   0.685
+9   E2_train_Splunk_test_OTRF          D1_hybrid_LR   0.527   0.531    0.530   0.491
+10  E2_train_Splunk_test_OTRF  R_rules_learned_LGBM   0.662   0.728    0.702   0.639
+11  E2_train_Splunk_test_OTRF    R_rules_learned_LR   0.562   0.658    0.621   0.514
+
+                   experiment                  system     f1  f1_lo  f1_hi  pr_auc  pr_auc_lo  pr_auc_hi  n_boot  n_test_groups
+0   E2_train_OTRF_test_Splunk  A_rules_fixed_severity  0.277  0.197  0.369   0.235      0.145      0.365    2000             46
+1   E2_train_OTRF_test_Splunk      B_event_model_LGBM  0.226  0.164  0.303   0.150      0.110      0.214    2000             46
+2   E2_train_OTRF_test_Splunk        B_event_model_LR  0.283  0.208  0.356   0.133      0.092      0.187    2000             46
+3   E2_train_OTRF_test_Splunk      R_rules_learned_LR  0.290  0.213  0.380   0.174      0.120      0.262    2000             46
+4   E2_train_OTRF_test_Splunk    R_rules_learned_LGBM  0.293  0.210  0.389   0.259      0.147      0.420    2000             46
+5   E2_train_OTRF_test_Splunk          D1_hybrid_LGBM  0.350  0.265  0.444   0.185      0.135      0.260    2000             46
+6   E2_train_OTRF_test_Splunk            D1_hybrid_LR  0.299  0.215  0.386   0.171      0.121      0.238    2000             46
+7   E2_train_Splunk_test_OTRF  A_rules_fixed_severity  0.596  0.528  0.663   0.569      0.493      0.657    2000             94
+8   E2_train_Splunk_test_OTRF      B_event_model_LGBM  0.400  0.315  0.478   0.543      0.427      0.659    2000             94
+9   E2_train_Splunk_test_OTRF        B_event_model_LR  0.576  0.494  0.653   0.535      0.423      0.663    2000             94
+10  E2_train_Splunk_test_OTRF      R_rules_learned_LR  0.658  0.586  0.725   0.514      0.434      0.594    2000             94
+11  E2_train_Splunk_test_OTRF    R_rules_learned_LGBM  0.728  0.667  0.784   0.639      0.562      0.713    2000             94
+12  E2_train_Splunk_test_OTRF          D1_hybrid_LGBM  0.575  0.487  0.648   0.685      0.595      0.775    2000             94
+13  E2_train_Splunk_test_OTRF            D1_hybrid_LR  0.529  0.447  0.608   0.491      0.395      0.591    2000             94
+
+                   experiment                     a                       b  metric   diff     lo     hi  share_gt0  n_boot
+0   E2_train_OTRF_test_Splunk  R_rules_learned_LGBM      B_event_model_LGBM      f1  0.066  0.034  0.095      1.000    2000
+1   E2_train_OTRF_test_Splunk  R_rules_learned_LGBM      B_event_model_LGBM  pr_auc  0.108 -0.002  0.250      0.972    2000
+2   E2_train_OTRF_test_Splunk        D1_hybrid_LGBM      B_event_model_LGBM      f1  0.123  0.095  0.148      1.000    2000
+3   E2_train_OTRF_test_Splunk        D1_hybrid_LGBM      B_event_model_LGBM  pr_auc  0.034  0.019  0.058      1.000    2000
+4   E2_train_OTRF_test_Splunk  R_rules_learned_LGBM  A_rules_fixed_severity      f1  0.016  0.005  0.031      1.000    2000
+5   E2_train_OTRF_test_Splunk  R_rules_learned_LGBM  A_rules_fixed_severity  pr_auc  0.023 -0.028  0.085      0.800    2000
+6   E2_train_OTRF_test_Splunk        D1_hybrid_LGBM  A_rules_fixed_severity      f1  0.073  0.055  0.094      1.000    2000
+7   E2_train_OTRF_test_Splunk        D1_hybrid_LGBM  A_rules_fixed_severity  pr_auc -0.051 -0.143  0.036      0.120    2000
+8   E2_train_OTRF_test_Splunk    R_rules_learned_LR        B_event_model_LR      f1  0.006 -0.084  0.073      0.586    2000
+9   E2_train_OTRF_test_Splunk    R_rules_learned_LR        B_event_model_LR  pr_auc  0.042 -0.021  0.113      0.906    2000
+10  E2_train_OTRF_test_Splunk          D1_hybrid_LR        B_event_model_LR      f1  0.016  0.004  0.032      1.000    2000
+11  E2_train_OTRF_test_Splunk          D1_hybrid_LR        B_event_model_LR  pr_auc  0.038  0.018  0.062      1.000    2000
+12  E2_train_Splunk_test_OTRF  R_rules_learned_LGBM      B_event_model_LGBM      f1  0.328  0.252  0.417      1.000    2000
+13  E2_train_Splunk_test_OTRF  R_rules_learned_LGBM      B_event_model_LGBM  pr_auc  0.096 -0.009  0.189      0.962    2000
+14  E2_train_Splunk_test_OTRF        D1_hybrid_LGBM      B_event_model_LGBM      f1  0.175  0.111  0.242      1.000    2000
+15  E2_train_Splunk_test_OTRF        D1_hybrid_LGBM      B_event_model_LGBM  pr_auc  0.142  0.087  0.195      1.000    2000
+16  E2_train_Splunk_test_OTRF  R_rules_learned_LGBM  A_rules_fixed_severity      f1  0.132  0.087  0.176      1.000    2000
+17  E2_train_Splunk_test_OTRF  R_rules_learned_LGBM  A_rules_fixed_severity  pr_auc  0.070  0.024  0.106      1.000    2000
+18  E2_train_Splunk_test_OTRF        D1_hybrid_LGBM  A_rules_fixed_severity      f1 -0.021 -0.113  0.065      0.300    2000
+19  E2_train_Splunk_test_OTRF        D1_hybrid_LGBM  A_rules_fixed_severity  pr_auc  0.116  0.045  0.181      1.000    2000
+20  E2_train_Splunk_test_OTRF    R_rules_learned_LR        B_event_model_LR      f1  0.082 -0.002  0.168      0.972    2000
+21  E2_train_Splunk_test_OTRF    R_rules_learned_LR        B_event_model_LR  pr_auc -0.020 -0.151  0.091      0.334    2000
+22  E2_train_Splunk_test_OTRF          D1_hybrid_LR        B_event_model_LR      f1 -0.046 -0.111  0.021      0.084    2000
+23  E2_train_Splunk_test_OTRF          D1_hybrid_LR        B_event_model_LR  pr_auc -0.043 -0.131  0.038      0.128    2000
+DONE

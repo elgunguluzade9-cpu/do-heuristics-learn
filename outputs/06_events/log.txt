@@ -1,0 +1,29 @@
+events.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-02-parse/events.parquet']
+hits.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/hits.parquet']
+windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+malicious_processes.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/malicious_processes.csv']
+eval windows 5547 pos 342
+events 669381 malicious events 64419
+event-window links 670803
+event features (669381, 48)
+rule features (669381, 234) events with a hit 3092
+rep42 A5_B_single_event_LGBM precision=0.696 recall=0.737 f1=0.716 pr_auc=0.790 tp=252 fp=110 fn=90
+rep42 A5_D1_single_event_LGBM precision=0.750 recall=0.754 f1=0.752 pr_auc=0.816 tp=258 fp=86 fn=84
+rep43 A5_B_single_event_LGBM precision=0.777 recall=0.754 f1=0.766 pr_auc=0.809 tp=258 fp=74 fn=84
+rep43 A5_D1_single_event_LGBM precision=0.822 recall=0.769 f1=0.795 pr_auc=0.825 tp=263 fp=57 fn=79
+rep44 A5_B_single_event_LGBM precision=0.826 recall=0.807 f1=0.817 pr_auc=0.852 tp=276 fp=58 fn=66
+rep44 A5_D1_single_event_LGBM precision=0.827 recall=0.795 f1=0.811 pr_auc=0.859 tp=272 fp=57 fn=70
+rep45 A5_B_single_event_LGBM precision=0.815 recall=0.813 f1=0.814 pr_auc=0.839 tp=278 fp=63 fn=64
+rep45 A5_D1_single_event_LGBM precision=0.827 recall=0.836 f1=0.831 pr_auc=0.853 tp=286 fp=60 fn=56
+rep46 A5_B_single_event_LGBM precision=0.778 recall=0.801 f1=0.790 pr_auc=0.854 tp=274 fp=78 fn=68
+rep46 A5_D1_single_event_LGBM precision=0.814 recall=0.795 f1=0.805 pr_auc=0.864 tp=272 fp=62 fn=70
+       protocol                   system  precision  recall     f1  pr_auc     tp    fp    fn  f1_rep_std  pr_auc_rep_std
+0  by_recording   A5_B_single_event_LGBM      0.779   0.782  0.780   0.829  267.6  76.6  74.4       0.042           0.028
+1  by_recording  A5_D1_single_event_LGBM      0.808   0.790  0.799   0.843  270.2  64.4  71.8       0.029           0.022
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 344898 bytes to __results__.html

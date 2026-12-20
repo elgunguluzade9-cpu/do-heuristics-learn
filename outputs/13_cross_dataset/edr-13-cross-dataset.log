@@ -1,0 +1,286 @@
+[{"stream_name":"stdout","time":10.798898036,"data":"[     0s] edr-04-windows windows.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']\n"}
+,{"stream_name":"stdout","time":11.041295225,"data":"[     1s] OTRF: windows 5713 -\u003e 5547 kept (groups with \u003e=1 malicious window), pos 342, recordings 106, groups 94\n"}
+,{"stream_name":"stdout","time":11.169351056,"data":"[     1s] edr-03-sigma rules.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']\n"}
+,{"stream_name":"stdout","time":11.388097297,"data":"[     1s] edr-04s-windows windows.parquet -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-04s-windows/windows.parquet']\n"}
+,{"stream_name":"stdout","time":11.599344171,"data":"[     1s] Splunk: windows 19638 -\u003e 19592 kept (groups with \u003e=1 malicious window), pos 1289, recordings 49, groups 46\n"}
+,{"stream_name":"stdout","time":11.723184414,"data":"[     1s] edr-03s-sigma rules.csv -\u003e ['/kaggle/input/notebooks/altuntarverdiyev/edr-03s-sigma/rules.csv']\n"}
+,{"stream_name":"stdout","time":11.797652677,"data":"[     1s] event features in common space: 59 | dropped: ['F_n_ps_module', 'F_n_ps_script', 'F_n_security', 'F_ps_script_len', 'F_ps_script_maxent']\n"}
+,{"stream_name":"stdout","time":11.814348024,"data":"[     1s] rules: OTRF 208, Splunk 257, shared 91, union without Security rules 356\n"}
+,{"stream_name":"stdout","time":13.722941864,"data":"[     3s] \n"}
+,{"stream_name":"stdout","time":13.722966525,"data":"  dataset  windows   pos  recordings  groups  windows_any_rule\n"}
+,{"stream_name":"stdout","time":13.722971752,"data":"0    OTRF     5547   342         106      94               380\n"}
+,{"stream_name":"stdout","time":13.722975902,"data":"1  Splunk    19592  1289          49      46              4534\n"}
+,{"stream_name":"stdout","time":13.795213577,"data":"[     3s] E1_within_Splunk rep42 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235\n"}
+,{"stream_name":"stdout","time":13.808032209,"data":"[     3s] E1_within_Splunk rep42 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278\n"}
+,{"stream_name":"stdout","time":24.532010669,"data":"[    14s] E1_within_Splunk rep42 B_event_model_LGBM       [Splunk] F1=0.725 PR-AUC=0.805\n"}
+,{"stream_name":"stdout","time":49.738941347,"data":"[    39s] E1_within_Splunk rep42 B_event_model_LR         [Splunk] F1=0.635 PR-AUC=0.557\n"}
+,{"stream_name":"stdout","time":81.228692678,"data":"[    71s] E1_within_Splunk rep42 R_rules_learned_LR       [Splunk] F1=0.470 PR-AUC=0.349\n"}
+,{"stream_name":"stdout","time":88.351768261,"data":"[    78s] E1_within_Splunk rep42 R_rules_learned_LGBM     [Splunk] F1=0.567 PR-AUC=0.442\n"}
+,{"stream_name":"stdout","time":101.652524066,"data":"[    91s] E1_within_Splunk rep42 D1_hybrid_LGBM           [Splunk] F1=0.722 PR-AUC=0.855\n"}
+,{"stream_name":"stdout","time":147.496254414,"data":"[   137s] E1_within_Splunk rep42 D1_hybrid_LR             [Splunk] F1=0.666 PR-AUC=0.589\n"}
+,{"stream_name":"stdout","time":157.178131847,"data":"[   147s] E1_within_Splunk rep42 B_no_names_LGBM          [Splunk] F1=0.684 PR-AUC=0.810\n"}
+,{"stream_name":"stdout","time":169.140586958,"data":"[   159s] E1_within_Splunk rep42 D1_no_names_LGBM         [Splunk] F1=0.723 PR-AUC=0.867\n"}
+,{"stream_name":"stdout","time":181.960168937,"data":"[   172s] E1_within_Splunk rep42 D1_predata_LGBM          [Splunk] F1=0.706 PR-AUC=0.833\n"}
+,{"stream_name":"stdout","time":182.020918583,"data":"[   172s] E1_within_Splunk rep43 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235\n"}
+,{"stream_name":"stdout","time":182.03174569,"data":"[   172s] E1_within_Splunk rep43 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278\n"}
+,{"stream_name":"stdout","time":192.801257346,"data":"[   182s] E1_within_Splunk rep43 B_event_model_LGBM       [Splunk] F1=0.710 PR-AUC=0.813\n"}
+,{"stream_name":"stdout","time":216.949903776,"data":"[   207s] E1_within_Splunk rep43 B_event_model_LR         [Splunk] F1=0.656 PR-AUC=0.547\n"}
+,{"stream_name":"stdout","time":245.012760888,"data":"[   235s] E1_within_Splunk rep43 R_rules_learned_LR       [Splunk] F1=0.481 PR-AUC=0.360\n"}
+,{"stream_name":"stdout","time":252.264188829,"data":"[   242s] E1_within_Splunk rep43 R_rules_learned_LGBM     [Splunk] F1=0.567 PR-AUC=0.457\n"}
+,{"stream_name":"stdout","time":265.328377055,"data":"[   255s] E1_within_Splunk rep43 D1_hybrid_LGBM           [Splunk] F1=0.727 PR-AUC=0.825\n"}
+,{"stream_name":"stdout","time":309.714853078,"data":"[   299s] E1_within_Splunk rep43 D1_hybrid_LR             [Splunk] F1=0.701 PR-AUC=0.563\n"}
+,{"stream_name":"stdout","time":319.334539313,"data":"[   309s] E1_within_Splunk rep43 B_no_names_LGBM          [Splunk] F1=0.717 PR-AUC=0.828\n"}
+,{"stream_name":"stdout","time":331.491931727,"data":"[   321s] E1_within_Splunk rep43 D1_no_names_LGBM         [Splunk] F1=0.800 PR-AUC=0.870\n"}
+,{"stream_name":"stdout","time":344.175659418,"data":"[   334s] E1_within_Splunk rep43 D1_predata_LGBM          [Splunk] F1=0.713 PR-AUC=0.843\n"}
+,{"stream_name":"stdout","time":344.237082139,"data":"[   334s] E1_within_Splunk rep44 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235\n"}
+,{"stream_name":"stdout","time":344.247847857,"data":"[   334s] E1_within_Splunk rep44 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278\n"}
+,{"stream_name":"stdout","time":354.919079944,"data":"[   345s] E1_within_Splunk rep44 B_event_model_LGBM       [Splunk] F1=0.701 PR-AUC=0.794\n"}
+,{"stream_name":"stdout","time":379.058905975,"data":"[   369s] E1_within_Splunk rep44 B_event_model_LR         [Splunk] F1=0.644 PR-AUC=0.575\n"}
+,{"stream_name":"stdout","time":408.371717502,"data":"[   398s] E1_within_Splunk rep44 R_rules_learned_LR       [Splunk] F1=0.456 PR-AUC=0.344\n"}
+,{"stream_name":"stdout","time":415.636306176,"data":"[   405s] E1_within_Splunk rep44 R_rules_learned_LGBM     [Splunk] F1=0.553 PR-AUC=0.453\n"}
+,{"stream_name":"stdout","time":428.899205801,"data":"[   419s] E1_within_Splunk rep44 D1_hybrid_LGBM           [Splunk] F1=0.725 PR-AUC=0.818\n"}
+,{"stream_name":"stdout","time":471.302941049,"data":"[   461s] E1_within_Splunk rep44 D1_hybrid_LR             [Splunk] F1=0.646 PR-AUC=0.576\n"}
+,{"stream_name":"stdout","time":480.883025032,"data":"[   471s] E1_within_Splunk rep44 B_no_names_LGBM          [Splunk] F1=0.729 PR-AUC=0.831\n"}
+,{"stream_name":"stdout","time":492.892475921,"data":"[   483s] E1_within_Splunk rep44 D1_no_names_LGBM         [Splunk] F1=0.742 PR-AUC=0.866\n"}
+,{"stream_name":"stdout","time":505.644864041,"data":"[   495s] E1_within_Splunk rep44 D1_predata_LGBM          [Splunk] F1=0.740 PR-AUC=0.812\n"}
+,{"stream_name":"stdout","time":505.705909907,"data":"[   495s] E1_within_Splunk rep45 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235\n"}
+,{"stream_name":"stdout","time":505.717205808,"data":"[   495s] E1_within_Splunk rep45 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278\n"}
+,{"stream_name":"stdout","time":516.465939845,"data":"[   506s] E1_within_Splunk rep45 B_event_model_LGBM       [Splunk] F1=0.728 PR-AUC=0.828\n"}
+,{"stream_name":"stdout","time":540.305282073,"data":"[   530s] E1_within_Splunk rep45 B_event_model_LR         [Splunk] F1=0.666 PR-AUC=0.595\n"}
+,{"stream_name":"stdout","time":568.506129832,"data":"[   558s] E1_within_Splunk rep45 R_rules_learned_LR       [Splunk] F1=0.486 PR-AUC=0.349\n"}
+,{"stream_name":"stdout","time":575.786496874,"data":"[   565s] E1_within_Splunk rep45 R_rules_learned_LGBM     [Splunk] F1=0.537 PR-AUC=0.445\n"}
+,{"stream_name":"stdout","time":589.093208429,"data":"[   579s] E1_within_Splunk rep45 D1_hybrid_LGBM           [Splunk] F1=0.740 PR-AUC=0.847\n"}
+,{"stream_name":"stdout","time":632.779361204,"data":"[   622s] E1_within_Splunk rep45 D1_hybrid_LR             [Splunk] F1=0.697 PR-AUC=0.584\n"}
+,{"stream_name":"stdout","time":642.496965222,"data":"[   632s] E1_within_Splunk rep45 B_no_names_LGBM          [Splunk] F1=0.670 PR-AUC=0.839\n"}
+,{"stream_name":"stdout","time":654.396142438,"data":"[   644s] E1_within_Splunk rep45 D1_no_names_LGBM         [Splunk] F1=0.753 PR-AUC=0.881\n"}
+,{"stream_name":"stdout","time":667.08297668,"data":"[   657s] E1_within_Splunk rep45 D1_predata_LGBM          [Splunk] F1=0.747 PR-AUC=0.841\n"}
+,{"stream_name":"stdout","time":667.146561072,"data":"[   657s] E1_within_Splunk rep46 A_rules_fixed_severity   [Splunk] F1=0.277 PR-AUC=0.235\n"}
+,{"stream_name":"stdout","time":667.158168888,"data":"[   657s] E1_within_Splunk rep46 A_predata_rules          [Splunk] F1=0.326 PR-AUC=0.278\n"}
+,{"stream_name":"stdout","time":677.978553414,"data":"[   668s] E1_within_Splunk rep46 B_event_model_LGBM       [Splunk] F1=0.705 PR-AUC=0.792\n"}
+,{"stream_name":"stdout","time":700.625626508,"data":"[   690s] E1_within_Splunk rep46 B_event_model_LR         [Splunk] F1=0.669 PR-AUC=0.539\n"}
+,{"stream_name":"stdout","time":729.511119706,"data":"[   719s] E1_within_Splunk rep46 R_rules_learned_LR       [Splunk] F1=0.438 PR-AUC=0.296\n"}
+,{"stream_name":"stdout","time":736.742125994,"data":"[   726s] E1_within_Splunk rep46 R_rules_learned_LGBM     [Splunk] F1=0.526 PR-AUC=0.412\n"}
+,{"stream_name":"stdout","time":750.077860498,"data":"[   740s] E1_within_Splunk rep46 D1_hybrid_LGBM           [Splunk] F1=0.727 PR-AUC=0.823\n"}
+,{"stream_name":"stdout","time":794.460940131,"data":"[   784s] E1_within_Splunk rep46 D1_hybrid_LR             [Splunk] F1=0.646 PR-AUC=0.526\n"}
+,{"stream_name":"stdout","time":804.329056571,"data":"[   794s] E1_within_Splunk rep46 B_no_names_LGBM          [Splunk] F1=0.694 PR-AUC=0.804\n"}
+,{"stream_name":"stdout","time":816.470628029,"data":"[   806s] E1_within_Splunk rep46 D1_no_names_LGBM         [Splunk] F1=0.720 PR-AUC=0.851\n"}
+,{"stream_name":"stdout","time":829.491151987,"data":"[   819s] E1_within_Splunk rep46 D1_predata_LGBM          [Splunk] F1=0.729 PR-AUC=0.804\n"}
+,{"stream_name":"stdout","time":829.610868796,"data":"[   819s] E3_pooled rep42 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261\n"}
+,{"stream_name":"stdout","time":829.640863805,"data":"[   819s] E3_pooled rep42 A_predata_rules          [all] F1=0.355 PR-AUC=0.286\n"}
+,{"stream_name":"stdout","time":843.265085951,"data":"[   833s] E3_pooled rep42 B_event_model_LGBM       [all] F1=0.725 PR-AUC=0.805\n"}
+,{"stream_name":"stdout","time":870.367700127,"data":"[   860s] E3_pooled rep42 B_event_model_LR         [all] F1=0.684 PR-AUC=0.602\n"}
+,{"stream_name":"stdout","time":901.682238249,"data":"[   891s] E3_pooled rep42 R_rules_learned_LR       [all] F1=0.554 PR-AUC=0.460\n"}
+,{"stream_name":"stdout","time":910.157803521,"data":"[   900s] E3_pooled rep42 R_rules_learned_LGBM     [all] F1=0.613 PR-AUC=0.540\n"}
+,{"stream_name":"stdout","time":926.610514942,"data":"[   916s] E3_pooled rep42 D1_hybrid_LGBM           [all] F1=0.767 PR-AUC=0.850\n"}
+,{"stream_name":"stdout","time":976.985452213,"data":"[   967s] E3_pooled rep42 D1_hybrid_LR             [all] F1=0.694 PR-AUC=0.684\n"}
+,{"stream_name":"stdout","time":989.13663732,"data":"[   979s] E3_pooled rep42 B_no_names_LGBM          [all] F1=0.704 PR-AUC=0.829\n"}
+,{"stream_name":"stdout","time":1004.397347966,"data":"[   994s] E3_pooled rep42 D1_no_names_LGBM         [all] F1=0.790 PR-AUC=0.866\n"}
+,{"stream_name":"stdout","time":1020.137541619,"data":"[  1010s] E3_pooled rep42 D1_predata_LGBM          [all] F1=0.752 PR-AUC=0.845\n"}
+,{"stream_name":"stdout","time":1020.255174034,"data":"[  1010s] E3_pooled rep43 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261\n"}
+,{"stream_name":"stdout","time":1020.284908818,"data":"[  1010s] E3_pooled rep43 A_predata_rules          [all] F1=0.355 PR-AUC=0.286\n"}
+,{"stream_name":"stdout","time":1033.925640236,"data":"[  1024s] E3_pooled rep43 B_event_model_LGBM       [all] F1=0.748 PR-AUC=0.841\n"}
+,{"stream_name":"stdout","time":1062.243307849,"data":"[  1052s] E3_pooled rep43 B_event_model_LR         [all] F1=0.691 PR-AUC=0.613\n"}
+,{"stream_name":"stdout","time":1090.55122427,"data":"[  1080s] E3_pooled rep43 R_rules_learned_LR       [all] F1=0.533 PR-AUC=0.445\n"}
+,{"stream_name":"stdout","time":1099.090297192,"data":"[  1089s] E3_pooled rep43 R_rules_learned_LGBM     [all] F1=0.612 PR-AUC=0.521\n"}
+,{"stream_name":"stdout","time":1115.649026469,"data":"[  1105s] E3_pooled rep43 D1_hybrid_LGBM           [all] F1=0.782 PR-AUC=0.871\n"}
+,{"stream_name":"stdout","time":1165.800479046,"data":"[  1155s] E3_pooled rep43 D1_hybrid_LR             [all] F1=0.716 PR-AUC=0.676\n"}
+,{"stream_name":"stdout","time":1178.049412735,"data":"[  1168s] E3_pooled rep43 B_no_names_LGBM          [all] F1=0.794 PR-AUC=0.844\n"}
+,{"stream_name":"stdout","time":1193.470355506,"data":"[  1183s] E3_pooled rep43 D1_no_names_LGBM         [all] F1=0.822 PR-AUC=0.871\n"}
+,{"stream_name":"stdout","time":1209.324378567,"data":"[  1199s] E3_pooled rep43 D1_predata_LGBM          [all] F1=0.754 PR-AUC=0.861\n"}
+,{"stream_name":"stdout","time":1209.444656886,"data":"[  1199s] E3_pooled rep44 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261\n"}
+,{"stream_name":"stdout","time":1209.474703183,"data":"[  1199s] E3_pooled rep44 A_predata_rules          [all] F1=0.355 PR-AUC=0.286\n"}
+,{"stream_name":"stdout","time":1223.272050125,"data":"[  1213s] E3_pooled rep44 B_event_model_LGBM       [all] F1=0.743 PR-AUC=0.822\n"}
+,{"stream_name":"stdout","time":1250.119512474,"data":"[  1240s] E3_pooled rep44 B_event_model_LR         [all] F1=0.687 PR-AUC=0.596\n"}
+,{"stream_name":"stdout","time":1281.514830106,"data":"[  1271s] E3_pooled rep44 R_rules_learned_LR       [all] F1=0.546 PR-AUC=0.451\n"}
+,{"stream_name":"stdout","time":1289.902020038,"data":"[  1280s] E3_pooled rep44 R_rules_learned_LGBM     [all] F1=0.607 PR-AUC=0.528\n"}
+,{"stream_name":"stdout","time":1306.304173685,"data":"[  1296s] E3_pooled rep44 D1_hybrid_LGBM           [all] F1=0.756 PR-AUC=0.860\n"}
+,{"stream_name":"stdout","time":1358.567666041,"data":"[  1348s] E3_pooled rep44 D1_hybrid_LR             [all] F1=0.717 PR-AUC=0.656\n"}
+,{"stream_name":"stdout","time":1370.872002857,"data":"[  1361s] E3_pooled rep44 B_no_names_LGBM          [all] F1=0.771 PR-AUC=0.848\n"}
+,{"stream_name":"stdout","time":1386.112455916,"data":"[  1376s] E3_pooled rep44 D1_no_names_LGBM         [all] F1=0.833 PR-AUC=0.871\n"}
+,{"stream_name":"stdout","time":1402.178718287,"data":"[  1392s] E3_pooled rep44 D1_predata_LGBM          [all] F1=0.762 PR-AUC=0.861\n"}
+,{"stream_name":"stdout","time":1402.298333762,"data":"[  1392s] E3_pooled rep45 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261\n"}
+,{"stream_name":"stdout","time":1402.328973666,"data":"[  1392s] E3_pooled rep45 A_predata_rules          [all] F1=0.355 PR-AUC=0.286\n"}
+,{"stream_name":"stdout","time":1415.973125453,"data":"[  1406s] E3_pooled rep45 B_event_model_LGBM       [all] F1=0.735 PR-AUC=0.788\n"}
+,{"stream_name":"stdout","time":1446.706344334,"data":"[  1436s] E3_pooled rep45 B_event_model_LR         [all] F1=0.685 PR-AUC=0.609\n"}
+,{"stream_name":"stdout","time":1477.74650431,"data":"[  1467s] E3_pooled rep45 R_rules_learned_LR       [all] F1=0.543 PR-AUC=0.440\n"}
+,{"stream_name":"stdout","time":1486.349209613,"data":"[  1476s] E3_pooled rep45 R_rules_learned_LGBM     [all] F1=0.608 PR-AUC=0.552\n"}
+,{"stream_name":"stdout","time":1502.928937691,"data":"[  1493s] E3_pooled rep45 D1_hybrid_LGBM           [all] F1=0.771 PR-AUC=0.851\n"}
+,{"stream_name":"stdout","time":1552.91592885,"data":"[  1543s] E3_pooled rep45 D1_hybrid_LR             [all] F1=0.694 PR-AUC=0.660\n"}
+,{"stream_name":"stdout","time":1565.290921193,"data":"[  1555s] E3_pooled rep45 B_no_names_LGBM          [all] F1=0.716 PR-AUC=0.836\n"}
+,{"stream_name":"stdout","time":1580.802431519,"data":"[  1570s] E3_pooled rep45 D1_no_names_LGBM         [all] F1=0.773 PR-AUC=0.875\n"}
+,{"stream_name":"stdout","time":1596.947004684,"data":"[  1587s] E3_pooled rep45 D1_predata_LGBM          [all] F1=0.747 PR-AUC=0.832\n"}
+,{"stream_name":"stdout","time":1597.066436576,"data":"[  1587s] E3_pooled rep46 A_rules_fixed_severity   [all] F1=0.311 PR-AUC=0.261\n"}
+,{"stream_name":"stdout","time":1597.099443931,"data":"[  1587s] E3_pooled rep46 A_predata_rules          [all] F1=0.355 PR-AUC=0.286\n"}
+,{"stream_name":"stdout","time":1611.002729922,"data":"[  1601s] E3_pooled rep46 B_event_model_LGBM       [all] F1=0.711 PR-AUC=0.823\n"}
+,{"stream_name":"stdout","time":1640.066842041,"data":"[  1630s] E3_pooled rep46 B_event_model_LR         [all] F1=0.682 PR-AUC=0.618\n"}
+,{"stream_name":"stdout","time":1669.156174594,"data":"[  1659s] E3_pooled rep46 R_rules_learned_LR       [all] F1=0.553 PR-AUC=0.458\n"}
+,{"stream_name":"stdout","time":1677.744968099,"data":"[  1667s] E3_pooled rep46 R_rules_learned_LGBM     [all] F1=0.611 PR-AUC=0.530\n"}
+,{"stream_name":"stdout","time":1694.354695826,"data":"[  1684s] E3_pooled rep46 D1_hybrid_LGBM           [all] F1=0.769 PR-AUC=0.854\n"}
+,{"stream_name":"stdout","time":1744.464683456,"data":"[  1734s] E3_pooled rep46 D1_hybrid_LR             [all] F1=0.713 PR-AUC=0.680\n"}
+,{"stream_name":"stdout","time":1756.762710288,"data":"[  1746s] E3_pooled rep46 B_no_names_LGBM          [all] F1=0.718 PR-AUC=0.824\n"}
+,{"stream_name":"stdout","time":1772.032655388,"data":"[  1762s] E3_pooled rep46 D1_no_names_LGBM         [all] F1=0.805 PR-AUC=0.859\n"}
+,{"stream_name":"stdout","time":1787.814419,"data":"[  1777s] E3_pooled rep46 D1_predata_LGBM          [all] F1=0.734 PR-AUC=0.856\n"}
+,{"stream_name":"stdout","time":1787.861762868,"data":"[  1778s] E0_within_OTRF_common_space rep42 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569\n"}
+,{"stream_name":"stdout","time":1787.869474215,"data":"[  1778s] E0_within_OTRF_common_space rep42 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414\n"}
+,{"stream_name":"stdout","time":1794.521627475,"data":"[  1784s] E0_within_OTRF_common_space rep42 B_event_model_LGBM       [OTRF] F1=0.862 PR-AUC=0.896\n"}
+,{"stream_name":"stdout","time":1797.604507496,"data":"[  1787s] E0_within_OTRF_common_space rep42 B_event_model_LR         [OTRF] F1=0.798 PR-AUC=0.776\n"}
+,{"stream_name":"stdout","time":1805.652299215,"data":"[  1795s] E0_within_OTRF_common_space rep42 R_rules_learned_LR       [OTRF] F1=0.723 PR-AUC=0.584\n"}
+,{"stream_name":"stdout","time":1808.305125863,"data":"[  1798s] E0_within_OTRF_common_space rep42 R_rules_learned_LGBM     [OTRF] F1=0.724 PR-AUC=0.603\n"}
+,{"stream_name":"stdout","time":1815.564765451,"data":"[  1805s] E0_within_OTRF_common_space rep42 D1_hybrid_LGBM           [OTRF] F1=0.876 PR-AUC=0.897\n"}
+,{"stream_name":"stdout","time":1828.414305408,"data":"[  1818s] E0_within_OTRF_common_space rep42 D1_hybrid_LR             [OTRF] F1=0.846 PR-AUC=0.809\n"}
+,{"stream_name":"stdout","time":1834.729576326,"data":"[  1824s] E0_within_OTRF_common_space rep42 B_no_names_LGBM          [OTRF] F1=0.791 PR-AUC=0.855\n"}
+,{"stream_name":"stdout","time":1841.421282314,"data":"[  1831s] E0_within_OTRF_common_space rep42 D1_no_names_LGBM         [OTRF] F1=0.850 PR-AUC=0.883\n"}
+,{"stream_name":"stdout","time":1848.464829092,"data":"[  1838s] E0_within_OTRF_common_space rep42 D1_predata_LGBM          [OTRF] F1=0.881 PR-AUC=0.907\n"}
+,{"stream_name":"stdout","time":1848.512346897,"data":"[  1838s] E0_within_OTRF_common_space rep43 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569\n"}
+,{"stream_name":"stdout","time":1848.520122266,"data":"[  1838s] E0_within_OTRF_common_space rep43 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414\n"}
+,{"stream_name":"stdout","time":1855.097136046,"data":"[  1845s] E0_within_OTRF_common_space rep43 B_event_model_LGBM       [OTRF] F1=0.873 PR-AUC=0.899\n"}
+,{"stream_name":"stdout","time":1858.897710327,"data":"[  1849s] E0_within_OTRF_common_space rep43 B_event_model_LR         [OTRF] F1=0.842 PR-AUC=0.781\n"}
+,{"stream_name":"stdout","time":1866.948152647,"data":"[  1857s] E0_within_OTRF_common_space rep43 R_rules_learned_LR       [OTRF] F1=0.733 PR-AUC=0.593\n"}
+,{"stream_name":"stdout","time":1869.603760702,"data":"[  1859s] E0_within_OTRF_common_space rep43 R_rules_learned_LGBM     [OTRF] F1=0.720 PR-AUC=0.592\n"}
+,{"stream_name":"stdout","time":1876.70889216,"data":"[  1866s] E0_within_OTRF_common_space rep43 D1_hybrid_LGBM           [OTRF] F1=0.871 PR-AUC=0.895\n"}
+,{"stream_name":"stdout","time":1890.027756407,"data":"[  1880s] E0_within_OTRF_common_space rep43 D1_hybrid_LR             [OTRF] F1=0.836 PR-AUC=0.805\n"}
+,{"stream_name":"stdout","time":1896.380283569,"data":"[  1886s] E0_within_OTRF_common_space rep43 B_no_names_LGBM          [OTRF] F1=0.814 PR-AUC=0.876\n"}
+,{"stream_name":"stdout","time":1903.281142215,"data":"[  1893s] E0_within_OTRF_common_space rep43 D1_no_names_LGBM         [OTRF] F1=0.863 PR-AUC=0.885\n"}
+,{"stream_name":"stdout","time":1910.312743402,"data":"[  1900s] E0_within_OTRF_common_space rep43 D1_predata_LGBM          [OTRF] F1=0.878 PR-AUC=0.906\n"}
+,{"stream_name":"stdout","time":1910.359824494,"data":"[  1900s] E0_within_OTRF_common_space rep44 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569\n"}
+,{"stream_name":"stdout","time":1910.367489172,"data":"[  1900s] E0_within_OTRF_common_space rep44 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414\n"}
+,{"stream_name":"stdout","time":1916.842821297,"data":"[  1907s] E0_within_OTRF_common_space rep44 B_event_model_LGBM       [OTRF] F1=0.865 PR-AUC=0.911\n"}
+,{"stream_name":"stdout","time":1920.633382115,"data":"[  1910s] E0_within_OTRF_common_space rep44 B_event_model_LR         [OTRF] F1=0.847 PR-AUC=0.822\n"}
+,{"stream_name":"stdout","time":1929.048731227,"data":"[  1919s] E0_within_OTRF_common_space rep44 R_rules_learned_LR       [OTRF] F1=0.745 PR-AUC=0.630\n"}
+,{"stream_name":"stdout","time":1931.794978146,"data":"[  1921s] E0_within_OTRF_common_space rep44 R_rules_learned_LGBM     [OTRF] F1=0.705 PR-AUC=0.597\n"}
+,{"stream_name":"stdout","time":1938.710104651,"data":"[  1928s] E0_within_OTRF_common_space rep44 D1_hybrid_LGBM           [OTRF] F1=0.877 PR-AUC=0.913\n"}
+,{"stream_name":"stdout","time":1950.709238431,"data":"[  1940s] E0_within_OTRF_common_space rep44 D1_hybrid_LR             [OTRF] F1=0.853 PR-AUC=0.839\n"}
+,{"stream_name":"stdout","time":1956.961972836,"data":"[  1947s] E0_within_OTRF_common_space rep44 B_no_names_LGBM          [OTRF] F1=0.847 PR-AUC=0.891\n"}
+,{"stream_name":"stdout","time":1963.660313447,"data":"[  1953s] E0_within_OTRF_common_space rep44 D1_no_names_LGBM         [OTRF] F1=0.862 PR-AUC=0.910\n"}
+,{"stream_name":"stdout","time":1970.760458539,"data":"[  1960s] E0_within_OTRF_common_space rep44 D1_predata_LGBM          [OTRF] F1=0.886 PR-AUC=0.920\n"}
+,{"stream_name":"stdout","time":1970.814271662,"data":"[  1960s] E0_within_OTRF_common_space rep45 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569\n"}
+,{"stream_name":"stdout","time":1970.822245392,"data":"[  1961s] E0_within_OTRF_common_space rep45 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414\n"}
+,{"stream_name":"stdout","time":1977.479010239,"data":"[  1967s] E0_within_OTRF_common_space rep45 B_event_model_LGBM       [OTRF] F1=0.861 PR-AUC=0.888\n"}
+,{"stream_name":"stdout","time":1981.834052406,"data":"[  1972s] E0_within_OTRF_common_space rep45 B_event_model_LR         [OTRF] F1=0.787 PR-AUC=0.793\n"}
+,{"stream_name":"stdout","time":1988.827696714,"data":"[  1979s] E0_within_OTRF_common_space rep45 R_rules_learned_LR       [OTRF] F1=0.743 PR-AUC=0.609\n"}
+,{"stream_name":"stdout","time":1991.565068102,"data":"[  1981s] E0_within_OTRF_common_space rep45 R_rules_learned_LGBM     [OTRF] F1=0.707 PR-AUC=0.607\n"}
+,{"stream_name":"stdout","time":1998.740287692,"data":"[  1988s] E0_within_OTRF_common_space rep45 D1_hybrid_LGBM           [OTRF] F1=0.882 PR-AUC=0.890\n"}
+,{"stream_name":"stdout","time":2012.368411523,"data":"[  2002s] E0_within_OTRF_common_space rep45 D1_hybrid_LR             [OTRF] F1=0.828 PR-AUC=0.836\n"}
+,{"stream_name":"stdout","time":2018.431176594,"data":"[  2008s] E0_within_OTRF_common_space rep45 B_no_names_LGBM          [OTRF] F1=0.817 PR-AUC=0.858\n"}
+,{"stream_name":"stdout","time":2025.189318448,"data":"[  2015s] E0_within_OTRF_common_space rep45 D1_no_names_LGBM         [OTRF] F1=0.852 PR-AUC=0.883\n"}
+,{"stream_name":"stdout","time":2032.353534068,"data":"[  2022s] E0_within_OTRF_common_space rep45 D1_predata_LGBM          [OTRF] F1=0.872 PR-AUC=0.895\n"}
+,{"stream_name":"stdout","time":2032.400321529,"data":"[  2022s] E0_within_OTRF_common_space rep46 A_rules_fixed_severity   [OTRF] F1=0.596 PR-AUC=0.569\n"}
+,{"stream_name":"stdout","time":2032.407801688,"data":"[  2022s] E0_within_OTRF_common_space rep46 A_predata_rules          [OTRF] F1=0.529 PR-AUC=0.414\n"}
+,{"stream_name":"stdout","time":2038.980798122,"data":"[  2029s] E0_within_OTRF_common_space rep46 B_event_model_LGBM       [OTRF] F1=0.880 PR-AUC=0.897\n"}
+,{"stream_name":"stdout","time":2043.503319978,"data":"[  2033s] E0_within_OTRF_common_space rep46 B_event_model_LR         [OTRF] F1=0.791 PR-AUC=0.796\n"}
+,{"stream_name":"stdout","time":2051.383695303,"data":"[  2041s] E0_within_OTRF_common_space rep46 R_rules_learned_LR       [OTRF] F1=0.753 PR-AUC=0.635\n"}
+,{"stream_name":"stdout","time":2054.016598535,"data":"[  2044s] E0_within_OTRF_common_space rep46 R_rules_learned_LGBM     [OTRF] F1=0.723 PR-AUC=0.630\n"}
+,{"stream_name":"stdout","time":2061.313391098,"data":"[  2051s] E0_within_OTRF_common_space rep46 D1_hybrid_LGBM           [OTRF] F1=0.877 PR-AUC=0.902\n"}
+,{"stream_name":"stdout","time":2074.484697436,"data":"[  2064s] E0_within_OTRF_common_space rep46 D1_hybrid_LR             [OTRF] F1=0.833 PR-AUC=0.841\n"}
+,{"stream_name":"stdout","time":2080.693311426,"data":"[  2070s] E0_within_OTRF_common_space rep46 B_no_names_LGBM          [OTRF] F1=0.832 PR-AUC=0.871\n"}
+,{"stream_name":"stdout","time":2087.413738532,"data":"[  2077s] E0_within_OTRF_common_space rep46 D1_no_names_LGBM         [OTRF] F1=0.868 PR-AUC=0.891\n"}
+,{"stream_name":"stdout","time":2094.587083988,"data":"[  2084s] E0_within_OTRF_common_space rep46 D1_predata_LGBM          [OTRF] F1=0.894 PR-AUC=0.895\n"}
+,{"stream_name":"stdout","time":2094.598457156,"data":"[  2084s] E2_train_OTRF_test_Splunk A_rules_fixed_severity   P=0.184 R=0.555 F1=0.277 PR-AUC=0.235\n"}
+,{"stream_name":"stdout","time":2094.609224234,"data":"[  2084s] E2_train_OTRF_test_Splunk A_predata_rules          P=0.275 R=0.400 F1=0.326 PR-AUC=0.278\n"}
+,{"stream_name":"stdout","time":2096.143249456,"data":"[  2086s] E2_train_OTRF_test_Splunk B_event_model_LGBM       P=0.139 R=0.607 F1=0.226 PR-AUC=0.150\n"}
+,{"stream_name":"stdout","time":2097.599708999,"data":"[  2087s] E2_train_OTRF_test_Splunk B_event_model_LR         P=0.168 R=0.905 F1=0.283 PR-AUC=0.133\n"}
+,{"stream_name":"stdout","time":2099.460737607,"data":"[  2089s] E2_train_OTRF_test_Splunk R_rules_learned_LR       P=0.188 R=0.631 F1=0.290 PR-AUC=0.174\n"}
+,{"stream_name":"stdout","time":2100.237187319,"data":"[  2090s] E2_train_OTRF_test_Splunk R_rules_learned_LGBM     P=0.193 R=0.605 F1=0.293 PR-AUC=0.259\n"}
+,{"stream_name":"stdout","time":2102.135161659,"data":"[  2092s] E2_train_OTRF_test_Splunk D1_hybrid_LGBM           P=0.234 R=0.694 F1=0.350 PR-AUC=0.185\n"}
+,{"stream_name":"stdout","time":2105.641005587,"data":"[  2095s] E2_train_OTRF_test_Splunk D1_hybrid_LR             P=0.178 R=0.938 F1=0.299 PR-AUC=0.171\n"}
+,{"stream_name":"stdout","time":2107.154252199,"data":"[  2097s] E2_train_OTRF_test_Splunk B_no_names_LGBM          P=0.062 R=0.180 F1=0.093 PR-AUC=0.115\n"}
+,{"stream_name":"stdout","time":2108.83105319,"data":"[  2099s] E2_train_OTRF_test_Splunk D1_no_names_LGBM         P=0.185 R=0.583 F1=0.281 PR-AUC=0.169\n"}
+,{"stream_name":"stdout","time":2110.560428768,"data":"[  2100s] E2_train_OTRF_test_Splunk D1_predata_LGBM          P=0.258 R=0.605 F1=0.362 PR-AUC=0.197\n"}
+,{"stream_name":"stdout","time":2110.568682915,"data":"[  2100s] E2_train_Splunk_test_OTRF A_rules_fixed_severity   P=0.663 R=0.541 F1=0.596 PR-AUC=0.569\n"}
+,{"stream_name":"stdout","time":2110.575787831,"data":"[  2100s] E2_train_Splunk_test_OTRF A_predata_rules          P=0.791 R=0.398 F1=0.529 PR-AUC=0.414\n"}
+,{"stream_name":"stdout","time":2113.211319639,"data":"[  2103s] E2_train_Splunk_test_OTRF B_event_model_LGBM       P=0.864 R=0.260 F1=0.400 PR-AUC=0.543\n"}
+,{"stream_name":"stdout","time":2118.341536761,"data":"[  2108s] E2_train_Splunk_test_OTRF B_event_model_LR         P=0.763 R=0.462 F1=0.576 PR-AUC=0.535\n"}
+,{"stream_name":"stdout","time":2124.750659853,"data":"[  2114s] E2_train_Splunk_test_OTRF R_rules_learned_LR       P=0.894 R=0.520 F1=0.658 PR-AUC=0.514\n"}
+,{"stream_name":"stdout","time":2126.469017691,"data":"[  2116s] E2_train_Splunk_test_OTRF R_rules_learned_LGBM     P=0.763 R=0.696 F1=0.728 PR-AUC=0.639\n"}
+,{"stream_name":"stdout","time":2129.500167217,"data":"[  2119s] E2_train_Splunk_test_OTRF D1_hybrid_LGBM           P=0.847 R=0.436 F1=0.575 PR-AUC=0.685\n"}
+,{"stream_name":"stdout","time":2141.013397729,"data":"[  2131s] E2_train_Splunk_test_OTRF D1_hybrid_LR             P=0.704 R=0.424 F1=0.529 PR-AUC=0.491\n"}
+,{"stream_name":"stdout","time":2143.240166368,"data":"[  2133s] E2_train_Splunk_test_OTRF B_no_names_LGBM          P=0.658 R=0.292 F1=0.405 PR-AUC=0.457\n"}
+,{"stream_name":"stdout","time":2145.957196439,"data":"[  2136s] E2_train_Splunk_test_OTRF D1_no_names_LGBM         P=0.816 R=0.468 F1=0.595 PR-AUC=0.661\n"}
+,{"stream_name":"stdout","time":2148.883265601,"data":"[  2139s] E2_train_Splunk_test_OTRF D1_predata_LGBM          P=0.887 R=0.345 F1=0.497 PR-AUC=0.636\n"}
+,{"stream_name":"stdout","time":2148.932033025,"data":"[  2139s] \n"}
+,{"stream_name":"stdout","time":2148.932062062,"data":"                     experiment test_on                  system  precision  recall     f1  pr_auc      tp      fp      fn        n   n_pos  f1_rep_std  pr_auc_rep_std  n_repeats\n"}
+,{"stream_name":"stdout","time":2148.932067262,"data":"0              E1_within_Splunk  Splunk  A_rules_fixed_severity      0.184   0.555  0.277   0.235   715.0  3167.0   574.0  19592.0  1289.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932072656,"data":"1              E1_within_Splunk  Splunk         A_predata_rules      0.275   0.400  0.326   0.278   516.0  1357.0   773.0  19592.0  1289.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932076247,"data":"2              E1_within_Splunk  Splunk      B_event_model_LGBM      0.628   0.826  0.714   0.807  1065.2   631.2   223.8  19592.0  1289.0       0.012           0.015          5\n"}
+,{"stream_name":"stdout","time":2148.932089415,"data":"3              E1_within_Splunk  Splunk        B_event_model_LR      0.561   0.783  0.654   0.562  1009.8   788.8   279.2  19592.0  1289.0       0.014           0.022          5\n"}
+,{"stream_name":"stdout","time":2148.932092624,"data":"4              E1_within_Splunk  Splunk      R_rules_learned_LR      0.548   0.408  0.466   0.339   526.0   439.8   763.0  19592.0  1289.0       0.019           0.025          5\n"}
+,{"stream_name":"stdout","time":2148.932095219,"data":"5              E1_within_Splunk  Splunk    R_rules_learned_LGBM      0.546   0.555  0.550   0.442   715.4   596.6   573.6  19592.0  1289.0       0.018           0.018          5\n"}
+,{"stream_name":"stdout","time":2148.932097898,"data":"6              E1_within_Splunk  Splunk          D1_hybrid_LGBM      0.653   0.825  0.728   0.833  1063.4   568.0   225.6  19592.0  1289.0       0.007           0.016          5\n"}
+,{"stream_name":"stdout","time":2148.932101297,"data":"7              E1_within_Splunk  Splunk            D1_hybrid_LR      0.599   0.764  0.671   0.568   985.2   663.4   303.8  19592.0  1289.0       0.027           0.025          5\n"}
+,{"stream_name":"stdout","time":2148.932105299,"data":"8              E1_within_Splunk  Splunk         B_no_names_LGBM      0.626   0.794  0.699   0.822  1023.4   615.0   265.6  19592.0  1289.0       0.024           0.015          5\n"}
+,{"stream_name":"stdout","time":2148.932108342,"data":"9              E1_within_Splunk  Splunk        D1_no_names_LGBM      0.676   0.840  0.748   0.867  1082.6   529.2   206.4  19592.0  1289.0       0.032           0.011          5\n"}
+,{"stream_name":"stdout","time":2148.932111854,"data":"10             E1_within_Splunk  Splunk         D1_predata_LGBM      0.648   0.829  0.727   0.826  1069.2   583.6   219.8  19592.0  1289.0       0.017           0.017          5\n"}
+,{"stream_name":"stdout","time":2148.932114495,"data":"11                    E3_pooled    OTRF  A_rules_fixed_severity      0.663   0.541  0.596   0.569   185.0    94.0   157.0   5547.0   342.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932117289,"data":"12                    E3_pooled  Splunk  A_rules_fixed_severity      0.184   0.555  0.277   0.235   715.0  3167.0   574.0  19592.0  1289.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932119913,"data":"13                    E3_pooled     all  A_rules_fixed_severity      0.216   0.552  0.311   0.261   900.0  3261.0   731.0  25139.0  1631.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932122621,"data":"14                    E3_pooled    OTRF         A_predata_rules      0.791   0.398  0.529   0.414   136.0    36.0   206.0   5547.0   342.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932125251,"data":"15                    E3_pooled  Splunk         A_predata_rules      0.275   0.400  0.326   0.278   516.0  1357.0   773.0  19592.0  1289.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932127903,"data":"16                    E3_pooled     all         A_predata_rules      0.319   0.400  0.355   0.286   652.0  1393.0   979.0  25139.0  1631.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932130484,"data":"17                    E3_pooled    OTRF      B_event_model_LGBM      0.783   0.870  0.824   0.879   297.6    82.4    44.4   5547.0   342.0       0.009           0.009          5\n"}
+,{"stream_name":"stdout","time":2148.93213315,"data":"18                    E3_pooled  Splunk      B_event_model_LGBM      0.623   0.827  0.710   0.807  1065.6   645.4   223.4  19592.0  1289.0       0.018           0.022          5\n"}
+,{"stream_name":"stdout","time":2148.932138903,"data":"19                    E3_pooled     all      B_event_model_LGBM      0.652   0.836  0.732   0.816  1363.2   727.8   267.8  25139.0  1631.0       0.015           0.020          5\n"}
+,{"stream_name":"stdout","time":2148.932141816,"data":"20                    E3_pooled    OTRF        B_event_model_LR      0.663   0.792  0.722   0.702   271.0   137.6    71.0   5547.0   342.0       0.010           0.016          5\n"}
+,{"stream_name":"stdout","time":2148.932144781,"data":"21                    E3_pooled  Splunk        B_event_model_LR      0.577   0.819  0.677   0.572  1056.0   775.2   233.0  19592.0  1289.0       0.003           0.007          5\n"}
+,{"stream_name":"stdout","time":2148.932147528,"data":"22                    E3_pooled     all        B_event_model_LR      0.593   0.814  0.686   0.607  1327.0   912.8   304.0  25139.0  1631.0       0.003           0.009          5\n"}
+,{"stream_name":"stdout","time":2148.932150141,"data":"23                    E3_pooled    OTRF      R_rules_learned_LR      0.885   0.590  0.708   0.603   201.8    26.2   140.2   5547.0   342.0       0.011           0.025          5\n"}
+,{"stream_name":"stdout","time":2148.932152731,"data":"24                    E3_pooled  Splunk      R_rules_learned_LR      0.554   0.467  0.507   0.410   602.6   485.6   686.4  19592.0  1289.0       0.010           0.013          5\n"}
+,{"stream_name":"stdout","time":2148.932155749,"data":"25                    E3_pooled     all      R_rules_learned_LR      0.611   0.493  0.546   0.451   804.4   511.8   826.6  25139.0  1631.0       0.009           0.008          5\n"}
+,{"stream_name":"stdout","time":2148.932158373,"data":"26                    E3_pooled    OTRF    R_rules_learned_LGBM      0.757   0.684  0.718   0.643   234.0    75.6   108.0   5547.0   342.0       0.009           0.014          5\n"}
+,{"stream_name":"stdout","time":2148.932161116,"data":"27                    E3_pooled  Splunk    R_rules_learned_LGBM      0.549   0.625  0.584   0.506   805.4   662.6   483.6  19592.0  1289.0       0.005           0.014          5\n"}
+,{"stream_name":"stdout","time":2148.9321639,"data":"28                    E3_pooled     all    R_rules_learned_LGBM      0.585   0.637  0.610   0.534  1039.4   738.2   591.6  25139.0  1631.0       0.003           0.012          5\n"}
+,{"stream_name":"stdout","time":2148.932166506,"data":"29                    E3_pooled    OTRF          D1_hybrid_LGBM      0.843   0.887  0.864   0.904   303.4    56.8    38.6   5547.0   342.0       0.016           0.006          5\n"}
+,{"stream_name":"stdout","time":2148.932169118,"data":"30                    E3_pooled  Splunk          D1_hybrid_LGBM      0.656   0.867  0.747   0.847  1117.6   587.8   171.4  19592.0  1289.0       0.010           0.009          5\n"}
+,{"stream_name":"stdout","time":2148.932171721,"data":"31                    E3_pooled     all          D1_hybrid_LGBM      0.688   0.871  0.769   0.857  1421.0   644.6   210.0  25139.0  1631.0       0.009           0.009          5\n"}
+,{"stream_name":"stdout","time":2148.932174331,"data":"32                    E3_pooled    OTRF            D1_hybrid_LR      0.751   0.794  0.770   0.783   271.4    91.4    70.6   5547.0   342.0       0.016           0.013          5\n"}
+,{"stream_name":"stdout","time":2148.932177245,"data":"33                    E3_pooled  Splunk            D1_hybrid_LR      0.605   0.809  0.692   0.638  1042.4   682.2   246.6  19592.0  1289.0       0.014           0.020          5\n"}
+,{"stream_name":"stdout","time":2148.932179847,"data":"34                    E3_pooled     all            D1_hybrid_LR      0.630   0.806  0.707   0.671  1313.8   773.6   317.2  25139.0  1631.0       0.012           0.013          5\n"}
+,{"stream_name":"stdout","time":2148.932182444,"data":"35                    E3_pooled    OTRF         B_no_names_LGBM      0.818   0.800  0.809   0.845   273.6    61.4    68.4   5547.0   342.0       0.016           0.011          5\n"}
+,{"stream_name":"stdout","time":2148.932187551,"data":"36                    E3_pooled  Splunk         B_no_names_LGBM      0.654   0.817  0.725   0.837  1053.4   572.2   235.6  19592.0  1289.0       0.048           0.014          5\n"}
+,{"stream_name":"stdout","time":2148.932190263,"data":"37                    E3_pooled     all         B_no_names_LGBM      0.682   0.814  0.740   0.836  1327.0   633.6   304.0  25139.0  1631.0       0.040           0.010          5\n"}
+,{"stream_name":"stdout","time":2148.93219289,"data":"38                    E3_pooled    OTRF        D1_no_names_LGBM      0.833   0.884  0.858   0.889   302.2    60.6    39.8   5547.0   342.0       0.010           0.008          5\n"}
+,{"stream_name":"stdout","time":2148.932195661,"data":"39                    E3_pooled  Splunk        D1_no_names_LGBM      0.720   0.881  0.792   0.863  1136.0   447.4   153.0  19592.0  1289.0       0.028           0.008          5\n"}
+,{"stream_name":"stdout","time":2148.932198239,"data":"40                    E3_pooled     all        D1_no_names_LGBM      0.741   0.882  0.805   0.868  1438.2   508.0   192.8  25139.0  1631.0       0.024           0.006          5\n"}
+,{"stream_name":"stdout","time":2148.932200811,"data":"41                    E3_pooled    OTRF         D1_predata_LGBM      0.833   0.881  0.856   0.907   301.4    60.8    40.6   5547.0   342.0       0.011           0.009          5\n"}
+,{"stream_name":"stdout","time":2148.932203374,"data":"42                    E3_pooled  Splunk         D1_predata_LGBM      0.631   0.855  0.725   0.839  1102.0   649.4   187.0  19592.0  1289.0       0.013           0.015          5\n"}
+,{"stream_name":"stdout","time":2148.932205956,"data":"43                    E3_pooled     all         D1_predata_LGBM      0.665   0.860  0.750   0.851  1403.4   710.2   227.6  25139.0  1631.0       0.010           0.013          5\n"}
+,{"stream_name":"stdout","time":2148.932208959,"data":"44  E0_within_OTRF_common_space    OTRF  A_rules_fixed_severity      0.663   0.541  0.596   0.569   185.0    94.0   157.0   5547.0   342.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932211593,"data":"45  E0_within_OTRF_common_space    OTRF         A_predata_rules      0.791   0.398  0.529   0.414   136.0    36.0   206.0   5547.0   342.0       0.000           0.000          5\n"}
+,{"stream_name":"stdout","time":2148.932214201,"data":"46  E0_within_OTRF_common_space    OTRF      B_event_model_LGBM      0.861   0.876  0.868   0.898   299.6    48.6    42.4   5547.0   342.0       0.008           0.008          5\n"}
+,{"stream_name":"stdout","time":2148.932216818,"data":"47  E0_within_OTRF_common_space    OTRF        B_event_model_LR      0.760   0.874  0.813   0.794   298.8    94.6    43.2   5547.0   342.0       0.029           0.018          5\n"}
+,{"stream_name":"stdout","time":2148.932219393,"data":"48  E0_within_OTRF_common_space    OTRF      R_rules_learned_LR      0.849   0.655  0.739   0.610   224.0    39.8   118.0   5547.0   342.0       0.012           0.022          5\n"}
+,{"stream_name":"stdout","time":2148.932221963,"data":"49  E0_within_OTRF_common_space    OTRF    R_rules_learned_LGBM      0.746   0.688  0.716   0.606   235.4    80.2   106.6   5547.0   342.0       0.009           0.015          5\n"}
+,{"stream_name":"stdout","time":2148.932224563,"data":"50  E0_within_OTRF_common_space    OTRF          D1_hybrid_LGBM      0.850   0.906  0.876   0.899   309.8    55.2    32.2   5547.0   342.0       0.004           0.009          5\n"}
+,{"stream_name":"stdout","time":2148.932227312,"data":"51  E0_within_OTRF_common_space    OTRF            D1_hybrid_LR      0.798   0.885  0.839   0.826   302.6    76.6    39.4   5547.0   342.0       0.010           0.018          5\n"}
+,{"stream_name":"stdout","time":2148.932232132,"data":"52  E0_within_OTRF_common_space    OTRF         B_no_names_LGBM      0.820   0.821  0.820   0.870   280.8    62.0    61.2   5547.0   342.0       0.021           0.015          5\n"}
+,{"stream_name":"stdout","time":2148.932234802,"data":"53  E0_within_OTRF_common_space    OTRF        D1_no_names_LGBM      0.849   0.870  0.859   0.890   297.6    53.2    44.4   5547.0   342.0       0.008           0.011          5\n"}
+,{"stream_name":"stdout","time":2148.93223745,"data":"54  E0_within_OTRF_common_space    OTRF         D1_predata_LGBM      0.861   0.905  0.882   0.905   309.4    50.0    32.6   5547.0   342.0       0.008           0.010          5\n"}
+,{"stream_name":"stdout","time":2148.932240062,"data":"55    E2_train_OTRF_test_Splunk  Splunk  A_rules_fixed_severity      0.184   0.555  0.277   0.235   715.0  3167.0   574.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932242821,"data":"56    E2_train_OTRF_test_Splunk  Splunk         A_predata_rules      0.275   0.400  0.326   0.278   516.0  1357.0   773.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932245521,"data":"57    E2_train_OTRF_test_Splunk  Splunk      B_event_model_LGBM      0.139   0.607  0.226   0.150   782.0  4840.0   507.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932248088,"data":"58    E2_train_OTRF_test_Splunk  Splunk        B_event_model_LR      0.168   0.905  0.283   0.133  1167.0  5788.0   122.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932250666,"data":"59    E2_train_OTRF_test_Splunk  Splunk      R_rules_learned_LR      0.188   0.631  0.290   0.174   814.0  3519.0   475.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932253519,"data":"60    E2_train_OTRF_test_Splunk  Splunk    R_rules_learned_LGBM      0.193   0.605  0.293   0.259   780.0  3259.0   509.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932256168,"data":"61    E2_train_OTRF_test_Splunk  Splunk          D1_hybrid_LGBM      0.234   0.694  0.350   0.185   895.0  2934.0   394.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932258766,"data":"62    E2_train_OTRF_test_Splunk  Splunk            D1_hybrid_LR      0.178   0.938  0.299   0.171  1209.0  5593.0    80.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932261458,"data":"63    E2_train_OTRF_test_Splunk  Splunk         B_no_names_LGBM      0.062   0.180  0.093   0.115   232.0  3495.0  1057.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932264206,"data":"64    E2_train_OTRF_test_Splunk  Splunk        D1_no_names_LGBM      0.185   0.583  0.281   0.169   751.0  3298.0   538.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932266807,"data":"65    E2_train_OTRF_test_Splunk  Splunk         D1_predata_LGBM      0.258   0.605  0.362   0.197   780.0  2242.0   509.0  19592.0  1289.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932269466,"data":"66    E2_train_Splunk_test_OTRF    OTRF  A_rules_fixed_severity      0.663   0.541  0.596   0.569   185.0    94.0   157.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932272374,"data":"67    E2_train_Splunk_test_OTRF    OTRF         A_predata_rules      0.791   0.398  0.529   0.414   136.0    36.0   206.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932275169,"data":"68    E2_train_Splunk_test_OTRF    OTRF      B_event_model_LGBM      0.864   0.260  0.400   0.543    89.0    14.0   253.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932280188,"data":"69    E2_train_Splunk_test_OTRF    OTRF        B_event_model_LR      0.763   0.462  0.576   0.535   158.0    49.0   184.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932282924,"data":"70    E2_train_Splunk_test_OTRF    OTRF      R_rules_learned_LR      0.894   0.520  0.658   0.514   178.0    21.0   164.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932285666,"data":"71    E2_train_Splunk_test_OTRF    OTRF    R_rules_learned_LGBM      0.763   0.696  0.728   0.639   238.0    74.0   104.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.93228832,"data":"72    E2_train_Splunk_test_OTRF    OTRF          D1_hybrid_LGBM      0.847   0.436  0.575   0.685   149.0    27.0   193.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932290877,"data":"73    E2_train_Splunk_test_OTRF    OTRF            D1_hybrid_LR      0.704   0.424  0.529   0.491   145.0    61.0   197.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932293449,"data":"74    E2_train_Splunk_test_OTRF    OTRF         B_no_names_LGBM      0.658   0.292  0.405   0.457   100.0    52.0   242.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932296008,"data":"75    E2_train_Splunk_test_OTRF    OTRF        D1_no_names_LGBM      0.816   0.468  0.595   0.661   160.0    36.0   182.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.93229885,"data":"76    E2_train_Splunk_test_OTRF    OTRF         D1_predata_LGBM      0.887   0.345  0.497   0.636   118.0    15.0   224.0   5547.0   342.0         NaN             NaN          1\n"}
+,{"stream_name":"stdout","time":2148.932301474,"data":"[  2139s] DONE\n"}
+,{"stream_name":"stderr","time":2152.437809477,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2152.437844687,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2152.729484654,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2152.729513273,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2153.649935338,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2154.948171374,"data":"[NbConvertApp] Writing 349124 bytes to __results__.html\n"}
+]

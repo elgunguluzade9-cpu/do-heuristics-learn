@@ -1,0 +1,34 @@
+rec,title,techniques,img,par,why,cmdline,rules
+SDWIN-190403133337_0,IKEEXT Remote Service DLL Hijack,T1574.001,services.exe,,child_spawned,,
+SDWIN-190518184306_0,Empire Elevated WMI Eventing,T1546.003,powershell.exe,,S1_agent_table,,
+SDWIN-190518184306_0,Empire Elevated WMI Eventing,T1546.003,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-190518210652_0,Empire Invoke PsExec,T1021,conhost.exe,powershell.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-191027055035_0,RDP TaskManager LSASS Dump,T1003.001,explorer.exe,,child_spawned,,
+SDWIN-191027055035_0,RDP TaskManager LSASS Dump,T1003.001,taskmgr.exe,explorer.exe,S4_manual,"""C:\windows\system32\taskmgr.exe"" /4",
+SDWIN-191027223020_0,Covenant ShellCmd InstallUtil,T1218.004,cmd.exe,grunthttp.exe,child_of_malicious,"""cmd.exe"" /c C:\Windows\Microsoft.NET\Framework64\v4.0.30319\InstallUtil.exe /logfile= /LogToConsole=false /u c:\ProgramData\GruntHTTP.dll",HackTool - Covenant PowerShell Launcher; Suspicious Execution of InstallUtil Without Log
+SDWIN-191225045202_0,Empire Invoke InternalMonologue,T1112,powershell.exe,,S4_manual,,Suspicious Svchost Process Access; NetNTLM Downgrade Attack - Registry
+SDWIN-200724174200_0,Covenant Remote WMI Eventing ActiveScriptEventConsumers,T1047,svchost.exe,,child_spawned,,WMI Persistence - Script Event Consumer
+SDWIN-200724174200_0,Covenant Remote WMI Eventing ActiveScriptEventConsumers,T1047,scrcons.exe,svchost.exe,S4_manual,C:\windows\system32\wbem\scrcons.exe -Embedding,WMI Event Consumer Created Named Pipe; WMI ActiveScriptEventConsumers Activity Via Scrcons.EXE DLL Load; WMI Persistence - Script Event Consumer
+SDWIN-200806015757_0,Covenant Remote File Copy,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806015757_1,Covenant Remote File Copy,T1021.002,grunthttp.exe,,S4_manual,,
+SDWIN-200806035621_0,Covenant SharpWMI Exec,T1047,wmiprvse.exe,svchost.exe,child_spawned,C:\windows\system32\wbem\wmiprvse.exe -secured -Embedding,HackTool - Covenant PowerShell Launcher; WmiPrvSE Spawned A Process
+SDWIN-200806115603_0,Covenant PowerShell Remoting Command,T1021.006,svchost.exe,,child_spawned,,Remote PowerShell Session Host Process (WinRM)
+SDWIN-200806115603_0,Covenant PowerShell Remoting Command,T1021.006,wsmprovhost.exe,svchost.exe,S4_manual,C:\windows\system32\wsmprovhost.exe -Embedding,Suspicious Svchost Process Access; Potentially Suspicious AccessMask Requested From LSASS; Remote PowerShell Session Host Process (WinRM); LSASS Access From Non System Account; Remote LSASS Process Access Through Windows Remote Management; New PowerShell Instance Created; Suspicious WSMAN Provider I
+SDWIN-200904032946_0,Invoke BypassUAC FodHelper,T1548.002,fodhelper.exe,powershell.exe,child_of_malicious,"""C:\windows\system32\fodhelper.exe"" ",
+SDWIN-200914080546_0,Empire Remote WMIC Add User,T1047,wmiprvse.exe,svchost.exe,child_spawned,C:\windows\system32\wbem\wmiprvse.exe -secured -Embedding,New User Created Via Net.EXE; WmiPrvSE Spawned A Process
+SDWIN-200916232559_0,Mimikatz Netlogon Unauthenticated NetrServerAuthenticate2,T1210,cmd.exe,grunthttp.exe,child_of_malicious,"""cmd.exe"" /c C:\Users\pgustavo\Downloads\mimikatz_trunk\x64\mimikatz.exe ""lsadump::zerologon /target:MORDORDC.theshire.local /account:MORDORDC$ /exploit"" exit",Operator Bloopers Cobalt Strike Modules; HackTool - Mimikatz Execution
+SDWIN-200918145959_0,DCOM RegisterXLL,T1021.003,cmd.exe,grunthttp.exe,child_of_malicious,"""cmd.exe"" /c C:\Users\pgustavo\Desktop\MoveExcelXLL.exe 172.18.39.6 C:\\programdata\calc.xll ",
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,csc.exe,powershell.exe,child_of_malicious,"""C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe"" /noconfig /fullpaths @""C:\Users\pgustavo\AppData\Local\Temp\swetvsln\swetvsln.cmdline""",Dynamic .NET Compilation Via Csc.EXE
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,cvtres.exe,csc.exe,child_of_malicious,"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\cvtres.exe /NOLOGO /READONLY /MACHINE:IX86 ""/OUT:C:\Users\pgustavo\AppData\Local\Temp\RES4CA4.tmp"" ""c:\Users\pgustavo\AppData\Local\Temp\swetvsln\CSCB57CBDD97A63426FA3A46968EC8A762.TMP""",
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,csc.exe,powershell.exe,child_of_malicious,"""C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe"" /noconfig /fullpaths @""C:\Users\pgustavo\AppData\Local\Temp\avdbqyi5\avdbqyi5.cmdline""",Dynamic .NET Compilation Via Csc.EXE
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,cvtres.exe,csc.exe,child_of_malicious,"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\cvtres.exe /NOLOGO /READONLY /MACHINE:IX86 ""/OUT:C:\Users\pgustavo\AppData\Local\Temp\RES4D50.tmp"" ""c:\Users\pgustavo\AppData\Local\Temp\avdbqyi5\CSC53475E54696744FB91A0DFE26EC4E97.TMP""",
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,csc.exe,powershell.exe,child_of_malicious,"""C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe"" /noconfig /fullpaths @""C:\Users\pgustavo\AppData\Local\Temp\tbj1ab1i\tbj1ab1i.cmdline""",Dynamic .NET Compilation Via Csc.EXE
+SDWIN-200922042230_0,Empire Powerdump Extract Hashes,T1003.002,cvtres.exe,csc.exe,child_of_malicious,"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\cvtres.exe /NOLOGO /READONLY /MACHINE:IX86 ""/OUT:C:\Users\pgustavo\AppData\Local\Temp\RES4E3A.tmp"" ""c:\Users\pgustavo\AppData\Local\Temp\tbj1ab1i\CSC176E7C2999C24E898E3F62FDA0FD3AC2.TMP""",
+SDWIN-201019033054_0,Psexec Reg LSA Secrets Dump,T1003.004,conhost.exe,reg.exe,child_of_malicious,\??\C:\windows\system32\conhost.exe 0xffffffff -ForceV1,
+SDWIN-201020013208_0,UI Prompt For Credentials Function,T1056.002,powershell.exe,,S4_manual,,
+SDWIN-201102041306_0,PowerShell HTTP Listener,T1059.001,powershell.exe,,S4_manual,,
+SDWIN-201219070027_0,Remote Scheduled Task Creation,T1053.005,powershell.exe,,child_spawned,,
+SDWIN-210314014019_0,Exchange ProxyLogon SSRF RCE Vuln POC,T1505.003,cmd.exe,,child_spawned,,
+SDWIN-210314014019_0,Exchange ProxyLogon SSRF RCE Vuln POC,T1505.003,whoami.exe,cmd.exe,child_of_malicious,whoami,Local Accounts Discovery; Whoami.EXE Execution From Privileged Process
+SDWIN-210314014019_0,Exchange ProxyLogon SSRF RCE Vuln POC,T1505.003,whoami.exe,cmd.exe,child_of_malicious,whoami,Local Accounts Discovery; Whoami.EXE Execution From Privileged Process
+SDWIN-220705170038_0,Modifying Security Event Log File Path via Modification of Log Configuration,T1562.002,,,child_spawned,,Suspicious Eventlog Clearing or Configuration Change Activity

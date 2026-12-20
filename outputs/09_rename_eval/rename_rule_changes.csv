@@ -1,0 +1,232 @@
+variant,change,title,level,n_windows
+renamed,fires only after renaming,Potential Defense Evasion Via Rename Of Highly Relevant Binaries,high,70
+renamed,fires only after renaming,Potential Defense Evasion Via Binary Rename,medium,69
+renamed,fires only after renaming,Usage of Renamed Sysinternals Tools - RegistrySet,high,1
+renamed,fires only after renaming,Whoami.EXE Execution Anomaly,medium,39
+renamed,fires only after renaming,Renamed Whoami Execution,critical,39
+renamed,fires only after renaming,Suspicious Execution Of Renamed Sysinternals Tools - Registry,high,1
+renamed,fires only after renaming,Renamed Schtasks Execution,high,6
+renamed,no longer fires,Suspicious MSHTA Child Process,high,4
+renamed,no longer fires,WMIC Loading Scripting Libraries,medium,2
+renamed,no longer fires,Suspicious Service Path Modification,high,2
+renamed,no longer fires,Legitimate Application Writing Files In Uncommon Location,high,3
+renamed,no longer fires,HackTool - Dumpert Process Dumper Execution,critical,2
+renamed,no longer fires,Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium,2
+renamed,no longer fires,Potential Persistence Attempt Via Existing Service Tampering,medium,3
+renamed,no longer fires,Windows Shell/Scripting Processes Spawning Suspicious Programs,high,6
+renamed,no longer fires,HTML Help HH.EXE Suspicious Child Process,high,2
+renamed,no longer fires,Esentutl Volume Shadow Copy Service Keys,high,1
+renamed,no longer fires,Potentially Suspicious Child Process Of Regsvr32,high,2
+renamed,no longer fires,Registry Tampering by Potentially Suspicious Processes,medium,3
+renamed,no longer fires,Bypass UAC via Fodhelper.exe,high,2
+renamed,no longer fires,Suspicious Process By Web Server Process,high,3
+renamed,no longer fires,Schtasks Creation Or Modification With SYSTEM Privileges,high,4
+renamed,no longer fires,Scheduled Task Creation Via Schtasks.EXE,low,6
+renamed,no longer fires,Suspicious PowerShell Invocation From Script Engines,medium,2
+renamed,no longer fires,LSASS Memory Access by Tool With Dump Keyword In Name,high,1
+renamed,no longer fires,DLL Execution Via Register-cimprovider.exe,medium,2
+renamed,no longer fires,Lsass Memory Dump via Comsvcs DLL,high,1
+renamed,no longer fires,Scripting/CommandLine Process Spawned Regsvr32,medium,2
+renamed,no longer fires,Unsigned DLL Loaded by Windows Utility,medium,2
+renamed,no longer fires,Network Connection Initiated By Regsvr32.EXE,medium,1
+renamed,no longer fires,Suspicious Process Parents,high,2
+renamed,no longer fires,Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium,2
+renamed,no longer fires,Suspicious Execution of InstallUtil Without Log,medium,2
+renamed,no longer fires,HackTool - Generic Process Access,high,2
+renamed,no longer fires,Detected Windows Software Discovery,medium,2
+renamed,no longer fires,Suspicious Command Patterns In Scheduled Task Creation,high,6
+renamed,no longer fires,Suspicious Execution of Powershell with Base64,medium,23
+renamed,fewer malicious windows hit (4 -> 0),Suspicious MSHTA Child Process,high,4
+renamed,fewer malicious windows hit (2 -> 0),WMIC Loading Scripting Libraries,medium,2
+renamed,fewer malicious windows hit (2 -> 0),Suspicious Service Path Modification,high,2
+renamed,fewer malicious windows hit (3 -> 0),Legitimate Application Writing Files In Uncommon Location,high,3
+renamed,fewer malicious windows hit (2 -> 0),HackTool - Dumpert Process Dumper Execution,critical,2
+renamed,fewer malicious windows hit (2 -> 0),Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium,2
+renamed,fewer malicious windows hit (3 -> 0),Potential Persistence Attempt Via Existing Service Tampering,medium,3
+renamed,fewer malicious windows hit (6 -> 0),Windows Shell/Scripting Processes Spawning Suspicious Programs,high,6
+renamed,fewer malicious windows hit (42 -> 39),Local Accounts Discovery,low,3
+renamed,fewer malicious windows hit (2 -> 0),HTML Help HH.EXE Suspicious Child Process,high,2
+renamed,fewer malicious windows hit (1 -> 0),Esentutl Volume Shadow Copy Service Keys,high,1
+renamed,fewer malicious windows hit (2 -> 0),Suspicious Processes Spawned by WinRM,high,2
+renamed,fewer malicious windows hit (2 -> 0),Potentially Suspicious Child Process Of Regsvr32,high,2
+renamed,fewer malicious windows hit (5 -> 3),Potential Binary Or Script Dropper Via PowerShell,medium,2
+renamed,fewer malicious windows hit (6 -> 2),Suspicious PowerShell Parent Process,high,4
+renamed,fewer malicious windows hit (3 -> 0),Registry Tampering by Potentially Suspicious Processes,medium,3
+renamed,fewer malicious windows hit (2 -> 0),Bypass UAC via Fodhelper.exe,high,2
+renamed,fewer malicious windows hit (3 -> 0),Suspicious Process By Web Server Process,high,3
+renamed,fewer malicious windows hit (4 -> 0),Schtasks Creation Or Modification With SYSTEM Privileges,high,4
+renamed,fewer malicious windows hit (6 -> 0),Scheduled Task Creation Via Schtasks.EXE,low,6
+renamed,fewer malicious windows hit (2 -> 0),Suspicious PowerShell Invocation From Script Engines,medium,2
+renamed,fewer malicious windows hit (1 -> 0),LSASS Memory Access by Tool With Dump Keyword In Name,high,1
+renamed,fewer malicious windows hit (4 -> 2),Remote Thread Creation In Uncommon Target Image,medium,2
+renamed,fewer malicious windows hit (11 -> 1),Uncommon Process Access Rights For Target Image,low,10
+renamed,fewer malicious windows hit (2 -> 0),DLL Execution Via Register-cimprovider.exe,medium,2
+renamed,fewer malicious windows hit (1 -> 0),Lsass Memory Dump via Comsvcs DLL,high,1
+renamed,fewer malicious windows hit (2 -> 0),Scripting/CommandLine Process Spawned Regsvr32,medium,2
+renamed,fewer malicious windows hit (2 -> 0),Unsigned DLL Loaded by Windows Utility,medium,2
+renamed,fewer malicious windows hit (5 -> 3),HackTool - Covenant PowerShell Launcher,high,2
+renamed,fewer malicious windows hit (1 -> 0),Network Connection Initiated By Regsvr32.EXE,medium,1
+renamed,fewer malicious windows hit (2 -> 0),Suspicious Process Parents,high,2
+renamed,fewer malicious windows hit (2 -> 0),Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium,2
+renamed,fewer malicious windows hit (2 -> 0),Suspicious Execution of InstallUtil Without Log,medium,2
+renamed,fewer malicious windows hit (2 -> 0),HackTool - Generic Process Access,high,2
+renamed,fewer malicious windows hit (5 -> 1),Dynamic .NET Compilation Via Csc.EXE,medium,4
+renamed,fewer malicious windows hit (2 -> 0),Detected Windows Software Discovery,medium,2
+renamed,fewer malicious windows hit (2 -> 0),Network Connection Initiated Via Notepad.EXE,high,2
+renamed,fewer malicious windows hit (6 -> 0),Suspicious Command Patterns In Scheduled Task Creation,high,6
+renamed,fewer malicious windows hit (23 -> 0),Suspicious Execution of Powershell with Base64,medium,23
+renamed_pe,fires only after renaming,Potential Defense Evasion Via Rename Of Highly Relevant Binaries,high,33
+renamed_pe,fires only after renaming,Usage of Renamed Sysinternals Tools - RegistrySet,high,1
+renamed_pe,fires only after renaming,Suspicious Execution Of Renamed Sysinternals Tools - Registry,high,1
+renamed_pe,fires only after renaming,Renamed Schtasks Execution,high,6
+renamed_pe,no longer fires,Suspicious MSHTA Child Process,high,4
+renamed_pe,no longer fires,WMIC Loading Scripting Libraries,medium,2
+renamed_pe,no longer fires,Audit Policy Tampering Via Auditpol,high,7
+renamed_pe,no longer fires,Script Interpreter Execution From Suspicious Folder,high,2
+renamed_pe,no longer fires,Suspicious Service Path Modification,high,2
+renamed_pe,no longer fires,Security Event Logging Disabled via MiniNt Registry Key - Process,high,2
+renamed_pe,no longer fires,Firewall Rule Deleted Via Netsh.EXE,medium,2
+renamed_pe,no longer fires,Legitimate Application Writing Files In Uncommon Location,high,3
+renamed_pe,no longer fires,Potential Process Reconnaissance via Wmic.EXE,medium,2
+renamed_pe,no longer fires,HackTool - Dumpert Process Dumper Execution,critical,2
+renamed_pe,no longer fires,Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium,2
+renamed_pe,no longer fires,Potentially Suspicious Regsvr32 HTTP IP Pattern,high,2
+renamed_pe,no longer fires,File Download Via Bitsadmin To A Suspicious Target Folder,high,2
+renamed_pe,no longer fires,Potential Persistence Attempt Via Existing Service Tampering,medium,3
+renamed_pe,no longer fires,Windows Shell/Scripting Processes Spawning Suspicious Programs,high,6
+renamed_pe,no longer fires,Operator Bloopers Cobalt Strike Modules,high,2
+renamed_pe,no longer fires,Process Creation Attempt via Wmic.EXE,medium,2
+renamed_pe,no longer fires,HTML Help HH.EXE Suspicious Child Process,high,2
+renamed_pe,no longer fires,Esentutl Volume Shadow Copy Service Keys,high,1
+renamed_pe,no longer fires,File With Suspicious Extension Downloaded Via Bitsadmin,high,2
+renamed_pe,no longer fires,Process Memory Dump Via Comsvcs.DLL,high,2
+renamed_pe,no longer fires,Suspicious JavaScript Execution Via Mshta.EXE,high,2
+renamed_pe,no longer fires,HH.EXE Execution,low,2
+renamed_pe,no longer fires,Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium,4
+renamed_pe,no longer fires,Potentially Suspicious Child Process Of Regsvr32,high,2
+renamed_pe,no longer fires,Psexec Execution,medium,2
+renamed_pe,no longer fires,WMIC Remote Command Execution,medium,4
+renamed_pe,no longer fires,Whoami.EXE Execution From Privileged Process,high,10
+renamed_pe,no longer fires,Suspicious Schtasks Schedule Type With High Privileges,medium,4
+renamed_pe,no longer fires,Registry Tampering by Potentially Suspicious Processes,medium,3
+renamed_pe,no longer fires,Bypass UAC via Fodhelper.exe,high,2
+renamed_pe,no longer fires,Stop Windows Service Via Sc.EXE,low,2
+renamed_pe,no longer fires,Suspicious Process By Web Server Process,high,3
+renamed_pe,no longer fires,Suspicious Download From File-Sharing Website Via Bitsadmin,high,2
+renamed_pe,no longer fires,Potentially Suspicious Regsvr32 HTTP/FTP Pattern,medium,2
+renamed_pe,no longer fires,Schtasks Creation Or Modification With SYSTEM Privileges,high,4
+renamed_pe,no longer fires,Potential Remote SquiblyTwo Technique Execution,high,2
+renamed_pe,no longer fires,Scheduled Task Creation Via Schtasks.EXE,low,6
+renamed_pe,no longer fires,Suspicious PowerShell Invocation From Script Engines,medium,2
+renamed_pe,no longer fires,LSASS Memory Access by Tool With Dump Keyword In Name,high,1
+renamed_pe,no longer fires,DLL Execution Via Register-cimprovider.exe,medium,2
+renamed_pe,no longer fires,Lsass Memory Dump via Comsvcs DLL,high,1
+renamed_pe,no longer fires,Suspicious Usage Of Active Directory Diagnostic Tool (ntdsutil.exe),medium,2
+renamed_pe,no longer fires,Scripting/CommandLine Process Spawned Regsvr32,medium,2
+renamed_pe,no longer fires,Proxy Execution Via Wuauclt.EXE,high,2
+renamed_pe,no longer fires,Shadow Copies Creation Using Operating Systems Utilities,medium,2
+renamed_pe,no longer fires,HackTool - SharpView Execution,high,2
+renamed_pe,no longer fires,Unsigned DLL Loaded by Windows Utility,medium,2
+renamed_pe,no longer fires,Remotely Hosted HTA File Executed Via Mshta.EXE,high,2
+renamed_pe,no longer fires,Group Membership Reconnaissance Via Whoami.EXE,medium,3
+renamed_pe,no longer fires,Network Connection Initiated By Regsvr32.EXE,medium,1
+renamed_pe,no longer fires,Net WebClient Casing Anomalies,high,20
+renamed_pe,no longer fires,Suspicious Process Parents,high,2
+renamed_pe,no longer fires,Suspicious Eventlog Clearing or Configuration Change Activity,high,2
+renamed_pe,no longer fires,MSHTA Execution with Suspicious File Extensions,high,2
+renamed_pe,no longer fires,New User Created Via Net.EXE,medium,3
+renamed_pe,no longer fires,New Firewall Rule Added Via Netsh.EXE,medium,5
+renamed_pe,no longer fires,Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium,2
+renamed_pe,no longer fires,Suspicious Execution of InstallUtil Without Log,medium,2
+renamed_pe,no longer fires,File Download Via Bitsadmin,medium,2
+renamed_pe,no longer fires,HackTool - Generic Process Access,high,2
+renamed_pe,no longer fires,Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium,6
+renamed_pe,no longer fires,Detected Windows Software Discovery,medium,2
+renamed_pe,no longer fires,Renamed Mavinject.EXE Execution,high,2
+renamed_pe,no longer fires,Bypass UAC via CMSTP,high,2
+renamed_pe,no longer fires,Copying Sensitive Files with Credential Data,high,2
+renamed_pe,no longer fires,Suspicious Command Patterns In Scheduled Task Creation,high,6
+renamed_pe,no longer fires,Suspicious Execution of Powershell with Base64,medium,23
+renamed_pe,no longer fires,Dumping of Sensitive Hives Via Reg.EXE,high,6
+renamed_pe,no longer fires,HackTool - PurpleSharp Execution,critical,4
+renamed_pe,fewer malicious windows hit (4 -> 0),Suspicious MSHTA Child Process,high,4
+renamed_pe,fewer malicious windows hit (2 -> 0),WMIC Loading Scripting Libraries,medium,2
+renamed_pe,fewer malicious windows hit (7 -> 0),Audit Policy Tampering Via Auditpol,high,7
+renamed_pe,fewer malicious windows hit (2 -> 0),Script Interpreter Execution From Suspicious Folder,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Service Path Modification,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Security Event Logging Disabled via MiniNt Registry Key - Process,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Firewall Rule Deleted Via Netsh.EXE,medium,2
+renamed_pe,fewer malicious windows hit (3 -> 0),Legitimate Application Writing Files In Uncommon Location,high,3
+renamed_pe,fewer malicious windows hit (2 -> 0),Potential Process Reconnaissance via Wmic.EXE,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),HackTool - Dumpert Process Dumper Execution,critical,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Invocation of Active Directory Diagnostic Tool (ntdsutil.exe),medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Potentially Suspicious Regsvr32 HTTP IP Pattern,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),File Download Via Bitsadmin To A Suspicious Target Folder,high,2
+renamed_pe,fewer malicious windows hit (3 -> 0),Potential Persistence Attempt Via Existing Service Tampering,medium,3
+renamed_pe,fewer malicious windows hit (6 -> 0),Windows Shell/Scripting Processes Spawning Suspicious Programs,high,6
+renamed_pe,fewer malicious windows hit (2 -> 0),Operator Bloopers Cobalt Strike Modules,high,2
+renamed_pe,fewer malicious windows hit (42 -> 0),Local Accounts Discovery,low,42
+renamed_pe,fewer malicious windows hit (2 -> 0),Process Creation Attempt via Wmic.EXE,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),HTML Help HH.EXE Suspicious Child Process,high,2
+renamed_pe,fewer malicious windows hit (1 -> 0),Esentutl Volume Shadow Copy Service Keys,high,1
+renamed_pe,fewer malicious windows hit (2 -> 0),File With Suspicious Extension Downloaded Via Bitsadmin,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Processes Spawned by WinRM,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Process Memory Dump Via Comsvcs.DLL,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious JavaScript Execution Via Mshta.EXE,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),HH.EXE Execution,low,2
+renamed_pe,fewer malicious windows hit (4 -> 0),Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell,medium,4
+renamed_pe,fewer malicious windows hit (2 -> 0),Potentially Suspicious Child Process Of Regsvr32,high,2
+renamed_pe,fewer malicious windows hit (5 -> 3),Potential Binary Or Script Dropper Via PowerShell,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Psexec Execution,medium,2
+renamed_pe,fewer malicious windows hit (6 -> 2),Suspicious PowerShell Parent Process,high,4
+renamed_pe,fewer malicious windows hit (4 -> 0),WMIC Remote Command Execution,medium,4
+renamed_pe,fewer malicious windows hit (10 -> 0),Whoami.EXE Execution From Privileged Process,high,10
+renamed_pe,fewer malicious windows hit (4 -> 0),Suspicious Schtasks Schedule Type With High Privileges,medium,4
+renamed_pe,fewer malicious windows hit (3 -> 0),Registry Tampering by Potentially Suspicious Processes,medium,3
+renamed_pe,fewer malicious windows hit (2 -> 0),Bypass UAC via Fodhelper.exe,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Stop Windows Service Via Sc.EXE,low,2
+renamed_pe,fewer malicious windows hit (3 -> 0),Suspicious Process By Web Server Process,high,3
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Download From File-Sharing Website Via Bitsadmin,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Potentially Suspicious Regsvr32 HTTP/FTP Pattern,medium,2
+renamed_pe,fewer malicious windows hit (4 -> 0),Schtasks Creation Or Modification With SYSTEM Privileges,high,4
+renamed_pe,fewer malicious windows hit (2 -> 0),Potential Remote SquiblyTwo Technique Execution,high,2
+renamed_pe,fewer malicious windows hit (6 -> 0),Scheduled Task Creation Via Schtasks.EXE,low,6
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious PowerShell Invocation From Script Engines,medium,2
+renamed_pe,fewer malicious windows hit (1 -> 0),LSASS Memory Access by Tool With Dump Keyword In Name,high,1
+renamed_pe,fewer malicious windows hit (4 -> 2),Remote Thread Creation In Uncommon Target Image,medium,2
+renamed_pe,fewer malicious windows hit (11 -> 1),Uncommon Process Access Rights For Target Image,low,10
+renamed_pe,fewer malicious windows hit (2 -> 0),DLL Execution Via Register-cimprovider.exe,medium,2
+renamed_pe,fewer malicious windows hit (1 -> 0),Lsass Memory Dump via Comsvcs DLL,high,1
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Usage Of Active Directory Diagnostic Tool (ntdsutil.exe),medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Scripting/CommandLine Process Spawned Regsvr32,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Proxy Execution Via Wuauclt.EXE,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Shadow Copies Creation Using Operating Systems Utilities,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),HackTool - SharpView Execution,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Unsigned DLL Loaded by Windows Utility,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Remotely Hosted HTA File Executed Via Mshta.EXE,high,2
+renamed_pe,fewer malicious windows hit (3 -> 0),Group Membership Reconnaissance Via Whoami.EXE,medium,3
+renamed_pe,fewer malicious windows hit (5 -> 3),HackTool - Covenant PowerShell Launcher,high,2
+renamed_pe,fewer malicious windows hit (1 -> 0),Network Connection Initiated By Regsvr32.EXE,medium,1
+renamed_pe,fewer malicious windows hit (20 -> 0),Net WebClient Casing Anomalies,high,20
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Process Parents,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Eventlog Clearing or Configuration Change Activity,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),MSHTA Execution with Suspicious File Extensions,high,2
+renamed_pe,fewer malicious windows hit (3 -> 0),New User Created Via Net.EXE,medium,3
+renamed_pe,fewer malicious windows hit (5 -> 0),New Firewall Rule Added Via Netsh.EXE,medium,5
+renamed_pe,fewer malicious windows hit (2 -> 0),Potential Dropper Script Execution Via WScript/CScript/MSHTA,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Suspicious Execution of InstallUtil Without Log,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),File Download Via Bitsadmin,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),HackTool - Generic Process Access,high,2
+renamed_pe,fewer malicious windows hit (3 -> 1),Abused Debug Privilege by Arbitrary Parent Processes,high,2
+renamed_pe,fewer malicious windows hit (6 -> 0),Suspicious Group And Account Reconnaissance Activity Using Net.EXE,medium,6
+renamed_pe,fewer malicious windows hit (5 -> 1),Dynamic .NET Compilation Via Csc.EXE,medium,4
+renamed_pe,fewer malicious windows hit (2 -> 0),Detected Windows Software Discovery,medium,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Renamed Mavinject.EXE Execution,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Bypass UAC via CMSTP,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Copying Sensitive Files with Credential Data,high,2
+renamed_pe,fewer malicious windows hit (2 -> 0),Network Connection Initiated Via Notepad.EXE,high,2
+renamed_pe,fewer malicious windows hit (6 -> 0),Suspicious Command Patterns In Scheduled Task Creation,high,6
+renamed_pe,fewer malicious windows hit (31 -> 0),Non Interactive PowerShell Process Spawned,low,31
+renamed_pe,fewer malicious windows hit (23 -> 0),Suspicious Execution of Powershell with Base64,medium,23
+renamed_pe,fewer malicious windows hit (6 -> 0),Dumping of Sensitive Hives Via Reg.EXE,high,6
+renamed_pe,fewer malicious windows hit (4 -> 0),HackTool - PurpleSharp Execution,critical,4

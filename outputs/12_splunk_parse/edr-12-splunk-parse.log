@@ -1,0 +1,175 @@
+[{"stream_name":"stdout","time":3.701425853,"data":"$ cd /tmp \u0026\u0026 rm -rf art \u0026\u0026 git clone -q --filter=blob:none --no-checkout https://github.com/redcanaryco/atomic-red-team.git art\n"}
+,{"stream_name":"stdout","time":5.308148572,"data":"$ cd /tmp/art \u0026\u0026 git sparse-checkout set --no-cone 'atomics/*/*.yaml' \u0026\u0026 git checkout -q master\n"}
+,{"stream_name":"stdout","time":6.648798788,"data":"$ cd /tmp/art \u0026\u0026 git rev-parse HEAD\n"}
+,{"stream_name":"stdout","time":6.655012691,"data":"atomic-red-team commit: a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6\n"}
+,{"stream_name":"stdout","time":6.655049681,"data":"$ cd /tmp \u0026\u0026 rm -rf splunk \u0026\u0026 git clone -q --filter=blob:none --no-checkout https://github.com/splunk/attack_data.git splunk\n"}
+,{"stream_name":"stdout","time":7.683693026,"data":"$ cd /tmp/splunk \u0026\u0026 git sparse-checkout set datasets/attack_techniques \u0026\u0026 GIT_LFS_SKIP_SMUDGE=1 git checkout -q 5950536c6392deaf5332da997ce41c48f4ac4e05\n"}
+,{"stream_name":"stdout","time":9.088167525,"data":"candidate files (ART, Windows Sysmon, \u003c 60 MB): 94\n"}
+,{"stream_name":"stdout","time":9.798051883,"data":"datasets/attack_techniques/T1003.001/atomic_red_team/createdump_windows-sysmon.log | events=5 proc_create=5 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":12.139800143,"data":"datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon.log | events=7956 proc_create=417 | KEEP\n"}
+,{"stream_name":"stdout","time":12.184007759,"data":"datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon_creddump.log | events=32 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":12.187669965,"data":"datasets/attack_techniques/T1003.002/atomic_red_team/windows-sysmon.log | events=7010 proc_create=345 | KEEP\n"}
+,{"stream_name":"stdout","time":14.304876062,"data":"datasets/attack_techniques/T1003.003/atomic_red_team/windows-sysmon.log | events=7010 proc_create=353 | KEEP\n"}
+,{"stream_name":"stdout","time":27.331030753,"data":"datasets/attack_techniques/T1018/atomic_red_team/windows-sysmon.log | events=28784 proc_create=1624 | KEEP\n"}
+,{"stream_name":"stdout","time":27.437095511,"data":"datasets/attack_techniques/T1021.002/atomic_red_team/smbexec_windows-sysmon.log | events=3 proc_create=2 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":27.437129533,"data":"datasets/attack_techniques/T1021.002/atomic_red_team/windows-sysmon.log | events=8 proc_create=8 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":27.437231076,"data":"datasets/attack_techniques/T1021.002/atomic_red_team/wmiexec_windows-sysmon.log | events=10 proc_create=9 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":27.450657655,"data":"datasets/attack_techniques/T1027/atomic_red_team/windows-sysmon.log | events=6230 proc_create=329 | KEEP\n"}
+,{"stream_name":"stdout","time":27.536633029,"data":"datasets/attack_techniques/T1033/atomic_red_team/windows-sysmon.log | events=6606 proc_create=362 | KEEP\n"}
+,{"stream_name":"stdout","time":27.607031181,"data":"datasets/attack_techniques/T1036.003/atomic_red_team/windows-sysmon.log | events=6947 proc_create=381 | KEEP\n"}
+,{"stream_name":"stdout","time":27.651924141,"data":"datasets/attack_techniques/T1047/atomic_red_team/windows-sysmon.log | events=6571 proc_create=348 | KEEP\n"}
+,{"stream_name":"stdout","time":27.776226862,"data":"datasets/attack_techniques/T1053.005/atomic_red_team/windows-sysmon.log | events=6276 proc_create=344 | KEEP\n"}
+,{"stream_name":"stdout","time":27.885374899,"data":"datasets/attack_techniques/T1059.001/atomic_red_team/captcha_windows-sysmon.log | events=1 proc_create=1 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":27.89678764,"data":"datasets/attack_techniques/T1059.001/atomic_red_team/enableat_windows-sysmon.log | events=2 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":31.759882708,"data":"datasets/attack_techniques/T1059.001/atomic_red_team/windows-sysmon.log | events=21908 proc_create=388 | KEEP\n"}
+,{"stream_name":"stdout","time":31.972403962,"data":"datasets/attack_techniques/T1059.003/atomic_red_team/sqlcmd_windows_sysmon.log | events=8 proc_create=8 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":31.980670639,"data":"datasets/attack_techniques/T1070.001/atomic_red_team/windows-sysmon.log | events=6225 proc_create=339 | KEEP\n"}
+,{"stream_name":"stdout","time":32.008276931,"data":"$ cd /tmp/art \u0026\u0026 git log -1 --format=%H -- atomics/T1070.001/T1070.001.yaml\n"}
+,{"stream_name":"stdout","time":32.069111234,"data":"$ cd /tmp/art \u0026\u0026 git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1070.001/T1070.001.yaml\n"}
+,{"stream_name":"stdout","time":32.497527846,"data":"  T1070.001: not at HEAD; using the definition before deletion commit 113f30c97c\n"}
+,{"stream_name":"stdout","time":32.542156465,"data":"datasets/attack_techniques/T1070.005/atomic_red_team/windows-sysmon.log | events=6588 proc_create=342 | KEEP\n"}
+,{"stream_name":"stdout","time":32.650568645,"data":"datasets/attack_techniques/T1070/atomic_red_team/windows-sysmon.log | events=6208 proc_create=331 | KEEP\n"}
+,{"stream_name":"stdout","time":32.797368591,"data":"datasets/attack_techniques/T1082/atomic_red_team/windows-sysmon.log | events=6475 proc_create=357 | KEEP\n"}
+,{"stream_name":"stdout","time":33.055392264,"data":"datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon.log | events=2287 proc_create=61 | KEEP\n"}
+,{"stream_name":"stdout","time":33.462285891,"data":"datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl.log | events=182 proc_create=5 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":33.46803707,"data":"datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl_upload.log | events=338 proc_create=11 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":33.473228427,"data":"datasets/attack_techniques/T1112/atomic_red_team/safemode_windows-sysmon.log | events=31 proc_create=11 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":33.479761193,"data":"datasets/attack_techniques/T1112/atomic_red_team/wdigest_windows-sysmon.log | events=1 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":33.480120117,"data":"datasets/attack_techniques/T1112/atomic_red_team/windows-sysmon-webview.log | events=36 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":33.493820681,"data":"datasets/attack_techniques/T1112/atomic_red_team/windows-sysmon.log | events=6459 proc_create=357 | KEEP\n"}
+,{"stream_name":"stdout","time":33.88052146,"data":"datasets/attack_techniques/T1127/atomic_red_team/windows-sysmon.log | events=14473 proc_create=465 | KEEP\n"}
+,{"stream_name":"stdout","time":33.932373413,"data":"datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon-esxadmins.log | events=4 proc_create=4 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":33.935091525,"data":"datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon.log | events=6386 proc_create=350 | KEEP\n"}
+,{"stream_name":"stdout","time":33.992994484,"data":"datasets/attack_techniques/T1140/atomic_red_team/expand_windows-sysmon.log | events=14 proc_create=14 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.010587981,"data":"datasets/attack_techniques/T1140/atomic_red_team/windows-sysmon.log | events=1763 proc_create=42 | KEEP\n"}
+,{"stream_name":"stdout","time":34.088539679,"data":"datasets/attack_techniques/T1197/atomic_red_team/windows-sysmon.log | events=130 proc_create=130 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.094536904,"data":"datasets/attack_techniques/T1202/atomic_red_team/windows-sysmon.log | events=24 proc_create=8 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.094741138,"data":"datasets/attack_techniques/T1202/atomic_red_team/windows-sysmon_runmru.log | events=30 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.106223188,"data":"datasets/attack_techniques/T1204.002/atomic_red_team/windows-sysmon.log | events=501 proc_create=16 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.112672645,"data":"datasets/attack_techniques/T1216/atomic_red_team/windows-sysmon.log | events=43 proc_create=12 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.113333471,"data":"datasets/attack_techniques/T1218.001/atomic_red_team/hh_decom_windows-sysmon.log | events=6 proc_create=3 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.121924556,"data":"datasets/attack_techniques/T1218.001/atomic_red_team/windows-sysmon.log | events=6858 proc_create=96 | KEEP\n"}
+,{"stream_name":"stdout","time":34.960642078,"data":"datasets/attack_techniques/T1218.002/atomic_red_team/windows-sysmon.log | events=14279 proc_create=163 | KEEP\n"}
+,{"stream_name":"stdout","time":34.969645953,"data":"datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon.log | events=1595 proc_create=10 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.972451872,"data":"datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon_installutil_path.log | events=3 proc_create=3 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":34.972981505,"data":"datasets/attack_techniques/T1218.005/atomic_red_team/mshta_tasks_windows-sysmon.log | events=1 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.513906412,"data":"datasets/attack_techniques/T1218.005/atomic_red_team/windows-sysmon.log | events=17946 proc_create=257 | KEEP\n"}
+,{"stream_name":"stdout","time":43.543027327,"data":"datasets/attack_techniques/T1218.007/atomic_red_team/windows-sysmon.log | events=1760 proc_create=56 | KEEP\n"}
+,{"stream_name":"stdout","time":43.58109417,"data":"datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-regsvr.log | events=3 proc_create=3 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.581676866,"data":"datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-rsp.log | events=4 proc_create=4 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.58364307,"data":"datasets/attack_techniques/T1218.009/atomic_red_team/windows-sysmon.log | events=4454 proc_create=156 | KEEP\n"}
+,{"stream_name":"stdout","time":43.596042093,"data":"datasets/attack_techniques/T1218.010/atomic_red_team/windows-sysmon.log | events=3314 proc_create=106 | KEEP\n"}
+,{"stream_name":"stdout","time":43.613216766,"data":"datasets/attack_techniques/T1218.011/atomic_red_team/ordinal_windows-sysmon.log | events=10 proc_create=10 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.624163923,"data":"datasets/attack_techniques/T1218.011/atomic_red_team/windows-sysmon.log | events=13363 proc_create=491 | KEEP\n"}
+,{"stream_name":"stdout","time":43.656840868,"data":"datasets/attack_techniques/T1218.013/atomic_red_team/windows-sysmon.log | events=4 proc_create=4 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.658089993,"data":"datasets/attack_techniques/T1219/atomic_red_team/windows-sysmon.log | events=15 proc_create=15 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.661293421,"data":"datasets/attack_techniques/T1220/atomic_red_team/windows-sysmon.log | events=7870 proc_create=91 | KEEP\n"}
+,{"stream_name":"stdout","time":43.682353879,"data":"datasets/attack_techniques/T1222.001/atomic_red_team/windows-sysmon.log | events=6868 proc_create=385 | KEEP\n"}
+,{"stream_name":"stdout","time":43.70344532,"data":"datasets/attack_techniques/T1482/atomic_red_team/windows-sysmon.log | events=514 proc_create=36 | KEEP\n"}
+,{"stream_name":"stdout","time":43.726387906,"data":"datasets/attack_techniques/T1485/atomic_red_team/windows-sysmon.log | events=9721 proc_create=320 | KEEP\n"}
+,{"stream_name":"stdout","time":43.740924301,"data":"datasets/attack_techniques/T1490/atomic_red_team/windows-sysmon.log | events=285 proc_create=25 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.744054697,"data":"datasets/attack_techniques/T1531/atomic_red_team/sysmon.log | events=5824 proc_create=244 | KEEP\n"}
+,{"stream_name":"stdout","time":43.794089805,"data":"datasets/attack_techniques/T1543.003/atomic_red_team/remote_service_create_windows-sysmon.log | events=2 proc_create=2 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":43.830383919,"data":"datasets/attack_techniques/T1543.003/atomic_red_team/windows-sysmon.log | events=6216 proc_create=339 | KEEP\n"}
+,{"stream_name":"stdout","time":48.414558453,"data":"datasets/attack_techniques/T1546.003/atomic_red_team/windows-sysmon.log | events=11865 proc_create=407 | KEEP\n"}
+,{"stream_name":"stdout","time":48.497562688,"data":"datasets/attack_techniques/T1546.008/atomic_red_team/windows-sysmon.log | events=1591 proc_create=120 | KEEP\n"}
+,{"stream_name":"stdout","time":48.551456327,"data":"datasets/attack_techniques/T1546.011/atomic_red_team/windows-sysmon.log | events=6324 proc_create=328 | KEEP\n"}
+,{"stream_name":"stdout","time":48.606807259,"data":"datasets/attack_techniques/T1546.012/atomic_red_team/windows-sysmon.log | events=6390 proc_create=351 | KEEP\n"}
+,{"stream_name":"stdout","time":48.648072255,"data":"datasets/attack_techniques/T1546.015/atomic_red_team/windows-sysmon.log | events=4 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":48.653770208,"data":"datasets/attack_techniques/T1547.001/atomic_red_team/bootexecute-windows-sysmon.log | events=20 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":48.66186651,"data":"datasets/attack_techniques/T1547.001/atomic_red_team/windows-sysmon.log | events=6274 proc_create=329 | KEEP\n"}
+,{"stream_name":"stdout","time":48.768224436,"data":"datasets/attack_techniques/T1547.008/atomic_red_team/windows-sysmon.log | events=9 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":48.769723174,"data":"datasets/attack_techniques/T1547.010/atomic_red_team/sysmon.log | events=2849 proc_create=125 | KEEP\n"}
+,{"stream_name":"stdout","time":48.799691723,"data":"datasets/attack_techniques/T1547.010/atomic_red_team/windows-sysmon.log | events=6351 proc_create=336 | KEEP\n"}
+,{"stream_name":"stdout","time":49.887453461,"data":"datasets/attack_techniques/T1548.002/atomic_red_team/windows-sysmon.log | events=6708 proc_create=364 | KEEP\n"}
+,{"stream_name":"stdout","time":53.229836844,"data":"datasets/attack_techniques/T1550.002/atomic_red_team/windows-sysmon.log | events=10000 proc_create=31 | KEEP\n"}
+,{"stream_name":"stdout","time":53.308491174,"data":"datasets/attack_techniques/T1553.004/atomic_red_team/windows-sysmon.log | events=6556 proc_create=342 | KEEP\n"}
+,{"stream_name":"stdout","time":53.431085125,"data":"datasets/attack_techniques/T1556.001/atomic_red_team/iso_windows-sysmon.log | events=10 proc_create=3 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":53.975437553,"data":"datasets/attack_techniques/T1558.003/atomic_red_team/windows-sysmon.log | events=10000 proc_create=502 | KEEP\n"}
+,{"stream_name":"stdout","time":54.027997417,"data":"datasets/attack_techniques/T1558.003/atomic_red_team/windows-sysmon_setspn.log | events=954 proc_create=26 | KEEP\n"}
+,{"stream_name":"stdout","time":54.070899256,"data":"datasets/attack_techniques/T1562.001/atomic_red_team/hvci_windows-sysmon.log | events=17 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":54.388035946,"data":"datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon.log | events=7745 proc_create=298 | KEEP\n"}
+,{"stream_name":"stdout","time":54.388477681,"data":"$ cd /tmp/art \u0026\u0026 git log -1 --format=%H -- atomics/T1562.001/T1562.001.yaml\n"}
+,{"stream_name":"stdout","time":54.445849547,"data":"$ cd /tmp/art \u0026\u0026 git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1562.001/T1562.001.yaml\n"}
+,{"stream_name":"stdout","time":54.851281507,"data":"  T1562.001: not at HEAD; using the definition before deletion commit 113f30c97c\n"}
+,{"stream_name":"stdout","time":55.180426015,"data":"datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon_dism.log | events=810 proc_create=6 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":55.18787121,"data":"datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon_raccine.log | events=2030 proc_create=143 | KEEP\n"}
+,{"stream_name":"stdout","time":55.22525665,"data":"$ cd /tmp/art \u0026\u0026 git log -1 --format=%H -- atomics/T1562.001/T1562.001.yaml\n"}
+,{"stream_name":"stdout","time":55.285136793,"data":"$ cd /tmp/art \u0026\u0026 git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1562.001/T1562.001.yaml\n"}
+,{"stream_name":"stdout","time":55.394049065,"data":"  T1562.001: not at HEAD; using the definition before deletion commit 113f30c97c\n"}
+,{"stream_name":"stdout","time":58.342342793,"data":"datasets/attack_techniques/T1562.004/atomic_red_team/windows-sysmon.log | events=14175 proc_create=633 | KEEP\n"}
+,{"stream_name":"stdout","time":58.342369522,"data":"$ cd /tmp/art \u0026\u0026 git log -1 --format=%H -- atomics/T1562.004/T1562.004.yaml\n"}
+,{"stream_name":"stdout","time":58.354971328,"data":"$ cd /tmp/art \u0026\u0026 git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1562.004/T1562.004.yaml\n"}
+,{"stream_name":"stdout","time":58.641952351,"data":"  T1562.004: not at HEAD; using the definition before deletion commit 113f30c97c\n"}
+,{"stream_name":"stdout","time":58.679395048,"data":"datasets/attack_techniques/T1566.002/atomic_red_team/windows-sysmon.log | events=13 proc_create=8 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":58.682674643,"data":"datasets/attack_techniques/T1569.002/atomic_red_team/windows-sysmon.log | events=8236 proc_create=341 | KEEP\n"}
+,{"stream_name":"stdout","time":58.700086363,"data":"datasets/attack_techniques/T1574.001/atomic_red_team/windows-sysmon.log | events=79 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":58.702699455,"data":"datasets/attack_techniques/T1574.009/atomic_red_team/windows-sysmon.log | events=6259 proc_create=347 | KEEP\n"}
+,{"stream_name":"stdout","time":58.705545211,"data":"datasets/attack_techniques/T1587.002/atomic_red_team/certblob_windows-sysmon.log | events=36 proc_create=3 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":58.707932647,"data":"datasets/attack_techniques/T1588.002/atomic_red_team/windows-sysmon.log | events=6147 proc_create=76 | KEEP\n"}
+,{"stream_name":"stdout","time":58.70795862,"data":"$ cd /tmp/art \u0026\u0026 git log -1 --format=%H -- atomics/T1588.002/T1588.002.yaml\n"}
+,{"stream_name":"stdout","time":58.848237581,"data":"$ cd /tmp/art \u0026\u0026 git show 0686474ce2be076a9a1e3063d36890ce0757000b^:atomics/T1588.002/T1588.002.yaml\n"}
+,{"stream_name":"stdout","time":59.121311859,"data":"  T1588.002: not at HEAD; using the definition before deletion commit 0686474ce2\n"}
+,{"stream_name":"stdout","time":59.125129068,"data":"datasets/attack_techniques/T1649/atomic_red_team/backupdb_certutil_windows-sysmon.log | events=9 proc_create=9 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":59.125187429,"data":"datasets/attack_techniques/T1649/atomic_red_team/certwrite_windows-sysmon.log | events=50 proc_create=0 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":59.125265284,"data":"datasets/attack_techniques/T1649/atomic_red_team/export_certificate_windows-sysmon.log | events=3 proc_create=3 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":59.125274709,"data":"datasets/attack_techniques/T1649/atomic_red_team/export_pfxcertificate_windows-sysmon.log | events=6 proc_create=6 | drop (selection rule)\n"}
+,{"stream_name":"stdout","time":59.126981432,"data":"kept recordings: 50 | metadata groups: 47\n"}
+,{"stream_name":"stdout","time":59.12700987,"data":"techniques taken from history (removed from ART after recording): {'T1070.001': '113f30c97c33e56be6b0d74ccc43e587f4a15387', 'T1562.001': '113f30c97c33e56be6b0d74ccc43e587f4a15387', 'T1562.004': '113f30c97c33e56be6b0d74ccc43e587f4a15387', 'T1588.002': '0686474ce2be076a9a1e3063d36890ce0757000b'}\n"}
+,{"stream_name":"stdout","time":59.127018641,"data":"  EID 1 fields: ['@timestamp', 'Channel', 'CommandLine', 'Company', 'Computer', 'CurrentDirectory', 'Description', 'EventID', 'FileVersion', 'Hashes', 'Image', 'IntegrityLevel', 'LogonGuid', 'LogonId', 'OriginalFileName', 'ParentCommandLine', 'ParentImage', 'ParentProcessGuid', 'ParentProcessId', 'ParentUser', 'ProcessGuid', 'ProcessId', 'Product', 'RuleName', 'TerminalSessionId', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127041737,"data":"  EID 2 fields: ['@timestamp', 'Channel', 'Computer', 'CreationUtcTime', 'EventID', 'Image', 'PreviousCreationUtcTime', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127048745,"data":"  EID 3 fields: ['@timestamp', 'Channel', 'Computer', 'DestinationHostname', 'DestinationIp', 'DestinationIsIpv6', 'DestinationPort', 'DestinationPortName', 'EventID', 'Image', 'Initiated', 'ProcessGuid', 'ProcessId', 'Protocol', 'RuleName', 'SourceHostname', 'SourceIp', 'SourceIsIpv6', 'SourcePort', 'SourcePortName', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127071721,"data":"  EID 4 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'SchemaVersion', 'State', 'UtcTime', 'Version']\n"}
+,{"stream_name":"stdout","time":59.127177586,"data":"  EID 5 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127192312,"data":"  EID 6 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'Hashes', 'ImageLoaded', 'RuleName', 'Signature', 'SignatureStatus', 'Signed', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.12724916,"data":"  EID 7 fields: ['@timestamp', 'Channel', 'Company', 'Computer', 'Description', 'EventID', 'FileVersion', 'Hashes', 'Image', 'ImageLoaded', 'OriginalFileName', 'ProcessGuid', 'ProcessId', 'Product', 'RuleName', 'Signature', 'SignatureStatus', 'Signed', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127260718,"data":"  EID 8 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'NewThreadId', 'RuleName', 'SourceImage', 'SourceProcessGuid', 'SourceProcessId', 'StartAddress', 'StartFunction', 'StartModule', 'TargetImage', 'TargetProcessGuid', 'TargetProcessId', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127266461,"data":"  EID 9 fields: ['@timestamp', 'Channel', 'Computer', 'Device', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127295543,"data":"  EID 10 fields: ['@timestamp', 'CallTrace', 'Channel', 'Computer', 'EventID', 'GrantedAccess', 'RuleName', 'SourceImage', 'SourceProcessGUID', 'SourceProcessId', 'SourceThreadId', 'SourceUser', 'TargetImage', 'TargetProcessGUID', 'TargetProcessId', 'TargetUser', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127335662,"data":"  EID 11 fields: ['@timestamp', 'Channel', 'Computer', 'CreationUtcTime', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.127981915,"data":"  EID 12 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventType', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetObject', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128006116,"data":"  EID 13 fields: ['@timestamp', 'Channel', 'Computer', 'Details', 'EventID', 'EventType', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetObject', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128012067,"data":"  EID 15 fields: ['@timestamp', 'Channel', 'Computer', 'Contents', 'CreationUtcTime', 'EventID', 'Hash', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128016972,"data":"  EID 16 fields: ['@timestamp', 'Channel', 'Computer', 'Configuration', 'ConfigurationFileHash', 'EventID', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128021412,"data":"  EID 17 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventType', 'Image', 'PipeName', 'ProcessGuid', 'ProcessId', 'RuleName', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128026347,"data":"  EID 18 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventType', 'Image', 'PipeName', 'ProcessGuid', 'ProcessId', 'RuleName', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.12803131,"data":"  EID 19 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventNamespace', 'EventType', 'Name', 'Operation', 'Query', 'RuleName', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128035662,"data":"  EID 20 fields: ['@timestamp', 'Channel', 'Computer', 'Destination', 'EventID', 'EventType', 'Name', 'Operation', 'RuleName', 'Type', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128039998,"data":"  EID 21 fields: ['@timestamp', 'Channel', 'Computer', 'Consumer', 'EventID', 'EventType', 'Filter', 'Operation', 'RuleName', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128044309,"data":"  EID 22 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'QueryName', 'QueryResults', 'QueryStatus', 'RuleName', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128048816,"data":"  EID 23 fields: ['@timestamp', 'Archived', 'Channel', 'Computer', 'EventID', 'Hashes', 'Image', 'IsExecutable', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":59.128053309,"data":"  EID 24 fields: ['@timestamp', 'Archived', 'Channel', 'ClientInfo', 'Computer', 'EventID', 'Hashes', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'Session', 'UtcTime']\n"}
+,{"stream_name":"stdout","time":61.700938764,"data":"events: 381603 | bad ts: 0\n"}
+,{"stream_name":"stdout","time":61.71660223,"data":"eid\n"}
+,{"stream_name":"stdout","time":61.716629217,"data":"10    307861\n"}
+,{"stream_name":"stdout","time":61.716654978,"data":"1      15374\n"}
+,{"stream_name":"stdout","time":61.71666016,"data":"23     15269\n"}
+,{"stream_name":"stdout","time":61.716664843,"data":"11     12681\n"}
+,{"stream_name":"stdout","time":61.716669596,"data":"7       9565\n"}
+,{"stream_name":"stdout","time":61.716673907,"data":"12      7141\n"}
+,{"stream_name":"stdout","time":61.716677847,"data":"3       4487\n"}
+,{"stream_name":"stdout","time":61.71668195,"data":"13      4162\n"}
+,{"stream_name":"stdout","time":61.716686185,"data":"22      2980\n"}
+,{"stream_name":"stdout","time":61.716691029,"data":"17       676\n"}
+,{"stream_name":"stdout","time":61.716752352,"data":"18       643\n"}
+,{"stream_name":"stdout","time":61.716761418,"data":"5        262\n"}
+,{"stream_name":"stdout","time":61.716765484,"data":"6        256\n"}
+,{"stream_name":"stdout","time":61.716769264,"data":"15        74\n"}
+,{"stream_name":"stdout","time":61.716773083,"data":"4         64\n"}
+,{"stream_name":"stdout","time":61.716776891,"data":"8         37\n"}
+,{"stream_name":"stdout","time":61.716877863,"data":"16        32\n"}
+,{"stream_name":"stdout","time":61.716882213,"data":"2         25\n"}
+,{"stream_name":"stdout","time":61.71688495,"data":"24         4\n"}
+,{"stream_name":"stdout","time":61.716887512,"data":"19         4\n"}
+,{"stream_name":"stdout","time":61.716890081,"data":"21         3\n"}
+,{"stream_name":"stdout","time":61.716892683,"data":"20         2\n"}
+,{"stream_name":"stdout","time":61.716895415,"data":"9          1\n"}
+,{"stream_name":"stdout","time":61.724897891,"data":"recordings without any ART test text: 0 []\n"}
+,{"stream_name":"stdout","time":67.008261731,"data":"DONE\n"}
+,{"stream_name":"stderr","time":70.6183441,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":70.618391095,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":71.031547807,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":71.031581035,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":73.367386847,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":74.880173039,"data":"[NbConvertApp] Writing 342922 bytes to __results__.html\n"}
+]

@@ -1,0 +1,174 @@
+$ cd /tmp && rm -rf art && git clone -q --filter=blob:none --no-checkout https://github.com/redcanaryco/atomic-red-team.git art
+$ cd /tmp/art && git sparse-checkout set --no-cone 'atomics/*/*.yaml' && git checkout -q master
+$ cd /tmp/art && git rev-parse HEAD
+atomic-red-team commit: a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+$ cd /tmp && rm -rf splunk && git clone -q --filter=blob:none --no-checkout https://github.com/splunk/attack_data.git splunk
+$ cd /tmp/splunk && git sparse-checkout set datasets/attack_techniques && GIT_LFS_SKIP_SMUDGE=1 git checkout -q 5950536c6392deaf5332da997ce41c48f4ac4e05
+candidate files (ART, Windows Sysmon, < 60 MB): 94
+datasets/attack_techniques/T1003.001/atomic_red_team/createdump_windows-sysmon.log | events=5 proc_create=5 | drop (selection rule)
+datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon.log | events=7956 proc_create=417 | KEEP
+datasets/attack_techniques/T1003.001/atomic_red_team/windows-sysmon_creddump.log | events=32 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1003.002/atomic_red_team/windows-sysmon.log | events=7010 proc_create=345 | KEEP
+datasets/attack_techniques/T1003.003/atomic_red_team/windows-sysmon.log | events=7010 proc_create=353 | KEEP
+datasets/attack_techniques/T1018/atomic_red_team/windows-sysmon.log | events=28784 proc_create=1624 | KEEP
+datasets/attack_techniques/T1021.002/atomic_red_team/smbexec_windows-sysmon.log | events=3 proc_create=2 | drop (selection rule)
+datasets/attack_techniques/T1021.002/atomic_red_team/windows-sysmon.log | events=8 proc_create=8 | drop (selection rule)
+datasets/attack_techniques/T1021.002/atomic_red_team/wmiexec_windows-sysmon.log | events=10 proc_create=9 | drop (selection rule)
+datasets/attack_techniques/T1027/atomic_red_team/windows-sysmon.log | events=6230 proc_create=329 | KEEP
+datasets/attack_techniques/T1033/atomic_red_team/windows-sysmon.log | events=6606 proc_create=362 | KEEP
+datasets/attack_techniques/T1036.003/atomic_red_team/windows-sysmon.log | events=6947 proc_create=381 | KEEP
+datasets/attack_techniques/T1047/atomic_red_team/windows-sysmon.log | events=6571 proc_create=348 | KEEP
+datasets/attack_techniques/T1053.005/atomic_red_team/windows-sysmon.log | events=6276 proc_create=344 | KEEP
+datasets/attack_techniques/T1059.001/atomic_red_team/captcha_windows-sysmon.log | events=1 proc_create=1 | drop (selection rule)
+datasets/attack_techniques/T1059.001/atomic_red_team/enableat_windows-sysmon.log | events=2 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1059.001/atomic_red_team/windows-sysmon.log | events=21908 proc_create=388 | KEEP
+datasets/attack_techniques/T1059.003/atomic_red_team/sqlcmd_windows_sysmon.log | events=8 proc_create=8 | drop (selection rule)
+datasets/attack_techniques/T1070.001/atomic_red_team/windows-sysmon.log | events=6225 proc_create=339 | KEEP
+$ cd /tmp/art && git log -1 --format=%H -- atomics/T1070.001/T1070.001.yaml
+$ cd /tmp/art && git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1070.001/T1070.001.yaml
+  T1070.001: not at HEAD; using the definition before deletion commit 113f30c97c
+datasets/attack_techniques/T1070.005/atomic_red_team/windows-sysmon.log | events=6588 proc_create=342 | KEEP
+datasets/attack_techniques/T1070/atomic_red_team/windows-sysmon.log | events=6208 proc_create=331 | KEEP
+datasets/attack_techniques/T1082/atomic_red_team/windows-sysmon.log | events=6475 proc_create=357 | KEEP
+datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon.log | events=2287 proc_create=61 | KEEP
+datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl.log | events=182 proc_create=5 | drop (selection rule)
+datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl_upload.log | events=338 proc_create=11 | drop (selection rule)
+datasets/attack_techniques/T1112/atomic_red_team/safemode_windows-sysmon.log | events=31 proc_create=11 | drop (selection rule)
+datasets/attack_techniques/T1112/atomic_red_team/wdigest_windows-sysmon.log | events=1 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1112/atomic_red_team/windows-sysmon-webview.log | events=36 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1112/atomic_red_team/windows-sysmon.log | events=6459 proc_create=357 | KEEP
+datasets/attack_techniques/T1127/atomic_red_team/windows-sysmon.log | events=14473 proc_create=465 | KEEP
+datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon-esxadmins.log | events=4 proc_create=4 | drop (selection rule)
+datasets/attack_techniques/T1136.001/atomic_red_team/windows-sysmon.log | events=6386 proc_create=350 | KEEP
+datasets/attack_techniques/T1140/atomic_red_team/expand_windows-sysmon.log | events=14 proc_create=14 | drop (selection rule)
+datasets/attack_techniques/T1140/atomic_red_team/windows-sysmon.log | events=1763 proc_create=42 | KEEP
+datasets/attack_techniques/T1197/atomic_red_team/windows-sysmon.log | events=130 proc_create=130 | drop (selection rule)
+datasets/attack_techniques/T1202/atomic_red_team/windows-sysmon.log | events=24 proc_create=8 | drop (selection rule)
+datasets/attack_techniques/T1202/atomic_red_team/windows-sysmon_runmru.log | events=30 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1204.002/atomic_red_team/windows-sysmon.log | events=501 proc_create=16 | drop (selection rule)
+datasets/attack_techniques/T1216/atomic_red_team/windows-sysmon.log | events=43 proc_create=12 | drop (selection rule)
+datasets/attack_techniques/T1218.001/atomic_red_team/hh_decom_windows-sysmon.log | events=6 proc_create=3 | drop (selection rule)
+datasets/attack_techniques/T1218.001/atomic_red_team/windows-sysmon.log | events=6858 proc_create=96 | KEEP
+datasets/attack_techniques/T1218.002/atomic_red_team/windows-sysmon.log | events=14279 proc_create=163 | KEEP
+datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon.log | events=1595 proc_create=10 | drop (selection rule)
+datasets/attack_techniques/T1218.004/atomic_red_team/windows-sysmon_installutil_path.log | events=3 proc_create=3 | drop (selection rule)
+datasets/attack_techniques/T1218.005/atomic_red_team/mshta_tasks_windows-sysmon.log | events=1 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1218.005/atomic_red_team/windows-sysmon.log | events=17946 proc_create=257 | KEEP
+datasets/attack_techniques/T1218.007/atomic_red_team/windows-sysmon.log | events=1760 proc_create=56 | KEEP
+datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-regsvr.log | events=3 proc_create=3 | drop (selection rule)
+datasets/attack_techniques/T1218.008/atomic_red_team/windows-sysmon-odbc-rsp.log | events=4 proc_create=4 | drop (selection rule)
+datasets/attack_techniques/T1218.009/atomic_red_team/windows-sysmon.log | events=4454 proc_create=156 | KEEP
+datasets/attack_techniques/T1218.010/atomic_red_team/windows-sysmon.log | events=3314 proc_create=106 | KEEP
+datasets/attack_techniques/T1218.011/atomic_red_team/ordinal_windows-sysmon.log | events=10 proc_create=10 | drop (selection rule)
+datasets/attack_techniques/T1218.011/atomic_red_team/windows-sysmon.log | events=13363 proc_create=491 | KEEP
+datasets/attack_techniques/T1218.013/atomic_red_team/windows-sysmon.log | events=4 proc_create=4 | drop (selection rule)
+datasets/attack_techniques/T1219/atomic_red_team/windows-sysmon.log | events=15 proc_create=15 | drop (selection rule)
+datasets/attack_techniques/T1220/atomic_red_team/windows-sysmon.log | events=7870 proc_create=91 | KEEP
+datasets/attack_techniques/T1222.001/atomic_red_team/windows-sysmon.log | events=6868 proc_create=385 | KEEP
+datasets/attack_techniques/T1482/atomic_red_team/windows-sysmon.log | events=514 proc_create=36 | KEEP
+datasets/attack_techniques/T1485/atomic_red_team/windows-sysmon.log | events=9721 proc_create=320 | KEEP
+datasets/attack_techniques/T1490/atomic_red_team/windows-sysmon.log | events=285 proc_create=25 | drop (selection rule)
+datasets/attack_techniques/T1531/atomic_red_team/sysmon.log | events=5824 proc_create=244 | KEEP
+datasets/attack_techniques/T1543.003/atomic_red_team/remote_service_create_windows-sysmon.log | events=2 proc_create=2 | drop (selection rule)
+datasets/attack_techniques/T1543.003/atomic_red_team/windows-sysmon.log | events=6216 proc_create=339 | KEEP
+datasets/attack_techniques/T1546.003/atomic_red_team/windows-sysmon.log | events=11865 proc_create=407 | KEEP
+datasets/attack_techniques/T1546.008/atomic_red_team/windows-sysmon.log | events=1591 proc_create=120 | KEEP
+datasets/attack_techniques/T1546.011/atomic_red_team/windows-sysmon.log | events=6324 proc_create=328 | KEEP
+datasets/attack_techniques/T1546.012/atomic_red_team/windows-sysmon.log | events=6390 proc_create=351 | KEEP
+datasets/attack_techniques/T1546.015/atomic_red_team/windows-sysmon.log | events=4 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1547.001/atomic_red_team/bootexecute-windows-sysmon.log | events=20 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1547.001/atomic_red_team/windows-sysmon.log | events=6274 proc_create=329 | KEEP
+datasets/attack_techniques/T1547.008/atomic_red_team/windows-sysmon.log | events=9 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1547.010/atomic_red_team/sysmon.log | events=2849 proc_create=125 | KEEP
+datasets/attack_techniques/T1547.010/atomic_red_team/windows-sysmon.log | events=6351 proc_create=336 | KEEP
+datasets/attack_techniques/T1548.002/atomic_red_team/windows-sysmon.log | events=6708 proc_create=364 | KEEP
+datasets/attack_techniques/T1550.002/atomic_red_team/windows-sysmon.log | events=10000 proc_create=31 | KEEP
+datasets/attack_techniques/T1553.004/atomic_red_team/windows-sysmon.log | events=6556 proc_create=342 | KEEP
+datasets/attack_techniques/T1556.001/atomic_red_team/iso_windows-sysmon.log | events=10 proc_create=3 | drop (selection rule)
+datasets/attack_techniques/T1558.003/atomic_red_team/windows-sysmon.log | events=10000 proc_create=502 | KEEP
+datasets/attack_techniques/T1558.003/atomic_red_team/windows-sysmon_setspn.log | events=954 proc_create=26 | KEEP
+datasets/attack_techniques/T1562.001/atomic_red_team/hvci_windows-sysmon.log | events=17 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon.log | events=7745 proc_create=298 | KEEP
+$ cd /tmp/art && git log -1 --format=%H -- atomics/T1562.001/T1562.001.yaml
+$ cd /tmp/art && git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1562.001/T1562.001.yaml
+  T1562.001: not at HEAD; using the definition before deletion commit 113f30c97c
+datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon_dism.log | events=810 proc_create=6 | drop (selection rule)
+datasets/attack_techniques/T1562.001/atomic_red_team/windows-sysmon_raccine.log | events=2030 proc_create=143 | KEEP
+$ cd /tmp/art && git log -1 --format=%H -- atomics/T1562.001/T1562.001.yaml
+$ cd /tmp/art && git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1562.001/T1562.001.yaml
+  T1562.001: not at HEAD; using the definition before deletion commit 113f30c97c
+datasets/attack_techniques/T1562.004/atomic_red_team/windows-sysmon.log | events=14175 proc_create=633 | KEEP
+$ cd /tmp/art && git log -1 --format=%H -- atomics/T1562.004/T1562.004.yaml
+$ cd /tmp/art && git show 113f30c97c33e56be6b0d74ccc43e587f4a15387^:atomics/T1562.004/T1562.004.yaml
+  T1562.004: not at HEAD; using the definition before deletion commit 113f30c97c
+datasets/attack_techniques/T1566.002/atomic_red_team/windows-sysmon.log | events=13 proc_create=8 | drop (selection rule)
+datasets/attack_techniques/T1569.002/atomic_red_team/windows-sysmon.log | events=8236 proc_create=341 | KEEP
+datasets/attack_techniques/T1574.001/atomic_red_team/windows-sysmon.log | events=79 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1574.009/atomic_red_team/windows-sysmon.log | events=6259 proc_create=347 | KEEP
+datasets/attack_techniques/T1587.002/atomic_red_team/certblob_windows-sysmon.log | events=36 proc_create=3 | drop (selection rule)
+datasets/attack_techniques/T1588.002/atomic_red_team/windows-sysmon.log | events=6147 proc_create=76 | KEEP
+$ cd /tmp/art && git log -1 --format=%H -- atomics/T1588.002/T1588.002.yaml
+$ cd /tmp/art && git show 0686474ce2be076a9a1e3063d36890ce0757000b^:atomics/T1588.002/T1588.002.yaml
+  T1588.002: not at HEAD; using the definition before deletion commit 0686474ce2
+datasets/attack_techniques/T1649/atomic_red_team/backupdb_certutil_windows-sysmon.log | events=9 proc_create=9 | drop (selection rule)
+datasets/attack_techniques/T1649/atomic_red_team/certwrite_windows-sysmon.log | events=50 proc_create=0 | drop (selection rule)
+datasets/attack_techniques/T1649/atomic_red_team/export_certificate_windows-sysmon.log | events=3 proc_create=3 | drop (selection rule)
+datasets/attack_techniques/T1649/atomic_red_team/export_pfxcertificate_windows-sysmon.log | events=6 proc_create=6 | drop (selection rule)
+kept recordings: 50 | metadata groups: 47
+techniques taken from history (removed from ART after recording): {'T1070.001': '113f30c97c33e56be6b0d74ccc43e587f4a15387', 'T1562.001': '113f30c97c33e56be6b0d74ccc43e587f4a15387', 'T1562.004': '113f30c97c33e56be6b0d74ccc43e587f4a15387', 'T1588.002': '0686474ce2be076a9a1e3063d36890ce0757000b'}
+  EID 1 fields: ['@timestamp', 'Channel', 'CommandLine', 'Company', 'Computer', 'CurrentDirectory', 'Description', 'EventID', 'FileVersion', 'Hashes', 'Image', 'IntegrityLevel', 'LogonGuid', 'LogonId', 'OriginalFileName', 'ParentCommandLine', 'ParentImage', 'ParentProcessGuid', 'ParentProcessId', 'ParentUser', 'ProcessGuid', 'ProcessId', 'Product', 'RuleName', 'TerminalSessionId', 'User', 'UtcTime']
+  EID 2 fields: ['@timestamp', 'Channel', 'Computer', 'CreationUtcTime', 'EventID', 'Image', 'PreviousCreationUtcTime', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']
+  EID 3 fields: ['@timestamp', 'Channel', 'Computer', 'DestinationHostname', 'DestinationIp', 'DestinationIsIpv6', 'DestinationPort', 'DestinationPortName', 'EventID', 'Image', 'Initiated', 'ProcessGuid', 'ProcessId', 'Protocol', 'RuleName', 'SourceHostname', 'SourceIp', 'SourceIsIpv6', 'SourcePort', 'SourcePortName', 'User', 'UtcTime']
+  EID 4 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'SchemaVersion', 'State', 'UtcTime', 'Version']
+  EID 5 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'User', 'UtcTime']
+  EID 6 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'Hashes', 'ImageLoaded', 'RuleName', 'Signature', 'SignatureStatus', 'Signed', 'UtcTime']
+  EID 7 fields: ['@timestamp', 'Channel', 'Company', 'Computer', 'Description', 'EventID', 'FileVersion', 'Hashes', 'Image', 'ImageLoaded', 'OriginalFileName', 'ProcessGuid', 'ProcessId', 'Product', 'RuleName', 'Signature', 'SignatureStatus', 'Signed', 'User', 'UtcTime']
+  EID 8 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'NewThreadId', 'RuleName', 'SourceImage', 'SourceProcessGuid', 'SourceProcessId', 'StartAddress', 'StartFunction', 'StartModule', 'TargetImage', 'TargetProcessGuid', 'TargetProcessId', 'UtcTime']
+  EID 9 fields: ['@timestamp', 'Channel', 'Computer', 'Device', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'UtcTime']
+  EID 10 fields: ['@timestamp', 'CallTrace', 'Channel', 'Computer', 'EventID', 'GrantedAccess', 'RuleName', 'SourceImage', 'SourceProcessGUID', 'SourceProcessId', 'SourceThreadId', 'SourceUser', 'TargetImage', 'TargetProcessGUID', 'TargetProcessId', 'TargetUser', 'UtcTime']
+  EID 11 fields: ['@timestamp', 'Channel', 'Computer', 'CreationUtcTime', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']
+  EID 12 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventType', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetObject', 'User', 'UtcTime']
+  EID 13 fields: ['@timestamp', 'Channel', 'Computer', 'Details', 'EventID', 'EventType', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetObject', 'User', 'UtcTime']
+  EID 15 fields: ['@timestamp', 'Channel', 'Computer', 'Contents', 'CreationUtcTime', 'EventID', 'Hash', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']
+  EID 16 fields: ['@timestamp', 'Channel', 'Computer', 'Configuration', 'ConfigurationFileHash', 'EventID', 'UtcTime']
+  EID 17 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventType', 'Image', 'PipeName', 'ProcessGuid', 'ProcessId', 'RuleName', 'UtcTime']
+  EID 18 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventType', 'Image', 'PipeName', 'ProcessGuid', 'ProcessId', 'RuleName', 'User', 'UtcTime']
+  EID 19 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'EventNamespace', 'EventType', 'Name', 'Operation', 'Query', 'RuleName', 'User', 'UtcTime']
+  EID 20 fields: ['@timestamp', 'Channel', 'Computer', 'Destination', 'EventID', 'EventType', 'Name', 'Operation', 'RuleName', 'Type', 'User', 'UtcTime']
+  EID 21 fields: ['@timestamp', 'Channel', 'Computer', 'Consumer', 'EventID', 'EventType', 'Filter', 'Operation', 'RuleName', 'User', 'UtcTime']
+  EID 22 fields: ['@timestamp', 'Channel', 'Computer', 'EventID', 'Image', 'ProcessGuid', 'ProcessId', 'QueryName', 'QueryResults', 'QueryStatus', 'RuleName', 'User', 'UtcTime']
+  EID 23 fields: ['@timestamp', 'Archived', 'Channel', 'Computer', 'EventID', 'Hashes', 'Image', 'IsExecutable', 'ProcessGuid', 'ProcessId', 'RuleName', 'TargetFilename', 'User', 'UtcTime']
+  EID 24 fields: ['@timestamp', 'Archived', 'Channel', 'ClientInfo', 'Computer', 'EventID', 'Hashes', 'Image', 'ProcessGuid', 'ProcessId', 'RuleName', 'Session', 'UtcTime']
+events: 381603 | bad ts: 0
+eid
+10    307861
+1      15374
+23     15269
+11     12681
+7       9565
+12      7141
+3       4487
+13      4162
+22      2980
+17       676
+18       643
+5        262
+6        256
+15        74
+4         64
+8         37
+16        32
+2         25
+24         4
+19         4
+21         3
+20         2
+9          1
+recordings without any ART test text: 0 []
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 342922 bytes to __results__.html

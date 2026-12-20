@@ -1,0 +1,453 @@
+windows.parquet -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-04-windows/windows.parquet']
+rules.csv -> ['/kaggle/input/notebooks/altuntarverdiyev/edr-03-sigma/rules.csv']
+windows 5713 in 109 recordings; kept 5547 windows / 94 metadata ids with >=1 malicious window; excluded ids: 3
+positives: 342 negatives: 5205
+pre-data rules ablation: 207 rules hit, 105 of them dated before the recording; windows with any hit 401 -> 224
+security rules among the hitting rules: 18; windows with any hit: 401 -> without security rules 380
+by_time_2020-10: train 3407 windows (156 pos, 53 recordings), test 2140 windows (186 pos, 53 recordings)
+by_time_2021: train 4411 windows (255 pos, 85 recordings), test 1136 windows (87 pos, 21 recordings)
+rep42 by_recording  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep42 by_recording  B_event_model_LR         P=0.752 R=0.877 F1=0.810 PR-AUC=0.784 TP=300 FP=99 FN=42
+rep42 by_recording  B_event_model_LGBM       P=0.861 R=0.851 F1=0.856 PR-AUC=0.899 TP=291 FP=47 FN=51
+rep42 by_recording  R_rules_learned_LR       P=0.807 R=0.649 F1=0.720 PR-AUC=0.594 TP=222 FP=53 FN=120
+rep42 by_recording  R_rules_learned_LGBM     P=0.685 R=0.705 F1=0.695 PR-AUC=0.597 TP=241 FP=111 FN=101
+rep42 by_recording  D1_hybrid_LR             P=0.797 R=0.883 F1=0.838 PR-AUC=0.814 TP=302 FP=77 FN=40
+rep42 by_recording  D1_hybrid_LGBM           P=0.837 R=0.904 F1=0.869 PR-AUC=0.896 TP=309 FP=60 FN=33
+rep42 by_recording  abl_B_no_names_LGBM      P=0.833 R=0.819 F1=0.826 PR-AUC=0.866 TP=280 FP=56 FN=62
+rep42 by_recording  abl_D1_no_names_LGBM     P=0.840 R=0.874 F1=0.857 PR-AUC=0.881 TP=299 FP=57 FN=43
+rep42 by_recording  abl_B_no_names_LR        P=0.563 R=0.731 F1=0.636 PR-AUC=0.662 TP=250 FP=194 FN=92
+rep42 by_recording  abl_D1_no_names_LR       P=0.754 R=0.789 F1=0.771 PR-AUC=0.717 TP=270 FP=88 FN=72
+rep42 by_recording  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep42 by_recording  abl_R_predata_LR         P=0.790 R=0.406 F1=0.537 PR-AUC=0.399 TP=139 FP=37 FN=203
+rep42 by_recording  abl_D1_predata_LGBM      P=0.865 R=0.898 F1=0.881 PR-AUC=0.912 TP=307 FP=48 FN=35
+rep42 by_recording  abl_D1_predata_LR        P=0.790 R=0.880 F1=0.833 PR-AUC=0.819 TP=301 FP=80 FN=41
+rep42 by_recording  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep42 by_recording  abl_R_no_security_rules_LR P=0.835 R=0.637 F1=0.723 PR-AUC=0.584 TP=218 FP=43 FN=124
+rep42 by_recording  abl_D1_no_security_rules_LGBM P=0.842 R=0.904 F1=0.872 PR-AUC=0.901 TP=309 FP=58 FN=33
+rep42 by_technique  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep42 by_technique  B_event_model_LR         P=0.759 R=0.819 F1=0.788 PR-AUC=0.772 TP=280 FP=89 FN=62
+rep42 by_technique  B_event_model_LGBM       P=0.801 R=0.754 F1=0.777 PR-AUC=0.831 TP=258 FP=64 FN=84
+rep42 by_technique  R_rules_learned_LR       P=0.830 R=0.658 F1=0.734 PR-AUC=0.609 TP=225 FP=46 FN=117
+rep42 by_technique  R_rules_learned_LGBM     P=0.715 R=0.696 F1=0.705 PR-AUC=0.607 TP=238 FP=95 FN=104
+rep42 by_technique  D1_hybrid_LR             P=0.802 R=0.795 F1=0.799 PR-AUC=0.819 TP=272 FP=67 FN=70
+rep42 by_technique  D1_hybrid_LGBM           P=0.801 R=0.789 F1=0.795 PR-AUC=0.858 TP=270 FP=67 FN=72
+rep42 by_technique  abl_B_no_names_LGBM      P=0.788 R=0.719 F1=0.752 PR-AUC=0.804 TP=246 FP=66 FN=96
+rep42 by_technique  abl_D1_no_names_LGBM     P=0.793 R=0.807 F1=0.800 PR-AUC=0.834 TP=276 FP=72 FN=66
+rep42 by_technique  abl_B_no_names_LR        P=0.610 R=0.658 F1=0.633 PR-AUC=0.611 TP=225 FP=144 FN=117
+rep42 by_technique  abl_D1_no_names_LR       P=0.767 R=0.693 F1=0.728 PR-AUC=0.705 TP=237 FP=72 FN=105
+rep42 by_technique  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep42 by_technique  abl_R_predata_LR         P=0.750 R=0.412 F1=0.532 PR-AUC=0.394 TP=141 FP=47 FN=201
+rep42 by_technique  abl_D1_predata_LGBM      P=0.798 R=0.787 F1=0.792 PR-AUC=0.837 TP=269 FP=68 FN=73
+rep42 by_technique  abl_D1_predata_LR        P=0.819 R=0.716 F1=0.764 PR-AUC=0.800 TP=245 FP=54 FN=97
+rep42 by_technique  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep42 by_technique  abl_R_no_security_rules_LR P=0.838 R=0.649 F1=0.731 PR-AUC=0.600 TP=222 FP=43 FN=120
+rep42 by_technique  abl_D1_no_security_rules_LGBM P=0.813 R=0.775 F1=0.793 PR-AUC=0.852 TP=265 FP=61 FN=77
+rep42 by_time_2020-10 A_rules_fixed_severity   P=0.696 R=0.554 F1=0.617 PR-AUC=0.562 TP=103 FP=45 FN=83
+rep42 by_time_2020-10 B_event_model_LR         P=0.246 R=0.925 F1=0.389 PR-AUC=0.215 TP=172 FP=527 FN=14
+rep42 by_time_2020-10 B_event_model_LGBM       P=0.820 R=0.392 F1=0.531 PR-AUC=0.733 TP=73 FP=16 FN=113
+rep42 by_time_2020-10 R_rules_learned_LR       P=0.702 R=0.645 F1=0.672 PR-AUC=0.536 TP=120 FP=51 FN=66
+rep42 by_time_2020-10 R_rules_learned_LGBM     P=0.628 R=0.726 F1=0.673 PR-AUC=0.532 TP=135 FP=80 FN=51
+rep42 by_time_2020-10 D1_hybrid_LR             P=0.243 R=0.914 F1=0.383 PR-AUC=0.221 TP=170 FP=531 FN=16
+rep42 by_time_2020-10 D1_hybrid_LGBM           P=0.885 R=0.624 F1=0.732 PR-AUC=0.786 TP=116 FP=15 FN=70
+rep42 by_time_2020-10 abl_B_no_names_LGBM      P=0.777 R=0.468 F1=0.584 PR-AUC=0.680 TP=87 FP=25 FN=99
+rep42 by_time_2020-10 abl_D1_no_names_LGBM     P=0.816 R=0.715 F1=0.762 PR-AUC=0.768 TP=133 FP=30 FN=53
+rep42 by_time_2020-10 abl_B_no_names_LR        P=0.232 R=0.909 F1=0.369 PR-AUC=0.215 TP=169 FP=560 FN=17
+rep42 by_time_2020-10 abl_D1_no_names_LR       P=0.228 R=0.898 F1=0.363 PR-AUC=0.218 TP=167 FP=566 FN=19
+rep42 by_time_2020-10 abl_A_predata_rules      P=0.745 R=0.409 F1=0.528 PR-AUC=0.426 TP=76 FP=26 FN=110
+rep42 by_time_2020-10 abl_R_predata_LR         P=0.772 R=0.473 F1=0.587 PR-AUC=0.400 TP=88 FP=26 FN=98
+rep42 by_time_2020-10 abl_D1_predata_LGBM      P=0.866 R=0.522 F1=0.651 PR-AUC=0.803 TP=97 FP=15 FN=89
+rep42 by_time_2020-10 abl_D1_predata_LR        P=0.246 R=0.919 F1=0.388 PR-AUC=0.219 TP=171 FP=525 FN=15
+rep42 by_time_2020-10 abl_A_no_security_rules  P=0.729 R=0.548 F1=0.626 PR-AUC=0.572 TP=102 FP=38 FN=84
+rep42 by_time_2020-10 abl_R_no_security_rules_LR P=0.713 R=0.640 F1=0.674 PR-AUC=0.534 TP=119 FP=48 FN=67
+rep42 by_time_2020-10 abl_D1_no_security_rules_LGBM P=0.833 R=0.726 F1=0.776 PR-AUC=0.781 TP=135 FP=27 FN=51
+rep42 by_time_2021  A_rules_fixed_severity   P=0.778 R=0.402 F1=0.530 PR-AUC=0.561 TP=35 FP=10 FN=52
+rep42 by_time_2021  B_event_model_LR         P=0.511 R=0.805 F1=0.625 PR-AUC=0.540 TP=70 FP=67 FN=17
+rep42 by_time_2021  B_event_model_LGBM       P=0.722 R=0.655 F1=0.687 PR-AUC=0.789 TP=57 FP=22 FN=30
+rep42 by_time_2021  R_rules_learned_LR       P=0.940 R=0.540 F1=0.686 PR-AUC=0.556 TP=47 FP=3 FN=40
+rep42 by_time_2021  R_rules_learned_LGBM     P=0.836 R=0.586 F1=0.689 PR-AUC=0.593 TP=51 FP=10 FN=36
+rep42 by_time_2021  D1_hybrid_LR             P=0.561 R=0.851 F1=0.676 PR-AUC=0.598 TP=74 FP=58 FN=13
+rep42 by_time_2021  D1_hybrid_LGBM           P=0.818 R=0.517 F1=0.634 PR-AUC=0.820 TP=45 FP=10 FN=42
+rep42 by_time_2021  abl_B_no_names_LGBM      P=0.526 R=0.701 F1=0.601 PR-AUC=0.734 TP=61 FP=55 FN=26
+rep42 by_time_2021  abl_D1_no_names_LGBM     P=0.634 R=0.598 F1=0.615 PR-AUC=0.713 TP=52 FP=30 FN=35
+rep42 by_time_2021  abl_B_no_names_LR        P=0.215 R=0.816 F1=0.341 PR-AUC=0.350 TP=71 FP=259 FN=16
+rep42 by_time_2021  abl_D1_no_names_LR       P=0.204 R=0.862 F1=0.330 PR-AUC=0.349 TP=75 FP=292 FN=12
+rep42 by_time_2021  abl_A_predata_rules      P=0.879 R=0.333 F1=0.483 PR-AUC=0.423 TP=29 FP=4 FN=58
+rep42 by_time_2021  abl_R_predata_LR         P=0.838 R=0.356 F1=0.500 PR-AUC=0.401 TP=31 FP=6 FN=56
+rep42 by_time_2021  abl_D1_predata_LGBM      P=0.875 R=0.483 F1=0.622 PR-AUC=0.796 TP=42 FP=6 FN=45
+rep42 by_time_2021  abl_D1_predata_LR        P=0.644 R=0.644 F1=0.644 PR-AUC=0.586 TP=56 FP=31 FN=31
+rep42 by_time_2021  abl_A_no_security_rules  P=0.810 R=0.391 F1=0.527 PR-AUC=0.571 TP=34 FP=8 FN=53
+rep42 by_time_2021  abl_R_no_security_rules_LR P=0.957 R=0.517 F1=0.672 PR-AUC=0.546 TP=45 FP=2 FN=42
+rep42 by_time_2021  abl_D1_no_security_rules_LGBM P=0.919 R=0.391 F1=0.548 PR-AUC=0.799 TP=34 FP=3 FN=53
+rep43 by_recording  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep43 by_recording  B_event_model_LR         P=0.793 R=0.898 F1=0.842 PR-AUC=0.799 TP=307 FP=80 FN=35
+rep43 by_recording  B_event_model_LGBM       P=0.873 R=0.883 F1=0.878 PR-AUC=0.892 TP=302 FP=44 FN=40
+rep43 by_recording  R_rules_learned_LR       P=0.843 R=0.658 F1=0.739 PR-AUC=0.602 TP=225 FP=42 FN=117
+rep43 by_recording  R_rules_learned_LGBM     P=0.699 R=0.687 F1=0.693 PR-AUC=0.599 TP=235 FP=101 FN=107
+rep43 by_recording  D1_hybrid_LR             P=0.798 R=0.857 F1=0.827 PR-AUC=0.811 TP=293 FP=74 FN=49
+rep43 by_recording  D1_hybrid_LGBM           P=0.860 R=0.898 F1=0.878 PR-AUC=0.894 TP=307 FP=50 FN=35
+rep43 by_recording  abl_B_no_names_LGBM      P=0.841 R=0.833 F1=0.837 PR-AUC=0.880 TP=285 FP=54 FN=57
+rep43 by_recording  abl_D1_no_names_LGBM     P=0.883 R=0.880 F1=0.881 PR-AUC=0.881 TP=301 FP=40 FN=41
+rep43 by_recording  abl_B_no_names_LR        P=0.660 R=0.784 F1=0.717 PR-AUC=0.679 TP=268 FP=138 FN=74
+rep43 by_recording  abl_D1_no_names_LR       P=0.711 R=0.792 F1=0.750 PR-AUC=0.714 TP=271 FP=110 FN=71
+rep43 by_recording  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep43 by_recording  abl_R_predata_LR         P=0.788 R=0.412 F1=0.541 PR-AUC=0.395 TP=141 FP=38 FN=201
+rep43 by_recording  abl_D1_predata_LGBM      P=0.883 R=0.901 F1=0.891 PR-AUC=0.903 TP=308 FP=41 FN=34
+rep43 by_recording  abl_D1_predata_LR        P=0.824 R=0.848 F1=0.836 PR-AUC=0.803 TP=290 FP=62 FN=52
+rep43 by_recording  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep43 by_recording  abl_R_no_security_rules_LR P=0.841 R=0.649 F1=0.733 PR-AUC=0.593 TP=222 FP=42 FN=120
+rep43 by_recording  abl_D1_no_security_rules_LGBM P=0.873 R=0.901 F1=0.886 PR-AUC=0.902 TP=308 FP=45 FN=34
+rep43 by_technique  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep43 by_technique  B_event_model_LR         P=0.795 R=0.784 F1=0.789 PR-AUC=0.785 TP=268 FP=69 FN=74
+rep43 by_technique  B_event_model_LGBM       P=0.838 R=0.728 F1=0.779 PR-AUC=0.824 TP=249 FP=48 FN=93
+rep43 by_technique  R_rules_learned_LR       P=0.851 R=0.670 F1=0.750 PR-AUC=0.615 TP=229 FP=40 FN=113
+rep43 by_technique  R_rules_learned_LGBM     P=0.734 R=0.693 F1=0.713 PR-AUC=0.592 TP=237 FP=86 FN=105
+rep43 by_technique  D1_hybrid_LR             P=0.774 R=0.781 F1=0.777 PR-AUC=0.790 TP=267 FP=78 FN=75
+rep43 by_technique  D1_hybrid_LGBM           P=0.832 R=0.769 F1=0.799 PR-AUC=0.833 TP=263 FP=53 FN=79
+rep43 by_technique  abl_B_no_names_LGBM      P=0.807 R=0.792 F1=0.799 PR-AUC=0.799 TP=271 FP=65 FN=71
+rep43 by_technique  abl_D1_no_names_LGBM     P=0.822 R=0.784 F1=0.802 PR-AUC=0.817 TP=268 FP=58 FN=74
+rep43 by_technique  abl_B_no_names_LR        P=0.626 R=0.637 F1=0.632 PR-AUC=0.626 TP=218 FP=130 FN=124
+rep43 by_technique  abl_D1_no_names_LR       P=0.746 R=0.737 F1=0.741 PR-AUC=0.694 TP=252 FP=86 FN=90
+rep43 by_technique  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep43 by_technique  abl_R_predata_LR         P=0.779 R=0.412 F1=0.539 PR-AUC=0.374 TP=141 FP=40 FN=201
+rep43 by_technique  abl_D1_predata_LGBM      P=0.844 R=0.789 F1=0.816 PR-AUC=0.836 TP=270 FP=50 FN=72
+rep43 by_technique  abl_D1_predata_LR        P=0.774 R=0.781 F1=0.777 PR-AUC=0.773 TP=267 FP=78 FN=75
+rep43 by_technique  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep43 by_technique  abl_R_no_security_rules_LR P=0.846 R=0.661 F1=0.742 PR-AUC=0.608 TP=226 FP=41 FN=116
+rep43 by_technique  abl_D1_no_security_rules_LGBM P=0.826 R=0.792 F1=0.809 PR-AUC=0.831 TP=271 FP=57 FN=71
+rep44 by_recording  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep44 by_recording  B_event_model_LR         P=0.753 R=0.857 F1=0.802 PR-AUC=0.827 TP=293 FP=96 FN=49
+rep44 by_recording  B_event_model_LGBM       P=0.887 R=0.892 F1=0.889 PR-AUC=0.922 TP=305 FP=39 FN=37
+rep44 by_recording  R_rules_learned_LR       P=0.853 R=0.678 F1=0.756 PR-AUC=0.635 TP=232 FP=40 FN=110
+rep44 by_recording  R_rules_learned_LGBM     P=0.724 R=0.684 F1=0.704 PR-AUC=0.597 TP=234 FP=89 FN=108
+rep44 by_recording  D1_hybrid_LR             P=0.824 R=0.877 F1=0.850 PR-AUC=0.840 TP=300 FP=64 FN=42
+rep44 by_recording  D1_hybrid_LGBM           P=0.847 R=0.906 F1=0.876 PR-AUC=0.918 TP=310 FP=56 FN=32
+rep44 by_recording  abl_B_no_names_LGBM      P=0.838 R=0.863 F1=0.850 PR-AUC=0.913 TP=295 FP=57 FN=47
+rep44 by_recording  abl_D1_no_names_LGBM     P=0.872 R=0.860 F1=0.866 PR-AUC=0.913 TP=294 FP=43 FN=48
+rep44 by_recording  abl_B_no_names_LR        P=0.668 R=0.740 F1=0.702 PR-AUC=0.722 TP=253 FP=126 FN=89
+rep44 by_recording  abl_D1_no_names_LR       P=0.710 R=0.795 F1=0.750 PR-AUC=0.748 TP=272 FP=111 FN=70
+rep44 by_recording  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep44 by_recording  abl_R_predata_LR         P=0.805 R=0.409 F1=0.543 PR-AUC=0.384 TP=140 FP=34 FN=202
+rep44 by_recording  abl_D1_predata_LGBM      P=0.890 R=0.898 F1=0.894 PR-AUC=0.919 TP=307 FP=38 FN=35
+rep44 by_recording  abl_D1_predata_LR        P=0.838 R=0.845 F1=0.841 PR-AUC=0.819 TP=289 FP=56 FN=53
+rep44 by_recording  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep44 by_recording  abl_R_no_security_rules_LR P=0.865 R=0.655 F1=0.745 PR-AUC=0.630 TP=224 FP=35 FN=118
+rep44 by_recording  abl_D1_no_security_rules_LGBM P=0.871 R=0.892 F1=0.882 PR-AUC=0.919 TP=305 FP=45 FN=37
+rep44 by_technique  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep44 by_technique  B_event_model_LR         P=0.811 R=0.792 F1=0.802 PR-AUC=0.787 TP=271 FP=63 FN=71
+rep44 by_technique  B_event_model_LGBM       P=0.857 R=0.772 F1=0.812 PR-AUC=0.840 TP=264 FP=44 FN=78
+rep44 by_technique  R_rules_learned_LR       P=0.827 R=0.673 F1=0.742 PR-AUC=0.620 TP=230 FP=48 FN=112
+rep44 by_technique  R_rules_learned_LGBM     P=0.717 R=0.696 F1=0.706 PR-AUC=0.630 TP=238 FP=94 FN=104
+rep44 by_technique  D1_hybrid_LR             P=0.813 R=0.816 F1=0.815 PR-AUC=0.815 TP=279 FP=64 FN=63
+rep44 by_technique  D1_hybrid_LGBM           P=0.831 R=0.851 F1=0.841 PR-AUC=0.843 TP=291 FP=59 FN=51
+rep44 by_technique  abl_B_no_names_LGBM      P=0.795 R=0.781 F1=0.788 PR-AUC=0.814 TP=267 FP=69 FN=75
+rep44 by_technique  abl_D1_no_names_LGBM     P=0.787 R=0.842 F1=0.814 PR-AUC=0.844 TP=288 FP=78 FN=54
+rep44 by_technique  abl_B_no_names_LR        P=0.652 R=0.640 F1=0.646 PR-AUC=0.630 TP=219 FP=117 FN=123
+rep44 by_technique  abl_D1_no_names_LR       P=0.618 R=0.728 F1=0.668 PR-AUC=0.693 TP=249 FP=154 FN=93
+rep44 by_technique  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep44 by_technique  abl_R_predata_LR         P=0.783 R=0.412 F1=0.540 PR-AUC=0.406 TP=141 FP=39 FN=201
+rep44 by_technique  abl_D1_predata_LGBM      P=0.838 R=0.845 F1=0.841 PR-AUC=0.863 TP=289 FP=56 FN=53
+rep44 by_technique  abl_D1_predata_LR        P=0.800 R=0.819 F1=0.809 PR-AUC=0.801 TP=280 FP=70 FN=62
+rep44 by_technique  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep44 by_technique  abl_R_no_security_rules_LR P=0.828 R=0.649 F1=0.728 PR-AUC=0.603 TP=222 FP=46 FN=120
+rep44 by_technique  abl_D1_no_security_rules_LGBM P=0.804 R=0.863 F1=0.832 PR-AUC=0.850 TP=295 FP=72 FN=47
+rep45 by_recording  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep45 by_recording  B_event_model_LR         P=0.763 R=0.845 F1=0.802 PR-AUC=0.811 TP=289 FP=90 FN=53
+rep45 by_recording  B_event_model_LGBM       P=0.862 R=0.880 F1=0.871 PR-AUC=0.890 TP=301 FP=48 FN=41
+rep45 by_recording  R_rules_learned_LR       P=0.839 R=0.670 F1=0.745 PR-AUC=0.618 TP=229 FP=44 FN=113
+rep45 by_recording  R_rules_learned_LGBM     P=0.718 R=0.678 F1=0.698 PR-AUC=0.605 TP=232 FP=91 FN=110
+rep45 by_recording  D1_hybrid_LR             P=0.777 R=0.898 F1=0.833 PR-AUC=0.845 TP=307 FP=88 FN=35
+rep45 by_recording  D1_hybrid_LGBM           P=0.867 R=0.898 F1=0.882 PR-AUC=0.885 TP=307 FP=47 FN=35
+rep45 by_recording  abl_B_no_names_LGBM      P=0.794 R=0.877 F1=0.833 PR-AUC=0.871 TP=300 FP=78 FN=42
+rep45 by_recording  abl_D1_no_names_LGBM     P=0.862 R=0.874 F1=0.868 PR-AUC=0.890 TP=299 FP=48 FN=43
+rep45 by_recording  abl_B_no_names_LR        P=0.638 R=0.728 F1=0.680 PR-AUC=0.702 TP=249 FP=141 FN=93
+rep45 by_recording  abl_D1_no_names_LR       P=0.761 R=0.839 F1=0.798 PR-AUC=0.768 TP=287 FP=90 FN=55
+rep45 by_recording  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep45 by_recording  abl_R_predata_LR         P=0.792 R=0.412 F1=0.542 PR-AUC=0.386 TP=141 FP=37 FN=201
+rep45 by_recording  abl_D1_predata_LGBM      P=0.901 R=0.901 F1=0.901 PR-AUC=0.892 TP=308 FP=34 FN=34
+rep45 by_recording  abl_D1_predata_LR        P=0.793 R=0.863 F1=0.826 PR-AUC=0.793 TP=295 FP=77 FN=47
+rep45 by_recording  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep45 by_recording  abl_R_no_security_rules_LR P=0.850 R=0.661 F1=0.743 PR-AUC=0.609 TP=226 FP=40 FN=116
+rep45 by_recording  abl_D1_no_security_rules_LGBM P=0.892 R=0.892 F1=0.892 PR-AUC=0.888 TP=305 FP=37 FN=37
+rep45 by_technique  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep45 by_technique  B_event_model_LR         P=0.815 R=0.810 F1=0.812 PR-AUC=0.780 TP=277 FP=63 FN=65
+rep45 by_technique  B_event_model_LGBM       P=0.864 R=0.763 F1=0.811 PR-AUC=0.840 TP=261 FP=41 FN=81
+rep45 by_technique  R_rules_learned_LR       P=0.846 R=0.629 F1=0.721 PR-AUC=0.600 TP=215 FP=39 FN=127
+rep45 by_technique  R_rules_learned_LGBM     P=0.723 R=0.687 F1=0.705 PR-AUC=0.616 TP=235 FP=90 FN=107
+rep45 by_technique  D1_hybrid_LR             P=0.803 R=0.728 F1=0.764 PR-AUC=0.785 TP=249 FP=61 FN=93
+rep45 by_technique  D1_hybrid_LGBM           P=0.847 R=0.825 F1=0.836 PR-AUC=0.852 TP=282 FP=51 FN=60
+rep45 by_technique  abl_B_no_names_LGBM      P=0.805 R=0.795 F1=0.800 PR-AUC=0.819 TP=272 FP=66 FN=70
+rep45 by_technique  abl_D1_no_names_LGBM     P=0.852 R=0.810 F1=0.831 PR-AUC=0.839 TP=277 FP=48 FN=65
+rep45 by_technique  abl_B_no_names_LR        P=0.515 R=0.713 F1=0.598 PR-AUC=0.633 TP=244 FP=230 FN=98
+rep45 by_technique  abl_D1_no_names_LR       P=0.633 R=0.635 F1=0.634 PR-AUC=0.673 TP=217 FP=126 FN=125
+rep45 by_technique  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep45 by_technique  abl_R_predata_LR         P=0.775 R=0.392 F1=0.520 PR-AUC=0.363 TP=134 FP=39 FN=208
+rep45 by_technique  abl_D1_predata_LGBM      P=0.873 R=0.804 F1=0.837 PR-AUC=0.870 TP=275 FP=40 FN=67
+rep45 by_technique  abl_D1_predata_LR        P=0.823 R=0.746 F1=0.782 PR-AUC=0.759 TP=255 FP=55 FN=87
+rep45 by_technique  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep45 by_technique  abl_R_no_security_rules_LR P=0.848 R=0.620 F1=0.716 PR-AUC=0.590 TP=212 FP=38 FN=130
+rep45 by_technique  abl_D1_no_security_rules_LGBM P=0.854 R=0.787 F1=0.819 PR-AUC=0.852 TP=269 FP=46 FN=73
+rep46 by_recording  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep46 by_recording  B_event_model_LR         P=0.727 R=0.848 F1=0.783 PR-AUC=0.810 TP=290 FP=109 FN=52
+rep46 by_recording  B_event_model_LGBM       P=0.887 R=0.892 F1=0.889 PR-AUC=0.901 TP=305 FP=39 FN=37
+rep46 by_recording  R_rules_learned_LR       P=0.819 R=0.675 F1=0.740 PR-AUC=0.640 TP=231 FP=51 FN=111
+rep46 by_recording  R_rules_learned_LGBM     P=0.726 R=0.705 F1=0.715 PR-AUC=0.635 TP=241 FP=91 FN=101
+rep46 by_recording  D1_hybrid_LR             P=0.803 R=0.883 F1=0.841 PR-AUC=0.846 TP=302 FP=74 FN=40
+rep46 by_recording  D1_hybrid_LGBM           P=0.886 R=0.886 F1=0.886 PR-AUC=0.907 TP=303 FP=39 FN=39
+rep46 by_recording  abl_B_no_names_LGBM      P=0.858 R=0.863 F1=0.860 PR-AUC=0.884 TP=295 FP=49 FN=47
+rep46 by_recording  abl_D1_no_names_LGBM     P=0.869 R=0.889 F1=0.879 PR-AUC=0.893 TP=304 FP=46 FN=38
+rep46 by_recording  abl_B_no_names_LR        P=0.679 R=0.743 F1=0.709 PR-AUC=0.722 TP=254 FP=120 FN=88
+rep46 by_recording  abl_D1_no_names_LR       P=0.746 R=0.807 F1=0.775 PR-AUC=0.769 TP=276 FP=94 FN=66
+rep46 by_recording  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep46 by_recording  abl_R_predata_LR         P=0.774 R=0.421 F1=0.545 PR-AUC=0.424 TP=144 FP=42 FN=198
+rep46 by_recording  abl_D1_predata_LGBM      P=0.884 R=0.909 F1=0.896 PR-AUC=0.904 TP=311 FP=41 FN=31
+rep46 by_recording  abl_D1_predata_LR        P=0.793 R=0.816 F1=0.804 PR-AUC=0.826 TP=279 FP=73 FN=63
+rep46 by_recording  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep46 by_recording  abl_R_no_security_rules_LR P=0.855 R=0.673 F1=0.753 PR-AUC=0.635 TP=230 FP=39 FN=112
+rep46 by_recording  abl_D1_no_security_rules_LGBM P=0.877 R=0.898 F1=0.887 PR-AUC=0.904 TP=307 FP=43 FN=35
+rep46 by_technique  A_rules_fixed_severity   P=0.629 R=0.550 F1=0.587 PR-AUC=0.556 TP=188 FP=111 FN=154
+rep46 by_technique  B_event_model_LR         P=0.674 R=0.845 F1=0.750 PR-AUC=0.730 TP=289 FP=140 FN=53
+rep46 by_technique  B_event_model_LGBM       P=0.786 R=0.795 F1=0.791 PR-AUC=0.817 TP=272 FP=74 FN=70
+rep46 by_technique  R_rules_learned_LR       P=0.791 R=0.652 F1=0.715 PR-AUC=0.605 TP=223 FP=59 FN=119
+rep46 by_technique  R_rules_learned_LGBM     P=0.714 R=0.678 F1=0.696 PR-AUC=0.587 TP=232 FP=93 FN=110
+rep46 by_technique  D1_hybrid_LR             P=0.794 R=0.836 F1=0.815 PR-AUC=0.803 TP=286 FP=74 FN=56
+rep46 by_technique  D1_hybrid_LGBM           P=0.792 R=0.801 F1=0.797 PR-AUC=0.843 TP=274 FP=72 FN=68
+rep46 by_technique  abl_B_no_names_LGBM      P=0.677 R=0.792 F1=0.730 PR-AUC=0.779 TP=271 FP=129 FN=71
+rep46 by_technique  abl_D1_no_names_LGBM     P=0.806 R=0.743 F1=0.773 PR-AUC=0.798 TP=254 FP=61 FN=88
+rep46 by_technique  abl_B_no_names_LR        P=0.612 R=0.661 F1=0.636 PR-AUC=0.635 TP=226 FP=143 FN=116
+rep46 by_technique  abl_D1_no_names_LR       P=0.696 R=0.769 F1=0.731 PR-AUC=0.709 TP=263 FP=115 FN=79
+rep46 by_technique  abl_A_predata_rules      P=0.741 R=0.401 F1=0.520 PR-AUC=0.402 TP=137 FP=48 FN=205
+rep46 by_technique  abl_R_predata_LR         P=0.751 R=0.415 F1=0.535 PR-AUC=0.400 TP=142 FP=47 FN=200
+rep46 by_technique  abl_D1_predata_LGBM      P=0.757 R=0.839 F1=0.796 PR-AUC=0.843 TP=287 FP=92 FN=55
+rep46 by_technique  abl_D1_predata_LR        P=0.672 R=0.778 F1=0.721 PR-AUC=0.764 TP=266 FP=130 FN=76
+rep46 by_technique  abl_A_no_security_rules  P=0.663 R=0.541 F1=0.596 PR-AUC=0.569 TP=185 FP=94 FN=157
+rep46 by_technique  abl_R_no_security_rules_LR P=0.810 R=0.649 F1=0.721 PR-AUC=0.604 TP=222 FP=52 FN=120
+rep46 by_technique  abl_D1_no_security_rules_LGBM P=0.756 R=0.868 F1=0.808 PR-AUC=0.834 TP=297 FP=96 FN=45
+
+MEAN OVER REPEATS
+           protocol                         system  precision    recall        f1    pr_auc   roc_auc     tp     fp     fn  f1_rep_std  pr_auc_rep_std  f1_rep_min  f1_rep_max
+0      by_recording         A_rules_fixed_severity   0.628763  0.549708  0.586583  0.556391  0.849226  188.0  111.0  154.0    0.000000        0.000000    0.586583    0.586583
+2      by_recording               B_event_model_LR   0.757545  0.864912  0.807600  0.806110  0.983580  295.8   94.8   46.2    0.021763        0.015711    0.782726    0.842250
+1      by_recording             B_event_model_LGBM   0.873900  0.879532  0.876683  0.900836  0.989959  300.8   43.4   41.2    0.013948        0.012540    0.855882    0.889213
+6      by_recording             R_rules_learned_LR   0.832177  0.666082  0.739866  0.617828  0.793780  227.8   46.0  114.2    0.013093        0.019928    0.719611    0.755700
+5      by_recording           R_rules_learned_LGBM   0.710538  0.691813  0.700875  0.606765  0.834244  236.6   96.6  105.4    0.008950        0.016248    0.693215    0.715134
+4      by_recording                   D1_hybrid_LR   0.799956  0.879532  0.837687  0.831072  0.974398  300.8   75.4   41.2    0.008753        0.017244    0.826516    0.849858
+3      by_recording                 D1_hybrid_LGBM   0.859507  0.898246  0.878290  0.900078  0.994194  307.2   50.4   34.8    0.006392        0.012722    0.869198    0.885965
+9      by_recording            abl_B_no_names_LGBM   0.832664  0.850877  0.841300  0.882743  0.986305  291.0   58.8   51.0    0.013669        0.018558    0.825959    0.860058
+11     by_recording           abl_D1_no_names_LGBM   0.865046  0.875439  0.870131  0.891653  0.992910  299.4   46.8   42.6    0.010008        0.013071    0.856734    0.881406
+10     by_recording              abl_B_no_names_LR   0.641663  0.745029  0.688868  0.697308  0.962032  254.8  143.8   87.2    0.032460        0.026730    0.636132    0.716578
+12     by_recording             abl_D1_no_names_LR   0.736576  0.804678  0.769008  0.743347  0.949099  275.2   98.6   66.8    0.020174        0.026479    0.749654    0.798331
+8      by_recording            abl_A_predata_rules   0.740541  0.400585  0.519924  0.402193  0.718084  137.0   48.0  205.0    0.000000        0.000000    0.519924    0.519924
+17     by_recording               abl_R_predata_LR   0.789682  0.412281  0.541669  0.397675  0.687682  141.0   37.6  201.0    0.003191        0.015829    0.536680    0.545455
+14     by_recording            abl_D1_predata_LGBM   0.884255  0.901170  0.892592  0.906018  0.993620  308.2   40.4   33.8    0.007351        0.010144    0.880918    0.900585
+15     by_recording              abl_D1_predata_LR   0.807439  0.850292  0.828016  0.812210  0.962218  290.8   69.6   51.2    0.014461        0.013739    0.804035    0.841339
+7      by_recording        abl_A_no_security_rules   0.663082  0.540936  0.595813  0.569058  0.849364  185.0   94.0  157.0    0.000000        0.000000    0.595813    0.595813
+16     by_recording     abl_R_no_security_rules_LR   0.849133  0.654971  0.739487  0.610210  0.786071  224.0   39.8  118.0    0.011686        0.022270    0.723051    0.752864
+13     by_recording  abl_D1_no_security_rules_LGBM   0.870973  0.897076  0.883716  0.902467  0.994457  306.8   45.6   35.2    0.007675        0.010921    0.871650    0.891813
+18     by_technique         A_rules_fixed_severity   0.628763  0.549708  0.586583  0.556391  0.849226  188.0  111.0  154.0    0.000000        0.000000    0.586583    0.586583
+20     by_technique               B_event_model_LR   0.770761  0.809942  0.788157  0.770715  0.975225  277.0   84.8   65.0    0.023726        0.023434    0.749676    0.812317
+19     by_technique             B_event_model_LGBM   0.829427  0.762573  0.794003  0.830601  0.983249  260.8   54.2   81.2    0.016736        0.010028    0.777108    0.812308
+24     by_technique             R_rules_learned_LR   0.829227  0.656140  0.732368  0.609918  0.785499  224.4   46.4  117.6    0.014321        0.007869    0.714744    0.749591
+23     by_technique           R_rules_learned_LGBM   0.720450  0.690058  0.704900  0.606264  0.831494  236.0   91.6  106.0    0.006115        0.017794    0.695652    0.712782
+22     by_technique                   D1_hybrid_LR   0.797471  0.791228  0.793867  0.802418  0.974653  270.6   68.8   71.4    0.022758        0.015132    0.763804    0.814815
+21     by_technique                 D1_hybrid_LGBM   0.820730  0.807018  0.813557  0.845808  0.988665  276.0   60.4   66.0    0.022717        0.009840    0.795287    0.841040
+27     by_technique            abl_B_no_names_LGBM   0.774377  0.776023  0.773954  0.802904  0.975876  265.4   79.0   76.6    0.031121        0.015567    0.730458    0.800000
+29     by_technique           abl_D1_no_names_LGBM   0.812146  0.797076  0.803950  0.826284  0.982379  272.6   63.4   69.4    0.021004        0.018841    0.773212    0.830585
+28     by_technique              abl_B_no_names_LR   0.603043  0.661988  0.628915  0.626859  0.951261  226.4  152.8  115.6    0.018145        0.009531    0.598039    0.646018
+30     by_technique             abl_D1_no_names_LR   0.691768  0.712281  0.700375  0.694974  0.932615  243.6  110.6   98.4    0.046973        0.014091    0.633577    0.741176
+26     by_technique            abl_A_predata_rules   0.740541  0.400585  0.519924  0.402193  0.718084  137.0   48.0  205.0    0.000000        0.000000    0.519924    0.519924
+35     by_technique               abl_R_predata_LR   0.767646  0.408772  0.533346  0.387414  0.668345  139.8   42.4  202.2    0.007959        0.018163    0.520388    0.540230
+32     by_technique            abl_D1_predata_LGBM   0.821985  0.812865  0.816529  0.849759  0.987609  278.0   61.2   64.0    0.022598        0.015615    0.792342    0.841339
+33     by_technique              abl_D1_predata_LR   0.777522  0.767836  0.770810  0.779329  0.960350  262.6   77.4   79.4    0.032344        0.019823    0.720867    0.809249
+25     by_technique        abl_A_no_security_rules   0.663082  0.540936  0.595813  0.569058  0.849364  185.0   94.0  157.0    0.000000        0.000000    0.595813    0.595813
+34     by_technique     abl_R_no_security_rules_LR   0.834151  0.645614  0.727706  0.600766  0.775507  220.8   44.0  121.2    0.010053        0.006627    0.716216    0.742200
+31     by_technique  abl_D1_no_security_rules_LGBM   0.810522  0.816959  0.812313  0.843859  0.987910  279.4   66.4   62.6    0.014340        0.010269    0.793413    0.832158
+36  by_time_2020-10         A_rules_fixed_severity   0.695946  0.553763  0.616766  0.561860  0.846324  103.0   45.0   83.0         NaN             NaN    0.616766    0.616766
+38  by_time_2020-10               B_event_model_LR   0.246066  0.924731  0.388701  0.214774  0.828616  172.0  527.0   14.0         NaN             NaN    0.388701    0.388701
+37  by_time_2020-10             B_event_model_LGBM   0.820225  0.392473  0.530909  0.733113  0.975826   73.0   16.0  113.0         NaN             NaN    0.530909    0.530909
+42  by_time_2020-10             R_rules_learned_LR   0.701754  0.645161  0.672269  0.536222  0.791297  120.0   51.0   66.0         NaN             NaN    0.672269    0.672269
+41  by_time_2020-10           R_rules_learned_LGBM   0.627907  0.725806  0.673317  0.532461  0.846155  135.0   80.0   51.0         NaN             NaN    0.673317    0.673317
+40  by_time_2020-10                   D1_hybrid_LR   0.242511  0.913978  0.383315  0.220838  0.834248  170.0  531.0   16.0         NaN             NaN    0.383315    0.383315
+39  by_time_2020-10                 D1_hybrid_LGBM   0.885496  0.623656  0.731861  0.785764  0.982770  116.0   15.0   70.0         NaN             NaN    0.731861    0.731861
+45  by_time_2020-10            abl_B_no_names_LGBM   0.776786  0.467742  0.583893  0.680385  0.966718   87.0   25.0   99.0         NaN             NaN    0.583893    0.583893
+47  by_time_2020-10           abl_D1_no_names_LGBM   0.815951  0.715054  0.762178  0.767775  0.978258  133.0   30.0   53.0         NaN             NaN    0.762178    0.762178
+46  by_time_2020-10              abl_B_no_names_LR   0.231824  0.908602  0.369399  0.214949  0.820351  169.0  560.0   17.0         NaN             NaN    0.369399    0.369399
+48  by_time_2020-10             abl_D1_no_names_LR   0.227831  0.897849  0.363439  0.217666  0.825203  167.0  566.0   19.0         NaN             NaN    0.363439    0.363439
+44  by_time_2020-10            abl_A_predata_rules   0.745098  0.408602  0.527778  0.426406  0.726847   76.0   26.0  110.0         NaN             NaN    0.527778    0.527778
+53  by_time_2020-10               abl_R_predata_LR   0.771930  0.473118  0.586667  0.399634  0.734002   88.0   26.0   98.0         NaN             NaN    0.586667    0.586667
+50  by_time_2020-10            abl_D1_predata_LGBM   0.866071  0.521505  0.651007  0.802790  0.985131   97.0   15.0   89.0         NaN             NaN    0.651007    0.651007
+51  by_time_2020-10              abl_D1_predata_LR   0.245690  0.919355  0.387755  0.219373  0.832617  171.0  525.0   15.0         NaN             NaN    0.387755    0.387755
+43  by_time_2020-10        abl_A_no_security_rules   0.728571  0.548387  0.625767  0.572213  0.845669  102.0   38.0   84.0         NaN             NaN    0.625767    0.625767
+52  by_time_2020-10     abl_R_no_security_rules_LR   0.712575  0.639785  0.674221  0.533854  0.789672  119.0   48.0   67.0         NaN             NaN    0.674221    0.674221
+49  by_time_2020-10  abl_D1_no_security_rules_LGBM   0.833333  0.725806  0.775862  0.781378  0.981854  135.0   27.0   51.0         NaN             NaN    0.775862    0.775862
+54     by_time_2021         A_rules_fixed_severity   0.777778  0.402299  0.530303  0.560759  0.817500   35.0   10.0   52.0         NaN             NaN    0.530303    0.530303
+56     by_time_2021               B_event_model_LR   0.510949  0.804598  0.625000  0.540263  0.948681   70.0   67.0   17.0         NaN             NaN    0.625000    0.625000
+55     by_time_2021             B_event_model_LGBM   0.721519  0.655172  0.686747  0.789168  0.965441   57.0   22.0   30.0         NaN             NaN    0.686747    0.686747
+60     by_time_2021             R_rules_learned_LR   0.940000  0.540230  0.686131  0.556264  0.718309   47.0    3.0   40.0         NaN             NaN    0.686131    0.686131
+59     by_time_2021           R_rules_learned_LGBM   0.836066  0.586207  0.689189  0.593169  0.819664   51.0   10.0   36.0         NaN             NaN    0.689189    0.689189
+58     by_time_2021                   D1_hybrid_LR   0.560606  0.850575  0.675799  0.598096  0.957453   74.0   58.0   13.0         NaN             NaN    0.675799    0.675799
+57     by_time_2021                 D1_hybrid_LGBM   0.818182  0.517241  0.633803  0.820167  0.980277   45.0   10.0   42.0         NaN             NaN    0.633803    0.633803
+63     by_time_2021            abl_B_no_names_LGBM   0.525862  0.701149  0.600985  0.733639  0.951711   61.0   55.0   26.0         NaN             NaN    0.600985    0.600985
+65     by_time_2021           abl_D1_no_names_LGBM   0.634146  0.597701  0.615385  0.713088  0.954724   52.0   30.0   35.0         NaN             NaN    0.615385    0.615385
+64     by_time_2021              abl_B_no_names_LR   0.215152  0.816092  0.340528  0.349759  0.883715   71.0  259.0   16.0         NaN             NaN    0.340528    0.340528
+66     by_time_2021             abl_D1_no_names_LR   0.204360  0.862069  0.330396  0.349128  0.878143   75.0  292.0   12.0         NaN             NaN    0.330396    0.330396
+62     by_time_2021            abl_A_predata_rules   0.878788  0.333333  0.483333  0.422641  0.699785   29.0    4.0   58.0         NaN             NaN    0.483333    0.483333
+71     by_time_2021               abl_R_predata_LR   0.837838  0.356322  0.500000  0.400900  0.662530   31.0    6.0   56.0         NaN             NaN    0.500000    0.500000
+68     by_time_2021            abl_D1_predata_LGBM   0.875000  0.482759  0.622222  0.795880  0.974239   42.0    6.0   45.0         NaN             NaN    0.622222    0.622222
+69     by_time_2021              abl_D1_predata_LR   0.643678  0.643678  0.643678  0.586133  0.939746   56.0   31.0   31.0         NaN             NaN    0.643678    0.643678
+61     by_time_2021        abl_A_no_security_rules   0.809524  0.390805  0.527132  0.571129  0.813440   34.0    8.0   53.0         NaN             NaN    0.527132    0.527132
+70     by_time_2021     abl_R_no_security_rules_LR   0.957447  0.517241  0.671642  0.546142  0.711597   45.0    2.0   42.0         NaN             NaN    0.671642    0.671642
+67     by_time_2021  abl_D1_no_security_rules_LGBM   0.918919  0.390805  0.548387  0.799157  0.977866   34.0    3.0   53.0         NaN             NaN    0.548387    0.548387
+                       a                       b      protocol  f1_wins  pr_auc_wins  n_repeats  mean_d_f1  mean_d_pr_auc
+0         D1_hybrid_LGBM      B_event_model_LGBM  by_recording        3            2          5   0.001607      -0.000759
+1         D1_hybrid_LGBM      B_event_model_LGBM  by_technique        5            5          5   0.019554       0.015208
+2           D1_hybrid_LR        B_event_model_LR  by_recording        4            5          5   0.030087       0.024962
+3           D1_hybrid_LR        B_event_model_LR  by_technique        3            5          5   0.005710       0.031703
+4         D1_hybrid_LGBM  A_rules_fixed_severity  by_recording        5            5          5   0.291707       0.343687
+5         D1_hybrid_LGBM  A_rules_fixed_severity  by_technique        5            5          5   0.226974       0.289417
+6     R_rules_learned_LR  A_rules_fixed_severity  by_recording        5            5          5   0.153282       0.061437
+7     R_rules_learned_LR  A_rules_fixed_severity  by_technique        5            5          5   0.145785       0.053527
+8   abl_D1_no_names_LGBM     abl_B_no_names_LGBM  by_recording        5            4          5   0.028831       0.008910
+9   abl_D1_no_names_LGBM     abl_B_no_names_LGBM  by_technique        5            5          5   0.029996       0.023380
+10    abl_D1_no_names_LR       abl_B_no_names_LR  by_recording        5            5          5   0.080140       0.046039
+11    abl_D1_no_names_LR       abl_B_no_names_LR  by_technique        5            5          5   0.071460       0.068115
+12   abl_D1_predata_LGBM      B_event_model_LGBM  by_recording        5            4          5   0.015909       0.005181
+13   abl_D1_predata_LGBM      B_event_model_LGBM  by_technique        5            5          5   0.022526       0.019158
+A any-hit: {'protocol': 'no_training', 'system': 'A_rules_any_hit', 'precision': 0.6159600997506235, 'recall': 0.7222222222222222, 'f1': 0.6648721399730821, 'pr_auc': np.float64(0.5563911011744219), 'roc_auc': np.float64(0.8492258905348546), 'tp': 247, 'fp': 154, 'fn': 95}
+                      a                       b  d_pr_auc  d_pr_auc_lo  d_pr_auc_hi      d_f1   d_f1_lo   d_f1_hi
+0        D1_hybrid_LGBM      B_event_model_LGBM -0.001369    -0.023705     0.020079  0.013244 -0.017497  0.043453
+1        D1_hybrid_LGBM  A_rules_fixed_severity  0.338863     0.258428     0.418343  0.282023  0.214092  0.353287
+2          D1_hybrid_LR        B_event_model_LR  0.031798    -0.016436     0.085570  0.027880 -0.013207  0.072261
+3        D1_hybrid_LGBM    R_rules_learned_LGBM  0.295502     0.220645     0.371368  0.174119  0.117214  0.233861
+4    R_rules_learned_LR  A_rules_fixed_severity  0.040034    -0.037418     0.118146  0.133093  0.073806  0.190780
+5  abl_D1_no_names_LGBM     abl_B_no_names_LGBM  0.015420    -0.009301     0.042650  0.031250 -0.001810  0.069050
+6    abl_D1_no_names_LR       abl_B_no_names_LR  0.056807    -0.016045     0.130542  0.132035  0.066598  0.200324
+7   abl_D1_predata_LGBM      B_event_model_LGBM  0.012934    -0.002990     0.027388  0.025817  0.000126  0.052449
+top positive learned rule weights (D1-LR, standardized):
+                                                           title   level  lr_std_coef     lgbm_gain  mal_hit  ben_hit
+156                     HackTool - Covenant PowerShell Launcher    high     0.532368      0.000000        5        0
+93                 Whoami.EXE Execution From Privileged Process    high     0.389964      7.065155       10        0
+260                                                 T_T1136.001             0.288686      0.000000        3        0
+164                                New User Created Via Net.EXE  medium     0.288686      0.000000        3        0
+79   Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell  medium     0.280729      0.000000        4        0
+63                              Alternate PowerShell Hosts Pipe  medium     0.272860      7.069420       10        1
+160                              Net WebClient Casing Anomalies    high     0.263528     19.198425       20        0
+202              Suspicious Execution of Powershell with Base64  medium     0.261301     23.698579       23        0
+4          PowerShell Core DLL Loaded By Non PowerShell Process  medium     0.258042      0.000000       11        5
+240                                                 T_T1059.001             0.242977    210.131585       59       28
+299                                                 T_T1564.003             0.225158      2.128220        8        5
+198                     Potential CobaltStrike Process Patterns    high     0.218775      0.000000        4        0
+314                                                 S_sum_level             0.207699   2378.221297      247      154
+9               PSScriptPolicyTest Creation By Uncommon Process  medium     0.198932      0.000000       10        7
+313                                                   S_n_rules             0.159266  26788.118862      247      154
+86               Remote PowerShell Session Host Process (WinRM)  medium     0.153490      4.777930        4       10
+103                    Suspicious Process By Web Server Process    high     0.149463      0.000000        3        0
+281                                                 T_T1505.003             0.149463      0.000000        3        0
+193                     WMI Persistence - Script Event Consumer  medium     0.138736      0.000000        2        0
+87                         Suspicious PowerShell Parent Process    high     0.131061      0.000000        6        0
+most negative:
+                                                            title          level  lr_std_coef  mal_hit  ben_hit
+64    Cmd Launched with Hidden Start Flags to Suspicious Targets         medium    -0.134097        3        5
+262                                                      T_T1190                   -0.152550        6        6
+179                         Dynamic .NET Compilation Via Csc.EXE         medium    -0.160079        5        2
+39          Suspicious High IntegrityLevel Conhost Legacy Option  informational    -0.176209       60       12
+265                                                      T_T1202                   -0.176209       60       12
+121             Removal of Potential COM Hijacking Registry Keys         medium    -0.199783        1        4
+18   Elevated System Shell Spawned From Uncommon Parent Location         medium    -0.209204        0       18
+157                Potential Remote PowerShell Session Initiated           high    -0.221743        2        1
+68                         Suspicious Processes Spawned by WinRM           high    -0.282903        2        6
+170                                   WmiPrvSE Spawned A Process         medium    -0.398622        6        2
+top D1-LGBM gain features:
+                   feature  lr_std_coef     lgbm_gain
+437             S_n_rules     0.159266  26788.118862
+64      N_img_svchost.exe    -1.620704   9911.050433
+25       F_integrity_high     1.450886   5211.618217
+29           F_path_users     0.925377   4764.070143
+4          F_n_image_load    -0.475772   4488.784369
+73   N_img_powershell.exe     0.882635   4263.639311
+41     F_childcmd_max_ent     1.303959   3950.576049
+19           F_n_security    -0.283180   3913.821427
+52         F_img_distinct    -0.521449   3853.828300
+104     N_par_svchost.exe    -1.293945   2687.751124
+27          F_user_system    -0.246340   2414.725255
+438           S_sum_level     0.207699   2378.221297
+23           F_duration_s    -0.077917   2296.534931
+0              F_n_events    -0.163345   1935.923539
+11       F_n_pipe_created     0.251793   1641.591765
+107  N_par_powershell.exe     0.534708   1485.126802
+40     F_childcmd_max_len    -0.295596   1303.842676
+439           S_max_level     0.100689   1133.256694
+38            F_cmd_upper     0.029104   1104.257675
+15          F_n_ps_module     0.063832   1043.438407
+3      F_n_process_access    -0.173214   1029.057555
+26     F_integrity_medium     0.493514    976.153792
+24     F_integrity_system    -0.227589    878.974385
+106         N_par_cmd.exe     0.124028    689.733577
+34              F_cmd_ent     0.133844    673.723041
+           protocol              system  alpha     n  deferred_n  deferred_frac  deferred_pos  deferred_both  deferred_none  decided_error_rate  benign_flagged_rate  mal_missed_rate  precision  recall     f1   tp   fp   fn
+4      by_recording  B_event_model_LGBM   0.00  5547           0          0.000             0            NaN            NaN               0.018                0.009            0.149      0.861   0.851  0.856  291   47   51
+0      by_recording  B_event_model_LGBM   0.01  5547        1695          0.306            51         1695.0            0.0               0.011                0.008            0.009      0.875   0.990  0.929  288   41    3
+1      by_recording  B_event_model_LGBM   0.05  5547          56          0.010             6           28.0           28.0               0.038                0.038            0.032      0.620   0.967  0.756  325  199   11
+2      by_recording  B_event_model_LGBM   0.10  5547         452          0.081            22            0.0          452.0               0.018                0.016            0.029      0.787   0.969  0.868  310   84   10
+3      by_recording  B_event_model_LGBM   0.20  5547        1114          0.201            59            0.0         1114.0               0.008                0.006            0.012      0.894   0.986  0.938  279   33    4
+14     by_recording      D1_hybrid_LGBM   0.00  5547           0          0.000             0            NaN            NaN               0.017                0.012            0.096      0.837   0.904  0.869  309   60   33
+10     by_recording      D1_hybrid_LGBM   0.01  5547         627          0.113            38          627.0            0.0               0.011                0.010            0.009      0.855   0.990  0.918  301   51    3
+11     by_recording      D1_hybrid_LGBM   0.05  5547          82          0.015             9            0.0           82.0               0.029                0.028            0.023      0.687   0.976  0.806  325  148    8
+12     by_recording      D1_hybrid_LGBM   0.10  5547         445          0.080            24            0.0          445.0               0.013                0.012            0.012      0.837   0.987  0.906  314   61    4
+13     by_recording      D1_hybrid_LGBM   0.20  5547         986          0.178            54            0.0          986.0               0.008                0.006            0.006      0.897   0.993  0.942  286   33    2
+9      by_recording        D1_hybrid_LR   0.00  5547           0          0.000             0            NaN            NaN               0.021                0.015            0.117      0.797   0.883  0.838  302   77   40
+5      by_recording        D1_hybrid_LR   0.01  5547        4624          0.834           102         4624.0            0.0               0.053                0.009            0.009      0.837   0.988  0.906  237   46    3
+6      by_recording        D1_hybrid_LR   0.05  5547         244          0.044             7          234.0           10.0               0.060                0.058            0.044      0.514   0.955  0.669  320  302   15
+7      by_recording        D1_hybrid_LR   0.10  5547         341          0.061            15            0.0          341.0               0.049                0.047            0.032      0.562   0.966  0.711  316  246   11
+8      by_recording        D1_hybrid_LR   0.20  5547        1051          0.189            51            0.0         1051.0               0.016                0.012            0.029      0.824   0.966  0.889  281   60   10
+19     by_technique  B_event_model_LGBM   0.00  5547           0          0.000             0            NaN            NaN               0.027                0.012            0.246      0.801   0.754  0.777  258   64   84
+15     by_technique  B_event_model_LGBM   0.01  5547        2783          0.502            87         2783.0            0.0               0.020                0.011            0.000      0.820   1.000  0.901  255   56    0
+16     by_technique  B_event_model_LGBM   0.05  5547         213          0.038            21          213.0            0.0               0.047                0.045            0.044      0.567   0.953  0.711  306  234   15
+17     by_technique  B_event_model_LGBM   0.10  5547         267          0.048            22            5.0          262.0               0.047                0.045            0.050      0.565   0.947  0.708  303  233   17
+18     by_technique  B_event_model_LGBM   0.20  5547        1050          0.189            84            0.0         1050.0               0.015                0.012            0.009      0.797   0.988  0.882  255   65    3
+29     by_technique      D1_hybrid_LGBM   0.00  5547           0          0.000             0            NaN            NaN               0.025                0.013            0.211      0.801   0.789  0.795  270   67   72
+25     by_technique      D1_hybrid_LGBM   0.01  5547         957          0.173            85          957.0            0.0               0.011                0.010            0.003      0.834   0.996  0.908  256   51    1
+26     by_technique      D1_hybrid_LGBM   0.05  5547         213          0.038            10          168.0           45.0               0.037                0.034            0.064      0.635   0.934  0.756  310  178   22
+27     by_technique      D1_hybrid_LGBM   0.10  5547         320          0.058            30            0.0          320.0               0.034                0.033            0.026      0.639   0.971  0.771  303  171    9
+28     by_technique      D1_hybrid_LGBM   0.20  5547         923          0.166            82            0.0          923.0               0.012                0.010            0.000      0.828   1.000  0.906  260   54    0
+24     by_technique        D1_hybrid_LR   0.00  5547           0          0.000             0            NaN            NaN               0.025                0.013            0.205      0.802   0.795  0.799  272   67   70
+20     by_technique        D1_hybrid_LR   0.01  5547        4514          0.814           151         4514.0            0.0               0.041                0.008            0.006      0.825   0.990  0.900  189   40    2
+21     by_technique        D1_hybrid_LR   0.05  5547        1092          0.197            19         1092.0            0.0               0.058                0.049            0.018      0.556   0.981  0.710  317  253    6
+22     by_technique        D1_hybrid_LR   0.10  5547         256          0.046            14          132.0          124.0               0.063                0.063            0.018      0.496   0.982  0.659  322  327    6
+23     by_technique        D1_hybrid_LR   0.20  5547         973          0.175            73            0.0          973.0               0.017                0.014            0.012      0.786   0.985  0.875  265   72    4
+34  by_time_2020-10  B_event_model_LGBM   0.00  2140           0          0.000             0            NaN            NaN               0.060                0.008            0.608      0.820   0.392  0.531   73   16  113
+30  by_time_2020-10  B_event_model_LGBM   0.01  2140         859          0.401            99          859.0            0.0               0.023                0.015            0.000      0.750   1.000  0.857   87   29    0
+31  by_time_2020-10  B_event_model_LGBM   0.05  2140          20          0.009             6           20.0            0.0               0.050                0.047            0.070      0.645   0.928  0.761  167   92   13
+32  by_time_2020-10  B_event_model_LGBM   0.10  2140         169          0.079            51            0.0          169.0               0.023                0.020            0.032      0.763   0.956  0.849  129   40    6
+33  by_time_2020-10  B_event_model_LGBM   0.20  2140         437          0.204           125            0.0          437.0               0.011                0.008            0.016      0.795   0.951  0.866   58   15    3
+44  by_time_2020-10      D1_hybrid_LGBM   0.00  2140           0          0.000             0            NaN            NaN               0.040                0.008            0.376      0.885   0.624  0.732  116   15   70
+40  by_time_2020-10      D1_hybrid_LGBM   0.01  2140         529          0.247            56          529.0            0.0               0.012                0.010            0.000      0.872   1.000  0.932  130   19    0
+41  by_time_2020-10      D1_hybrid_LGBM   0.05  2140          31          0.014             8            0.0           31.0               0.049                0.048            0.054      0.641   0.944  0.764  168   94   10
+42  by_time_2020-10      D1_hybrid_LGBM   0.10  2140         213          0.100            42            0.0          213.0               0.026                0.025            0.011      0.747   0.986  0.850  142   48    2
+43  by_time_2020-10      D1_hybrid_LGBM   0.20  2140         494          0.231            97            0.0          494.0               0.009                0.007            0.000      0.864   1.000  0.927   89   14    0
+39  by_time_2020-10        D1_hybrid_LR   0.00  2140           0          0.000             0            NaN            NaN               0.256                0.272            0.086      0.243   0.914  0.383  170  531   16
+35  by_time_2020-10        D1_hybrid_LR   0.01  2140        1398          0.653            15         1398.0            0.0               0.716                0.272            0.000      0.244   1.000  0.392  171  531    0
+36  by_time_2020-10        D1_hybrid_LR   0.05  2140          20          0.009             0           20.0            0.0               0.294                0.318            0.011      0.229   0.989  0.371  184  621    2
+37  by_time_2020-10        D1_hybrid_LR   0.10  2140         120          0.056            10            0.0          120.0               0.267                0.275            0.011      0.244   0.989  0.392  174  538    2
+38  by_time_2020-10        D1_hybrid_LR   0.20  2140         225          0.105            18            0.0          225.0               0.275                0.269            0.005      0.241   0.994  0.388  167  526    1
+49     by_time_2021  B_event_model_LGBM   0.00  1136           0          0.000             0            NaN            NaN               0.046                0.021            0.345      0.722   0.655  0.687   57   22   30
+45     by_time_2021  B_event_model_LGBM   0.01  1136         544          0.479            38          544.0            0.0               0.025                0.014            0.000      0.766   1.000  0.867   49   15    0
+46     by_time_2021  B_event_model_LGBM   0.05  1136          43          0.038             6            0.0           43.0               0.075                0.074            0.046      0.497   0.951  0.653   77   78    4
+47     by_time_2021  B_event_model_LGBM   0.10  1136         262          0.231            32            0.0          262.0               0.023                0.016            0.034      0.754   0.945  0.839   52   17    3
+48     by_time_2021  B_event_model_LGBM   0.20  1136         489          0.430            52            0.0          489.0               0.005                0.001            0.023      0.971   0.943  0.957   33    1    2
+59     by_time_2021      D1_hybrid_LGBM   0.00  1136           0          0.000             0            NaN            NaN               0.046                0.010            0.483      0.818   0.517  0.634   45   10   42
+55     by_time_2021      D1_hybrid_LGBM   0.01  1136         401          0.353            29          401.0            0.0               0.022                0.015            0.000      0.784   1.000  0.879   58   16    0
+56     by_time_2021      D1_hybrid_LGBM   0.05  1136          74          0.065             2            0.0           74.0               0.059                0.058            0.023      0.576   0.976  0.725   83   61    2
+57     by_time_2021      D1_hybrid_LGBM   0.10  1136         235          0.207            29            0.0          235.0               0.018                0.015            0.000      0.784   1.000  0.879   58   16    0
+58     by_time_2021      D1_hybrid_LGBM   0.20  1136         480          0.423            53            0.0          480.0               0.000                0.000            0.000      1.000   1.000  1.000   34    0    0
+54     by_time_2021        D1_hybrid_LR   0.00  1136           0          0.000             0            NaN            NaN               0.062                0.055            0.149      0.561   0.851  0.676   74   58   13
+50     by_time_2021        D1_hybrid_LR   0.01  1136        1004          0.884            13         1004.0            0.0               0.356                0.045            0.000      0.612   1.000  0.759   74   47    0
+51     by_time_2021        D1_hybrid_LR   0.05  1136          97          0.085             1           97.0            0.0               0.191                0.186            0.034      0.299   0.965  0.456   83  195    3
+52     by_time_2021        D1_hybrid_LR   0.10  1136         187          0.165             2            0.0          187.0               0.132                0.117            0.023      0.403   0.976  0.570   83  123    2
+53     by_time_2021        D1_hybrid_LR   0.20  1136         395          0.348            12            0.0          395.0               0.063                0.044            0.011      0.617   0.987  0.759   74   46    1
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 421326 bytes to __results__.html
